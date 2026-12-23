@@ -1,0 +1,296 @@
+/* The tool card: one bounded panel, conventional controls, one filled primary. */
+
+.ss-tool {
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+.mtsp-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.75rem;
+}
+.mtsp-textarea {
+  width: 100%;
+  min-height: 11rem;
+  resize: vertical;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--surface-alt);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-control, 9px);
+  padding: 0.85rem 1rem;
+}
+.mtsp-textarea:hover {
+  border-color: var(--accent-line, var(--accent));
+}
+.mtsp-textarea:focus-visible,
+.mtsp-select-wrap select:focus-visible,
+.mtsp-primary:focus-visible,
+.mtsp-secondary:focus-visible,
+.ss-quiet-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.mtsp-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.4rem;
+}
+.mtsp-count {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.ss-quiet-link {
+  background: none;
+  border: none;
+  padding: 0.35rem 0;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  min-height: 24px;
+}
+.ss-quiet-link:hover {
+  color: var(--accent-strong, #3a152e);
+}
+.mtsp-select-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.mtsp-field {
+  display: grid;
+  gap: 0.3rem;
+}
+.ss-field-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.mtsp-select-wrap {
+  display: block;
+  position: relative;
+}
+.mtsp-select-wrap select {
+  appearance: none;
+  width: 100%;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-control, 9px);
+  padding: 0.55rem 2rem 0.55rem 0.75rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.mtsp-select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 0.8rem;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--text-muted);
+  border-bottom: 2px solid var(--text-muted);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+.mtsp-select-wrap select:hover {
+  border-color: var(--accent);
+}
+.mtsp-primary {
+  margin-top: 1.25rem;
+  width: 100%;
+  min-height: 52px;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: none;
+  border-radius: var(--radius-control, 9px);
+  cursor: pointer;
+  transition: background 120ms ease;
+}
+.mtsp-primary:hover {
+  background: var(--accent-strong, #3a152e);
+}
+.mtsp-primary:active {
+  background: var(--accent-deep, #2c0f23);
+}
+.mtsp-primary--notready {
+  background: var(--accent-soft, #e8d3de);
+  color: var(--accent-ink-soft, #7a4a68);
+  cursor: not-allowed;
+}
+.mtsp-primary[aria-busy="true"] {
+  cursor: progress;
+}
+.mtsp-progress {
+  margin-top: 0.75rem;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--surface-alt);
+  overflow: hidden;
+}
+.mtsp-progress span {
+  display: block;
+  height: 100%;
+  width: 70%;
+  border-radius: 3px;
+  background: var(--accent);
+  animation: mtsp-fill 1.1s ease forwards;
+}
+@keyframes mtsp-fill {
+  from {
+    width: 8%;
+  }
+  to {
+    width: 70%;
+  }
+}
+.mtsp-result {
+  animation: mtsp-in 260ms ease both;
+}
+@keyframes mtsp-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.mtsp-panes {
+  display: grid;
+  gap: 1rem;
+}
+.mtsp-pane {
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--radius, 12px);
+  padding: 1rem 1.1rem;
+}
+.mtsp-pane h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+.mtsp-pane p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.mtsp-pane--result {
+  background: var(--surface);
+  border: 2px solid var(--accent);
+}
+.mtsp-pane--result mark {
+  background: var(--accent-soft, #f0dce7);
+  color: var(--text);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.mtsp-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.mtsp-secondary {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--surface);
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-control, 9px);
+  padding: 0.45rem 0.9rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.mtsp-secondary:hover {
+  background: var(--accent-soft, #f0dce7);
+}
+.mtsp-secondary:active {
+  background: var(--accent-line, #d9b8c9);
+}
+.mtsp-secondary[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.mtsp-secondary--quiet {
+  border-color: var(--line);
+  color: var(--text-muted);
+}
+.mtsp-secondary--quiet:hover {
+  background: var(--surface-alt);
+}
+.mtsp-status {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  border-radius: var(--radius-control, 9px);
+  padding: 0.6rem 0.8rem;
+}
+.mtsp-status--ok {
+  background: var(--accent-soft, #f0dce7);
+  color: var(--text);
+}
+.mtsp-status--guard {
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  color: var(--text-muted);
+}
+.mtsp-status--error {
+  background: var(--bad-soft, #fbe3e0);
+  color: var(--bad-ink, #7a2018);
+}
+.mtsp-toast {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.55rem 1.1rem;
+  z-index: 40;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mtsp-result,
+  .mtsp-progress span {
+    animation: none;
+  }
+  .mtsp-progress span {
+    width: 70%;
+  }
+}
+@media (max-width: 860px) {
+  .mtsp-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .mtsp-select-row {
+    grid-template-columns: 1fr;
+  }
+}

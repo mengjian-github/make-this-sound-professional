@@ -196,12 +196,14 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
-export default {
+export const siteWorker = {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const apiResponse = await apiRoute(request, env, ctx);
+    if (apiResponse) return apiResponse;
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -247,3 +249,19 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+
+// The site's own API routes live in backend/api.mjs. createSite hands the
+// page-serving worker above this single hook so /api/* is answered before
+// the asset layer, with the site's own D1 binding and env.
+export function createSite({ apiRoute }) {
+  const worker = { ...siteWorker };
+  const base = worker.fetch;
+  worker.fetch = async (request, env, ctx) => {
+    const response = await apiRoute(request, env, ctx);
+    if (response) return response;
+    return base.call(worker, request, env, ctx);
+  };
+  return worker;
+}
+
+export default createSite({ apiRoute: () => null });

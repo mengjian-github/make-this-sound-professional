@@ -21,10 +21,21 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-9d3de874-0b4-make-this-sound.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj-9d3de874-0b4"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "makethissound-db"
+database_id = "2980081b-18ea-4d90-a8fd-966453b1d484"
 
 [env.preview]
 name = "makethissoundprofessional-com-preview"
 workers_dev = true
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "makethissound-db-preview"
+database_id = "a1457d11-9fab-455f-aee6-3bcd16c8eb2d"
 
 [env.preview.assets]
 directory = "dist"
@@ -61,3 +72,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-9d3de874-0b4-make-this-sound.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj-9d3de874-0b4"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "makethissound-db"
+database_id = "2980081b-18ea-4d90-a8fd-966453b1d484"
