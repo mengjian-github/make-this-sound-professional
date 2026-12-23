@@ -1,1 +1,18 @@
-{}
+{
+  "/images/proof-marks.png": {
+    "width": 400,
+    "height": 80,
+    "variants": [
+      {
+        "src": "/images/derived/proof-marks.w400.avif",
+        "width": 400,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/proof-marks.w400.webp",
+        "width": 400,
+        "format": "webp"
+      }
+    ]
+  }
+}
