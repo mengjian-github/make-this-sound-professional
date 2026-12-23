@@ -169,7 +169,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
   const dataState = state;
 
   return (
-    <div
+    <section
       className="ss-tool mtsp-root"
       data-capability="workplace-rewriter"
       data-operation="tool-spec"
@@ -183,6 +183,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
           <textarea
             id="mtsp-input"
             data-tool-input="source"
+            data-tool-input-value={source}
             ref={inputRef}
             className="mtsp-textarea"
             value={source}
@@ -210,7 +211,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                 {ui.audienceLabel}
               </label>
               <span className="mtsp-select-wrap">
-                <select id="mtsp-aud" data-tool-input="audience" value={audience} onChange={(e) => setAudience(e.target.value)}>
+                <select id="mtsp-aud" data-tool-input="audience" data-tool-input-value={audience} value={audience} onChange={(e) => setAudience(e.target.value)}>
                   <option value="manager">Manager</option>
                   <option value="client">Client</option>
                   <option value="colleague">Colleague</option>
@@ -223,7 +224,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                 {ui.toneLabel}
               </label>
               <span className="mtsp-select-wrap">
-                <select id="mtsp-tone" data-tool-input="tone" value={tone} onChange={(e) => setTone(e.target.value)}>
+                <select id="mtsp-tone" data-tool-input="tone" data-tool-input-value={tone} value={tone} onChange={(e) => setTone(e.target.value)}>
                   <option value="polite">Polite</option>
                   <option value="direct">Direct</option>
                   <option value="firm">Firm</option>
@@ -234,6 +235,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
           </div>
           <button
             type="button"
+            data-jtbd-action="rewrite"
             className={`mtsp-primary${canRun ? "" : " mtsp-primary--notready"}`}
             aria-disabled={!canRun}
             aria-busy={state === "processing"}
@@ -263,7 +265,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                   <h3>{ui.originalPane}</h3>
                   <p>{original}</p>
                 </div>
-                <div className="mtsp-pane mtsp-pane--result" data-tool-output="true">
+                <div className="mtsp-pane mtsp-pane--result" data-tool-output="true" data-tool-output-value={result}>
                   <h3>{ui.resultPane}</h3>
                   <p>
                     {diff
@@ -319,6 +321,6 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
           {toast}
         </div>
       ) : null}
-    </div>
+    </section>
   );
 }
