@@ -182,6 +182,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
           </label>
           <textarea
             id="mtsp-input"
+            data-tool-input="source"
             ref={inputRef}
             className="mtsp-textarea"
             value={source}
@@ -209,7 +210,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                 {ui.audienceLabel}
               </label>
               <span className="mtsp-select-wrap">
-                <select id="mtsp-aud" value={audience} onChange={(e) => setAudience(e.target.value)}>
+                <select id="mtsp-aud" data-tool-input="audience" value={audience} onChange={(e) => setAudience(e.target.value)}>
                   <option value="manager">Manager</option>
                   <option value="client">Client</option>
                   <option value="colleague">Colleague</option>
@@ -222,7 +223,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                 {ui.toneLabel}
               </label>
               <span className="mtsp-select-wrap">
-                <select id="mtsp-tone" value={tone} onChange={(e) => setTone(e.target.value)}>
+                <select id="mtsp-tone" data-tool-input="tone" value={tone} onChange={(e) => setTone(e.target.value)}>
                   <option value="polite">Polite</option>
                   <option value="direct">Direct</option>
                   <option value="firm">Firm</option>

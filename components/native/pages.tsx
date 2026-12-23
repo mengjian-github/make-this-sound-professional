@@ -39,13 +39,13 @@ export function DocSection({ section }: { section: PageSection }) {
   return (
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
-      {section.body ? <p>{section.body}</p> : null}
+      {section.body ? <p>{renderCopy(section.body)}</p> : null}
       {section.items?.length ? (
         <ul className="doc-list">
           {section.items.map((item) => (
             <li key={item.title}>
               <strong>{item.title}</strong>
-              {item.body ? <p>{item.body}</p> : null}
+              {item.body ? <p>{renderCopy(item.body)}</p> : null}
             </li>
           ))}
         </ul>
@@ -55,7 +55,7 @@ export function DocSection({ section }: { section: PageSection }) {
           {section.steps.map((step) => (
             <li key={step.title}>
               <strong>{step.title}</strong>
-              {step.body ? <p>{step.body}</p> : null}
+              {step.body ? <p>{renderCopy(step.body)}</p> : null}
             </li>
           ))}
         </ol>

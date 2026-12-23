@@ -62,12 +62,13 @@
   color: var(--text);
   font-weight: 700;
 }
+.ss-header .ss-header-cta,
 .ss-header-cta {
   margin-left: auto;
   display: inline-flex;
   align-items: center;
   background: var(--accent);
-  color: var(--on-accent);
+  color: #fdf6f1;
   text-decoration: none;
   font-weight: 700;
   font-size: 0.9rem;
@@ -75,8 +76,10 @@
   padding: 0.55rem 1rem;
   min-height: 40px;
 }
+.ss-header .ss-header-cta:hover,
 .ss-header-cta:hover {
   background: var(--accent-strong, #3a152e);
+  color: #fdf6f1;
 }
 .ss-menu-button {
   display: none;

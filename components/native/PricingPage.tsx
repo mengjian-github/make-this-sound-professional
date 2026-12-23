@@ -2,31 +2,19 @@
 // one card per plan from the pricing contract (Free, Pro monthly/yearly,
 // Team monthly/yearly) with the entry offer (Pro, $0 today) featured, then
 // the comparison table and the FAQ from content. Every price is the
-// contract's number, and every paid card's action is that tier's own
-// checkout link — never a link back to this page.
+// contract's number. The site launches free first: the paid plans are
+// shown as "Coming soon" with nothing to buy today — no checkout control
+// anywhere on the page until payments are switched on.
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { SiteEvents } from "@/components/SiteEvents";
 import { Faq, Plans, PlanCard, Section } from "@/components/Layout";
 import { DocTitle, DocTable as TableBlock } from "./pages";
 
-function checkoutHref(plan: string): string {
-  return `/api/pay/checkout?plan=${plan}`;
-}
-
-function CheckoutLink({ plan, label, annual }: { plan: string; label: string; annual?: boolean }) {
+function ComingSoon({ plan }: { plan: string }) {
   return (
-    <a
-      href={checkoutHref(plan)}
-      className="ss-primary ss-cta"
-      data-shipsite-checkout
-      data-product={plan}
-      data-shipsite-cta
-      data-shipsite-moment="page"
-      data-shipsite-offer={plan}
-      {...(annual ? { "data-shipsite-period": "year" } : {})}
-    >
-      {label}
-    </a>
+    <p className="ss-plan-terms" data-plan-coming-soon={plan}>
+      Paid plan — coming soon. The rewrite stays free meanwhile.
+    </p>
   );
 }
 
@@ -41,8 +29,8 @@ export default function PricingPage({ content }: { content: any }) {
   return (
     <>
       <SiteEvents />
-      <SiteHeader currentPath="/pricing/" />
-      <main id="main" data-operation="pricing">
+      <SiteHeader />
+      <main id="main">
         <DocTitle h1={content.h1} lede={hero?.description} />
 
         <Section id="plans" title={plans?.title ?? "Plans"} lead={plans?.body || undefined}>
@@ -78,7 +66,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "Up to 3 custom rule sets applied on every rewrite",
                 "Sync presets and rules across your devices with an account",
               ]}
-              action={<CheckoutLink plan="pro" label="Start Pro free" />}
+              action={<ComingSoon plan="pro" />}
             />
             <PlanCard
               name="Pro yearly"
@@ -91,7 +79,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "20 saved presets, 3 custom rule sets",
                 "Cross-device sync",
               ]}
-              action={<CheckoutLink plan="pro-annual" label="Start Pro yearly" annual />}
+              action={<ComingSoon plan="pro-annual" />}
             />
             <PlanCard
               name="Team"
@@ -104,7 +92,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "10 shared rule sets and team style presets",
                 "Priority email support",
               ]}
-              action={<CheckoutLink plan="team" label="Get Team for my team" />}
+              action={<ComingSoon plan="team" />}
             />
             <PlanCard
               name="Team yearly"
@@ -117,7 +105,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "10 members, 10 shared rule sets",
                 "Priority email support",
               ]}
-              action={<CheckoutLink plan="team-annual" label="Get Team yearly" annual />}
+              action={<ComingSoon plan="team-annual" />}
             />
           </Plans>
         </Section>
@@ -129,7 +117,7 @@ export default function PricingPage({ content }: { content: any }) {
         ) : null}
 
         {trustLine ? (
-          <Section id="payments" title={trustLine.title}>
+          <Section id={trustLine.id ?? "payments"} title={trustLine.title}>
             <p>{trustLine.body}</p>
           </Section>
         ) : null}

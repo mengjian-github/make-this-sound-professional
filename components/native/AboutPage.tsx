@@ -8,7 +8,7 @@ import { DocTitle, renderSections } from "./pages";
 export default function AboutPage({ content }: NativeRouteProps) {
   return (
     <>
-      <SiteHeader currentPath="/about/" />
+      <SiteHeader />
       <main id="main">
         <DocTitle h1={content.h1} lede={content.heroText || undefined} />
         <div className="doc-body">{renderSections(content)}</div>

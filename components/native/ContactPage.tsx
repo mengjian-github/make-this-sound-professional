@@ -10,7 +10,7 @@ import { DocFaq, DocTitle, renderSections } from "./pages";
 export default function ContactPage({ content }: NativeRouteProps) {
   return (
     <>
-      <SiteHeader currentPath="/contact/" />
+      <SiteHeader />
       <main id="main">
         <DocTitle h1={content.h1} lede={content.heroText || undefined} />
         <div className="doc-body">
