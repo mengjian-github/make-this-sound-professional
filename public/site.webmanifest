@@ -1,0 +1,16 @@
+{
+  "name": "Make This Sound Professional",
+  "short_name": "Make This Sound Professi",
+  "description": "Paste a rough workplace message and get a professional version in one click. Free, no sign-up, and your text never leaves your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f8dfd1",
+  "theme_color": "#f8dfd1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

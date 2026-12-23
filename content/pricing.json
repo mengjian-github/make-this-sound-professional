@@ -1,0 +1,175 @@
+{
+  "title": "Pricing: Free Rewriter and Paid Team Features",
+  "description": "The rewrite is free with no quota. Paid plans add saved presets, custom phrase rules and a shared team rule library, from $9/month with a 7-day free trial.",
+  "h1": "Pricing: start free, pay only to save and share",
+  "heroText": "Everyone rewrites free, with no quota and no sign-up. The plans below are for people who keep fixing the same kinds of messages and want their preferred wording saved, applied on every rewrite, or shared with a team. The billing toggle opens on monthly; yearly works out to ten months' price.",
+  "ctas": [
+    {
+      "label": "Start Pro free",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Team for my team",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Team yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team-annual",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. The complete rewrite in your browser: every audience and tone preset, compare changes, undo, copy and TXT export, no sign-in and no monthly quota. Save 1 preset of your own."
+        },
+        {
+          "title": "Pro",
+          "body": "$0 today, then $9/month, cancel anytime. Save up to 20 style presets, write up to 3 custom rule sets that apply your preferred wording on every rewrite, and sync them across your devices with an account. Everything in Free, still on your device. 7-day free trial."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "$7.50 per month, billed $90 yearly: save 17% against monthly. The same Pro entitlements: 20 saved presets, 3 custom rule sets, cross-device sync."
+        },
+        {
+          "title": "Team",
+          "body": "$19/month. A shared rule library for up to 10 members, so everyone writes in the same voice, with 10 shared rule sets and team style presets, plus priority email support. Everything in Pro."
+        },
+        {
+          "title": "Team yearly",
+          "body": "$15.83 per month, billed $190 yearly: save 17% against monthly. The same Team entitlements: 10 members, 10 shared rule sets, priority support."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "",
+      "table": {
+        "caption": "Plan differences at a glance",
+        "columns": [
+          "Free",
+          "Pro",
+          "Team"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved style presets",
+              "1",
+              "20"
+            ]
+          },
+          {
+            "cells": [
+              "Custom rule sets",
+              "None",
+              "3"
+            ]
+          },
+          {
+            "cells": [
+              "Cross-device sync",
+              "No",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Shared team rule library",
+              "No",
+              "No"
+            ]
+          },
+          {
+            "cells": [
+              "Team members",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "Priority email support",
+              "No",
+              "No"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "trust-line",
+      "title": "Payments",
+      "body": "Checkout is hosted by Stripe. Card, Apple Pay, Google Pay and Link accepted."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does the 7-day free trial charge?",
+      "answer": "$0 today. On day 8 it becomes the regular $9/month unless you cancel, and you can cancel anytime before that, with no charge for the trial itself."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "Cancel in the account billing portal in a couple of clicks, no reason required. Your plan stays active to the end of the period you paid for, and the free rewrite never stops working."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds follow the policy on the [refund page](/refund/); annual plans cancelled early are handled case by case there. Cancelling always keeps your access to the end of the paid period."
+    },
+    {
+      "question": "Can I switch between monthly and yearly?",
+      "answer": "Yes, at any time from the billing portal. Yearly billing works out to ten months' price, which is the 17% saving shown on the yearly cards."
+    },
+    {
+      "question": "How is payment taken?",
+      "answer": "Checkout is hosted by Stripe, which accepts card, Apple Pay, Google Pay and Link. Card details are held by Stripe, never by this site."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://makethissoundprofessional.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://makethissoundprofessional.com/pricing/"
+          }
+        ]
+      }
+    ]
+  }
+}

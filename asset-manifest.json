@@ -1,0 +1,18 @@
+{
+  "available": [
+    "/images/entities/chasing-a-report.svg",
+    "/images/entities/correcting-an-error.svg",
+    "/images/entities/declining-extra-work.svg",
+    "/images/entities/refusing-an-approval.svg",
+    "/images/entities/saved-style-presets.svg",
+    "/images/entities/custom-rule-sets.svg",
+    "/images/entities/cross-device-sync.svg",
+    "/images/entities/shared-team-rule-library.svg",
+    "/images/entities/team-members.svg",
+    "/images/entities/priority-email-support.svg",
+    "/images/entities/cookie-payments.svg",
+    "/images/entities/cookie-signin.svg",
+    "/images/entities/cookie-cloudflare.svg"
+  ],
+  "missing": []
+}

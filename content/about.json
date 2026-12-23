@@ -1,0 +1,36 @@
+{
+  "title": "About Make This Sound Professional",
+  "description": "Who runs this site, how the rewriter works, and what it deliberately does not do.",
+  "h1": "About this site",
+  "heroText": "Make This Sound Professional is a free workplace message rewriter for people who have already written the message and want it to land well, with a manager, a client, a colleague or HR, before they press send.",
+  "ctas": [
+    {
+      "label": "Try the rewriter",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How a rewrite is made",
+      "body": "You paste an English workplace message, choose an audience and a tone, and the tool returns a rewritten version beside your original, with compare, undo, copy and TXT export. All of it runs in your own browser: no account, no upload, nothing kept. That also sets the limits. It works on short, single-purpose messages rather than long documents, and it is built for English only."
+    },
+    {
+      "id": "limits-by-choice",
+      "title": "What it does not do",
+      "body": "It does not draft from a blank page; plenty of tools do that well, and this one is deliberately not one of them. It does not disguise or rephrase text to slip past detectors, and it will not trade accuracy for polish: deadlines, amounts, names and refusals stay as you wrote them, and a message it cannot improve honestly comes back unchanged."
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "An independent site, built and run by its owner, with no company behind it and no affiliation with any writing brand it mentions. If a rewrite looks wrong or a feature is missing, the [contact page](/contact/) is the fastest way to say so."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Make This Sound Professional",
+    "url": "https://makethissoundprofessional.com/"
+  }
+}

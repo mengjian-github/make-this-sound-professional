@@ -1,0 +1,1303 @@
+{
+  "title": "Make This Sound Professional: Free Workplace Message Rewriter",
+  "description": "Paste a rough workplace message and get a professional version in one click. Free, no sign-up, and your text never leaves your browser.",
+  "brandName": "Make This Sound Professional",
+  "domain": "makethissoundprofessional.com",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Make This Sound Professional: Free Workplace Message Rewriter",
+    "description": "Make this sound professional before you hit send: paste your message, pick an audience and tone, and get a polished version free, with no sign-up and nothing leaving your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Rewrite",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "632c9fe7012298161ebfe789e3229f7222fe288adf169730532e1a3c233196b6",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:1c13161c0e1c05a12f039a18ff75d3ecd92ed8cf94129d7dc2cdcac519e249d4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing: Free Rewriter and Paid Team Features",
+    "description": "The rewrite is free with no quota. Paid plans add saved presets, custom phrase rules and a shared team rule library, from $9/month with a 7-day free trial.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "f35ae63cd24c7cb1eabcf044b767648990deacfb5abb93a68ac6992d40eadb7e",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:e2521385925bd7978414f94ae901e9c08cd389d988cb2dbfa9d4cd804fdf4a64",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Make This Sound Professional",
+    "description": "Who runs this site, how the rewriter works, and what it deliberately does not do.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "662525fee90c55b5574988aa65dee45ca720d333e15e858ef77488b29a3cfe61",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:78ed3ace4c2d7a8225563b47f1a63600f672d9759d6672bb3b966850f00d72ba",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact and Support",
+    "description": "Write to the owner of Make This Sound Professional: a rewrite that looks wrong, a missing feature, a billing question or a privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d6128b4617953cc16f41666a422a159fb28009d090d67d6b62e5c2979a17db47",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:579481ee96058196dcd22bf2de6166eaf3511cbf5fced00e8af80c0418092032",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy — Make This Sound Professional",
+    "description": "How Make This Sound Professional handles your text: rewriting runs in your browser, your original text is not sent to a server, and nothing is sold.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "793d024779a876d696ff75b41e39867216984ab9c49bacd5b226a1be98fcb672",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8d4918eb94a51294794edd3de8fa796933e6f52130f1719351238dc2472775e6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service — Make This Sound Professional",
+    "description": "The terms for using Make This Sound Professional: what the free rewriter does, what the paid plans add, and the limits of the service.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3431071e012f093086b5e47775bcb4a0077e4674f354cc0127c13cb885943acf",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:b45002fdbb3a14f9c6a0b3f3599f82cab6144044ed8259c64a0bad34e4c65e28",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Notice — Make This Sound Professional",
+    "description": "The cookies Make This Sound Professional uses: none for the rewriting itself, only what the site needs to run and take payments.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Notice — Make This Sound Professional",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3756dd4f178e1161a6f22c8edc998e2558d2ae0114180dc8bb2f82737b52b5fd",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:6be97427e79704687ec146becc2178f91215f269f8372613046ece6d93738480",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refunds and Cancellation — Make This Sound Professional",
+    "description": "How cancelling works on Make This Sound Professional, when a paid subscription stops charging, and when money already paid is refunded.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refunds and Cancellation — Make This Sound Professional",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3492d25c7d2c53dbbe1048a982608f605a7f1eb8417e34224dcd5337920cbd63",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d0919652708d3b118b9e7549457b791d51e59d16d434c4dbd8c3c41931967c22",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  }
+],
+  "nav": [
+  {
+    "label": "Rewrite",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f8dfd1",
+  "surface": "#ffffff",
+  "text": "#2a1224",
+  "accent": "#4e1f3f",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "Full-width workbench desk under a compact left-aligned title",
+  "navigationModel": "Conventional left logo plus aubergine wordmark, compact grou",
+  "heroComposition": "HeroTool pattern: one compact single-line H1 'Make This Soun",
+  "radiusFamily": "Workbench and plan cards 16px, inputs selects and buttons 9p",
+  "buttonGeometry": "Primary 52px solid aubergine #4E1F3F with white label and 9p",
+  "surfaceTreatment": "Flat tonal steps only: soft peach field #F8DFD1 - white work",
+  "backgroundTexture": "None. Pure flat colour fields. The only repeated graphic is",
+  "dataDisplay": "Prose output at 18px Newsreader/Public Sans reading size in",
+  "iconLanguage": "20px grid, 2px rounded stroke icons strictly for copy, downl",
+  "sectionSequence": [
+    "proof-desk-stage-h1-rewriting-workbench-inline-status-line",
+    "short-answer-intro-directly-under-the-tool",
+    "audience-presets-beside-before-and-after-examples-table",
+    "integrity-guard-and-browser-privacy-trust-section-with-one-abstract-proof-mark-figure",
+    "closing-aubergine-band-with-one-underlined-rewrite-link-back-to-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "Result arrival: rewritten text fades and settles upward 4px",
+    "Button press sinks 1px and darkens fill within 100-150ms; no",
+    "Diff toggle crossfades highlight swashes in place without mo"
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f8dfd1",
+    "surface": "#ffffff",
+    "text": "#2a1224",
+    "accent": "#4e1f3f",
+    "secondary": "#3e1f4e",
+    "gradient": {
+      "angle": 165,
+      "from": "#e4c8bf",
+      "to": "#c5a5a5"
+    },
+    "font": "\"Public Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "headingFont": "\"Newsreader\", Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "Tool pages: one compact single-line H1 left-aligned to the w",
+    "tool": "One bounded white ToolFrame (#FFFFFF, 2px aubergine border,",
+    "cards": "Default unframed definition rows (heading above one-sentence",
+    "table": "Header under one 2px aubergine rule, even rows tinted pale p",
+    "faq": "Single column question above answer disclosure with no boxes",
+    "actions": "One closing deep-aubergine band carrying one underlined whit",
+    "primary": "52px solid #4E1F3F with white label at 9px radius; not-ready",
+    "secondary": "44px white background with 2px #4E1F3F border and aubergine",
+    "toast": "One inline role=status live line on the workbench bottom edg",
+    "input": "White fill, 2px #8E647D border, 9px radius, 46px control hei",
+    "select": "Same white fill, 2px border, 9px radius and chevron as other",
+    "form": "Fields of one visual family with 2px visible borders, labels"
+  },
+  "aestheticDirection": "aubergine proof desk",
+  "customDialect": {
+    "space": {
+      "related": 0.95,
+      "group": 1.1,
+      "section": 1.15
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 0.4,
+      "ease": "cubic-bezier(0.2,0.7,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Say it professionally without giving up your point",
+    "lede": "Paste a rough note for a manager, client, colleague or HR and get a clear rewrite that keeps your deadlines, amounts and refusals intact."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "variant": "Soft peach header bar continuing into the first-screen field",
+        "label": "Primary navigation"
+      },
+      {
+        "type": "group",
+        "variant": "Soft-peach first-screen field (#F8DFD1) running seamlessly f",
+        "label": "Proof-desk stage",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "One compact single-line H1 reading as the tool title, left-a",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "One bounded white workbench spanning full content width. Ins",
+            "label": "Workplace message rewriter",
+            "emphasis": "lead",
+            "capability": "workplace-rewriter"
+          },
+          {
+            "type": "toast",
+            "variant": "Inline role=status text line flush with workbench bottom edg"
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "variant": "Short answer and what-the-rewriter-does copy directly under",
+        "source": "tool"
+      },
+      {
+        "type": "row",
+        "variant": "Two sibling question groups on one shared column line: who i",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "Four unframed audience definition rows (Manager, Client, Col",
+                "source": "presets"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "table",
+                "variant": "Before and after table with Situation, Before, After columns",
+                "source": "examples"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "variant": "Trust copy beside one abstract code-rasterized editorial pro",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "Integrity guard and privacy explanation in readable 18px Pub",
+                "source": "trust"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "Single closing band in deep aubergine (#4E1F3F) with white s",
+        "source": "start"
+      },
+      {
+        "type": "footer",
+        "variant": "Deep aubergine footer with grouped links to all public pages"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Compact single-line page title Pricing matching nav label, o"
+        },
+        {
+          "type": "cards",
+          "variant": "Conventional three side-by-side plan cards (Free, Pro featur",
+          "source": "plans",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "variant": "Feature comparison table with columns Free, Pro, Team, recom",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "variant": "Single-column question-over-answer disclosure covering trial"
+        },
+        {
+          "type": "prose",
+          "variant": "Short Stripe payment trust line and accepted payment marks b",
+          "source": "trust-line"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Compact left-aligned page title About this site with its one"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "How a rewrite is made, set with comfortable measure and a sm",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "Unframed definition rows stating what the site deliberately",
+                  "source": "limits-by-choice"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "Who runs it with the contact link to /contact/ rendered visi",
+                  "source": "who-runs-it"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Compact page title Contact and support, short lead stating t"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "What to write about: wrong result, missing rule, billing que",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "Help the answer come faster: what to include without sending",
+                  "source": "what-to-include"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "What this site cannot help with: drafting from scratch, lega",
+                  "source": "not-handled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Plain page title Privacy Policy with updated-date line in sm"
+        },
+        {
+          "type": "prose",
+          "variant": "Readable legal prose column, 80ch measure, calm paragraph sp",
+          "source": "what-we-collect"
+        },
+        {
+          "type": "prose",
+          "variant": "Continued document section with shared left edge and generou",
+          "source": "no-accounts"
+        },
+        {
+          "type": "prose",
+          "variant": "Continued document section with links to contact page for pr",
+          "source": "your-choices"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Plain page title Terms of Service on soft peach field with s"
+        },
+        {
+          "type": "prose",
+          "variant": "Readable legal prose column, clear H2 headings, no decorativ",
+          "source": "the-service"
+        },
+        {
+          "type": "prose",
+          "variant": "Paid plan terms section with links to /pricing/ and /refund/",
+          "source": "paid-plans"
+        },
+        {
+          "type": "prose",
+          "variant": "No-warranty and liability section in the same legal typograp",
+          "source": "no-warranty"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Plain page title Cookie Notice on soft peach field with shar"
+        },
+        {
+          "type": "prose",
+          "variant": "Readable legal prose explaining no cookies for rewriting and",
+          "source": "cookies-we-use"
+        },
+        {
+          "type": "prose",
+          "variant": "Browser cookie control instructions in calm readable prose.",
+          "source": "controlling-cookies"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Plain page title Refunds and Cancellation on soft peach fiel"
+        },
+        {
+          "type": "prose",
+          "variant": "Readable cancellation steps in plain legal prose with billin",
+          "source": "cancelling"
+        },
+        {
+          "type": "prose",
+          "variant": "Refund timing rules with clear paragraph grouping and subhea",
+          "source": "when-money-comes-back"
+        },
+        {
+          "type": "prose",
+          "variant": "Billing problem contact instructions linking to /contact/ an",
+          "source": "billing-problems"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "Soft peach header bar continuing into the first-screen field",
+          "label": "Primary navigation"
+        },
+        {
+          "type": "group",
+          "variant": "Soft-peach first-screen field (#F8DFD1) running seamlessly f",
+          "label": "Proof-desk stage",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "One compact single-line H1 reading as the tool title, left-a",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "One bounded white workbench spanning full content width. Ins",
+              "label": "Workplace message rewriter",
+              "emphasis": "lead",
+              "capability": "workplace-rewriter"
+            },
+            {
+              "type": "toast",
+              "variant": "Inline role=status text line flush with workbench bottom edg"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "Short answer and what-the-rewriter-does copy directly under",
+          "source": "tool"
+        },
+        {
+          "type": "row",
+          "variant": "Two sibling question groups on one shared column line: who i",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "Four unframed audience definition rows (Manager, Client, Col",
+                  "source": "presets"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "Before and after table with Situation, Before, After columns",
+                  "source": "examples"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "variant": "Trust copy beside one abstract code-rasterized editorial pro",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "Integrity guard and privacy explanation in readable 18px Pub",
+                  "source": "trust"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "Single closing band in deep aubergine (#4E1F3F) with white s",
+          "source": "start"
+        },
+        {
+          "type": "footer",
+          "variant": "Deep aubergine footer with grouped links to all public pages"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "workplace-rewriter",
+    "title": "Workplace message rewriter",
+    "jtbd": "Paste an English workplace message and get a professional version in your chosen audience and tone, keeping deadlines, names, numbers, URLs, negation and boundaries unchanged and returning the original when unsure, all in your browser.",
+    "inputs": [
+      {
+        "id": "source",
+        "kind": "text",
+        "label": "Your message",
+        "placeholder": "Paste a Slack, Teams or email message you already wrote…",
+        "required": true,
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "A 15-120 word English workplace note, reply, request or refusal typed or pasted into a browser textarea; inputs up to 5,000 words are accepted.",
+          "content": "I cannot approve $500 by Friday."
+        }
+      },
+      {
+        "id": "audience",
+        "kind": "select",
+        "label": "Audience",
+        "required": true,
+        "options": [
+          {
+            "value": "manager",
+            "label": "Manager"
+          },
+          {
+            "value": "client",
+            "label": "Client"
+          },
+          {
+            "value": "colleague",
+            "label": "Colleague"
+          },
+          {
+            "value": "HR",
+            "label": "HR"
+          }
+        ]
+      },
+      {
+        "id": "tone",
+        "kind": "select",
+        "label": "Tone",
+        "required": true,
+        "options": [
+          {
+            "value": "polite",
+            "label": "Polite"
+          },
+          {
+            "value": "direct",
+            "label": "Direct"
+          },
+          {
+            "value": "firm",
+            "label": "Firm"
+          },
+          {
+            "value": "warm",
+            "label": "Warm"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Professional version",
+      "description": "Rewritten English message text rendered in the result pane [data-tool-output] (or the original verbatim when unsure or when the guard holds), with Compare changes diff highlight, Undo rewrite, Copy re"
+    },
+    "acceptance": [
+      {
+        "id": "refusal-guard",
+        "given": {
+          "source": "I cannot approve $500 by Friday.",
+          "audience": "manager",
+          "tone": "polite"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "$500"
+          },
+          {
+            "kind": "contains",
+            "value": "Friday"
+          },
+          {
+            "kind": "contains",
+            "value": "cannot"
+          },
+          {
+            "kind": "not-contains",
+            "value": "will approve"
+          }
+        ]
+      },
+      {
+        "id": "deadline-and-url-kept",
+        "given": {
+          "source": "Send me the notes by 5pm Thursday or I will escalate this. https://example.com/brief",
+          "audience": "colleague",
+          "tone": "firm"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Thursday"
+          },
+          {
+            "kind": "contains",
+            "value": "5pm"
+          },
+          {
+            "kind": "contains",
+            "value": "https://example.com/brief"
+          }
+        ]
+      },
+      {
+        "id": "name-amount-negation-kept",
+        "given": {
+          "source": "Sarah, the invoice for $1,250 is wrong and I am not paying it until you fix it.",
+          "audience": "client",
+          "tone": "direct"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Sarah"
+          },
+          {
+            "kind": "contains",
+            "value": "$1,250"
+          },
+          {
+            "kind": "contains",
+            "value": "not"
+          }
+        ]
+      },
+      {
+        "id": "boundary-kept",
+        "given": {
+          "source": "I cannot take this on this week without pushing my current work.",
+          "audience": "manager",
+          "tone": "warm"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "this week"
+          },
+          {
+            "kind": "contains",
+            "value": "cannot"
+          },
+          {
+            "kind": "non-empty"
+          }
+        ]
+      },
+      {
+        "id": "empty-message-error",
+        "given": {
+          "source": "",
+          "audience": "manager",
+          "tone": "polite"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "message"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "All rewriting is deterministic rule and phrase transformation executed locally in the visitor's browser. Message text is never sent to a server, never placed in URLs and never included in analytics ev"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Paste an English workplace message and get a professional version in your chosen audience and tone, keeping deadlines, names, numbers, URLs, negation and boundaries unchanged and returning the original when unsure, all in your browser."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "6e9e8c4206ae07a153b31296c36948555284374c4bfa20313d18edafa33df9ad",
+  "assetPlan": [
+  {
+    "path": "/images/entities/chasing-a-report.svg",
+    "subject": "Chasing a report",
+    "purpose": "",
+    "alt": "Chasing a report",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Chasing a report",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/correcting-an-error.svg",
+    "subject": "Correcting an error",
+    "purpose": "",
+    "alt": "Correcting an error",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Correcting an error",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/declining-extra-work.svg",
+    "subject": "Declining extra work",
+    "purpose": "",
+    "alt": "Declining extra work",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Declining extra work",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/refusing-an-approval.svg",
+    "subject": "Refusing an approval",
+    "purpose": "",
+    "alt": "Refusing an approval",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Refusing an approval",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/saved-style-presets.svg",
+    "subject": "Saved style presets",
+    "purpose": "",
+    "alt": "Saved style presets",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Saved style presets",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/custom-rule-sets.svg",
+    "subject": "Custom rule sets",
+    "purpose": "",
+    "alt": "Custom rule sets",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Custom rule sets",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cross-device-sync.svg",
+    "subject": "Cross-device sync",
+    "purpose": "",
+    "alt": "Cross-device sync",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Cross-device sync",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/shared-team-rule-library.svg",
+    "subject": "Shared team rule library",
+    "purpose": "",
+    "alt": "Shared team rule library",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Shared team rule library",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/team-members.svg",
+    "subject": "Team members",
+    "purpose": "",
+    "alt": "Team members",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Team members",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/priority-email-support.svg",
+    "subject": "Priority email support",
+    "purpose": "",
+    "alt": "Priority email support",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Priority email support",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookie-payments.svg",
+    "subject": "Payments",
+    "purpose": "",
+    "alt": "Payments",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookie-payments",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookie-signin.svg",
+    "subject": "Sign-in",
+    "purpose": "",
+    "alt": "Sign-in",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookie-signin",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookie-cloudflare.svg",
+    "subject": "Site security",
+    "purpose": "",
+    "alt": "Site security",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookie-cloudflare",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F8DFD1;--surface:#FFFFFF;--surface-alt:#FDF1EA;--text:#2A1224;--muted-text:#5C3B52;--accent:#4E1F3F;--on-accent:#FFFFFF;--line:#C99DB3;--peach-mark:#F8DFD1;--radius:12px;--radius-control:9px;--font-heading:\"Newsreader\",Georgia,serif;--font-body:\"Public Sans\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;}html{background-color:var(--background);color:var(--text);font-family:var(--font-body);scroll-behavior:smooth;}body{background-color:var(--background);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.6;margin:0;-webkit-font-smoothing:antialiased;}h1,h2,h3{font-family:var(--font-heading);font-weight:600;letter-spacing:-0.012em;color:var(--text);text-wrap:balance;}p,li{text-wrap:pretty;}a{color:var(--accent);text-underline-offset:3px;}a:hover{color:#2A1224;}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #4E1F3F;outline-offset:3px;}.ss-header{background-color:var(--background);color:var(--text);}.ss-header a{color:var(--text);text-decoration:none;font-weight:500;}.ss-header a:hover{color:var(--accent);text-decoration:underline;}.ss-hero{background-color:var(--background);}.ss-hero h1{font-size:clamp(1.75rem,2.6vw,2.25rem);line-height:1.2;margin-bottom:0;color:#2A1224;}.ss-tool{background-color:var(--surface);border:2px solid #4E1F3F;border-radius:16px;box-shadow:none;}.ss-field-label{font-family:var(--font-body);font-weight:600;font-size:14px;color:#2A1224;}.mtsp-select-wrap{position:relative;display:inline-block;}.mtsp-select-wrap::after{content:\"\";position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid #4E1F3F;border-bottom:2px solid #4E1F3F;transform:translateY(-70%) rotate(45deg);pointer-events:none;}select,input[type='text'],input[type='email'],textarea{appearance:none;-webkit-appearance:none;background-color:#FFFFFF;color:#2A1224;border:2px solid #8E647D;border-radius:9px;font-family:var(--font-body);font-size:16px;line-height:1.45;padding:10px 12px;min-height:46px;box-sizing:border-box;}select{padding-right:36px;}textarea{width:100%;min-height:168px;resize:vertical;}select:hover,input[type='text']:hover,input[type='email']:hover,textarea:hover{border-color:#4E1F3F;background-color:#FDF1EA;}select:focus-visible,input[type='text']:focus-visible,input[type='email']:focus-visible,textarea:focus-visible{border-color:#4E1F3F;background-color:#FFFFFF;outline:3px solid rgba(78,31,63,0.3);outline-offset:1px;}:disabled,input[disabled],select[disabled],textarea[disabled]{background-color:#F5ECEF;color:#7B6474;border-color:#C9B2BF;cursor:not-allowed;}.ss-primary,.mtsp-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:9px;border:2px solid #4E1F3F;background-color:#4E1F3F;color:#FFFFFF;font-family:var(--font-body);font-size:16px;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 150ms ease-out,border-color 150ms ease-out,transform 100ms ease-out;box-shadow:none;text-decoration:none;}.ss-primary:hover,.mtsp-btn-primary:hover{background-color:#38142D;border-color:#38142D;color:#FFFFFF;}.ss-primary:active,.mtsp-btn-primary:active{background-color:#290D20;border-color:#290D20;transform:translateY(1px);}.ss-primary[aria-disabled='true'],.ss-primary:disabled,.mtsp-btn-primary[aria-disabled='true']{background-color:#A98299;border-color:#A98299;color:#FFFFFF;cursor:not-allowed;}.ss-secondary,.mtsp-btn-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:9px;border:2px solid #4E1F3F;background-color:#FFFFFF;color:#4E1F3F;font-family:var(--font-body);font-size:15px;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 150ms ease-out,color 150ms ease-out,transform 100ms ease-out;box-shadow:none;text-decoration:none;}.ss-secondary:hover,.mtsp-btn-secondary:hover{background-color:#F8DFD1;color:#2A1224;}.ss-secondary:active,.mtsp-btn-secondary:active{background-color:#EEC4AE;color:#2A1224;}.ss-secondary:disabled,.mtsp-btn-secondary:disabled{border-color:#C9B2BF;color:#7B6474;background-color:#F5ECEF;cursor:not-allowed;}.mtsp-quiet-link{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;background:none;border:0;color:#4E1F3F;text-decoration:underline;text-underline-offset:4px;font-family:var(--font-body);font-size:15px;font-weight:500;cursor:pointer;}.mtsp-quiet-link:hover{color:#290D20;text-decoration-thickness:2px;}.mtsp-check{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;color:#2A1224;cursor:pointer;}input[type='checkbox']{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:2px solid #4E1F3F;border-radius:5px;background-color:#FFFFFF;margin:0;display:inline-grid;place-content:center;cursor:pointer;}input[type='checkbox']:checked{background-color:#4E1F3F;}input[type='checkbox']:checked::after{content:'';width:10px;height:6px;border-left:2.5px solid #FFFFFF;border-bottom:2.5px solid #FFFFFF;transform:rotate(-45deg) translate(1px,-1px);}input[type='checkbox']:hover{border-color:#290D20;background-color:#FDF1EA;}input[type='checkbox']:checked:hover{background-color:#290D20;}input[type='range']{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:4px;background-color:#E8C7B6;accent-color:#4E1F3F;}input[type='range']::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background-color:#4E1F3F;border:3px solid #FFFFFF;outline:2px solid #4E1F3F;cursor:pointer;}input[type='range']:hover::-webkit-slider-thumb{background-color:#290D20;}input[type='range']:focus-visible::-webkit-slider-thumb{outline:3px solid #4E1F3F;outline-offset:3px;}input[type='range']:disabled{opacity:0.5;cursor:not-allowed;}.mtsp-dropzone,.ss-drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:180px;padding:24px;background-color:#FDF1EA;border:2px dashed #4E1F3F;border-radius:12px;color:#2A1224;text-align:center;cursor:pointer;transition:background-color 150ms ease-out,border-color 150ms ease-out;}.mtsp-dropzone:hover,.ss-drop:hover,.mtsp-dropzone[data-dragover='true'],.ss-drop.is-dragover{background-color:#F8DFD1;border-color:#290D20;border-style:solid;}.mtsp-dropzone:focus-visible,.ss-drop:focus-visible{outline:3px solid #4E1F3F;outline-offset:3px;}.mtsp-dropzone button,.ss-drop .ss-secondary{margin-top:4px;}.mtsp-diff-changed{background-color:#F8DFD1;box-shadow:inset 0 -2px 0 #B96F8B;border-radius:2px;padding:0 1px;}.mtsp-guard-tick{border-left:3px solid #4E1F3F;padding-left:8px;}.mtsp-status{min-height:24px;font-size:14px;color:#5C3B52;background-color:#FFFFFF;}.mtsp-status[data-tone='error']{color:#8C1D18;}.mtsp-band-aubergine{background-color:#4E1F3F;color:#FFFFFF;}.mtsp-band-aubergine h2,.mtsp-band-aubergine p{color:#FFFFFF;}.mtsp-band-aubergine a{color:#FFFFFF;text-decoration:underline;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center;}.mtsp-band-aubergine a:hover{color:#F8DFD1;}table{width:100%;border-collapse:collapse;background-color:#FFFFFF;color:#2A1224;font-size:15px;}th{font-family:var(--font-body);font-weight:700;text-align:left;border-bottom:2px solid #4E1F3F;padding:12px 14px;color:#2A1224;}td{padding:12px 14px;vertical-align:top;border:0;}tbody tr:nth-child(even){background-color:#FDF1EA;}details summary{cursor:pointer;font-weight:600;color:#2A1224;min-height:44px;display:flex;align-items:center;}@keyframes mtsp-arrive{from{opacity:0.4;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}.mtsp-result-arrive{animation:mtsp-arrive 220ms cubic-bezier(0.2,0.7,0.2,1) both;}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*,*::before,*::after{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important;transform:none !important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "workplace-rewriter"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Newsreader:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Rewrite a message",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Notice",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds and Cancellation",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Make This Sound Professional is an independent site run by its owner, with no affiliation with any writing tool brand mentioned. Rewrites are rule-based suggestions for English workplace notes; you review every change before sending."
+}

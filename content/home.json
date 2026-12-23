@@ -1,0 +1,170 @@
+{
+  "title": "Make This Sound Professional: Free Workplace Message Rewriter",
+  "description": "Make this sound professional before you hit send: paste your message, pick an audience and tone, and get a polished version free, with no sign-up and nothing leaving your browser.",
+  "h1": "Make This Sound Professional",
+  "heroText": "Paste the message you already wrote, choose who it goes to and the tone you want, and the rewrite button returns a polished version that keeps every deadline, name and number exactly as you wrote them. Free, no sign-up, and nothing leaves your browser.",
+  "ctas": [
+    {
+      "label": "Rewrite a message now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "What the rewriter does",
+      "body": "You give it one short workplace message, a Slack reply, a Teams note, a request or a difficult answer, and it returns the polite version or the firmer one you asked for, on the same screen as your original text. Pick your audience (manager, client, colleague or HR) and a tone (polite, direct, firm or warm), press the rewrite button, and read the two versions side by side. Compare changes line by line, undo a rewrite if you prefer your wording, copy the result to your clipboard or export it as a TXT file.",
+      "items": [
+        {
+          "title": "Made for messages you already wrote",
+          "body": "This is not a drafting assistant. It takes your existing note and adjusts how it lands: the words and the stance stay yours."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Before and after examples",
+      "body": "Four messages people actually send, rewritten with the guards this site keeps. Notice what did not change: the $500, the Friday deadline, the refusal.",
+      "table": {
+        "caption": "Before and after examples from four everyday workplace situations",
+        "columns": [
+          "Situation",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Chasing a report",
+              "Where is the report?? I asked twice already. This is really urgent!!",
+              "Could you share an update on the report when you have a moment? I need it by Friday to stay on schedule."
+            ]
+          },
+          {
+            "cells": [
+              "Correcting an error",
+              "You clearly didn't read the doc, the numbers are all wrong.",
+              "I think a few figures in the deck are from the older version. Could you double-check against the latest doc?"
+            ]
+          },
+          {
+            "cells": [
+              "Declining extra work",
+              "Fine, I guess I can do it, but I'm already swamped...",
+              "I can't take this on this week without pushing my current work. Happy to look at it next week if that helps."
+            ]
+          },
+          {
+            "cells": [
+              "Refusing an approval",
+              "I cannot approve $500 by Friday.",
+              "I cannot approve $500 by Friday."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "presets",
+      "title": "Pick your audience and tone",
+      "body": "The same message lands differently with a manager than with a client, so you tell the tool who will read it before it rewrites.",
+      "items": [
+        {
+          "title": "Manager",
+          "body": "Respectful and concrete, with the facts a manager needs to act."
+        },
+        {
+          "title": "Client",
+          "body": "Courteous and reassuring, without promising anything you didn't say."
+        },
+        {
+          "title": "Colleague",
+          "body": "Friendly and level: firm on the ask, easy on the reader."
+        },
+        {
+          "title": "HR",
+          "body": "Neutral and precise, no blame, no emotion, records intact."
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "title": "Your meaning stays intact",
+      "body": "Most rewriting tools trade accuracy for polish. This one treats that as the failure mode. It keeps deadlines, amounts, names, links and the order of events exactly where you put them: the facts preserved are your facts, not paraphrased ones. A refusal stays a refusal. It never turns an 'I cannot approve' into a 'let me look into it', never softens a date you set and never invents an apology you didn't write. And when it is not sure it can improve a message without changing what you meant, it says so and hands the original back unchanged.",
+      "items": [
+        {
+          "title": "Text stays private",
+          "body": "Everything happens in your browser. Your message is never uploaded, stored or sent anywhere; there is no server and nothing to leak."
+        },
+        {
+          "title": "Free, no sign-up",
+          "body": "The full rewrite, every preset, compare, undo, copy and export, is free and needs no account, with no monthly quota."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Ready when you are",
+      "body": "Paste your message and see the difference on the rewriter above."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which languages does it work with?",
+      "answer": "English workplace messages. It is built for the register of Slack, Teams, email replies and short requests written in English, and it does not attempt translations or non-English text."
+    },
+    {
+      "question": "How is this different from a general AI writing assistant?",
+      "answer": "A general assistant writes from a blank page. This tool starts from the message you already wrote and changes only how it lands, so your facts, names and decisions stay in your voice and under your control."
+    },
+    {
+      "question": "What kinds of messages does it handle best?",
+      "answer": "Short, single-purpose notes: chasing a report, correcting an error, declining extra work, asking for clarification, replying to a manager or client. Very long documents are outside what it is built for."
+    },
+    {
+      "question": "Is there a paid plan?",
+      "answer": "Yes, for saving and reuse: [paid plans](/pricing/) add saved style presets, custom phrase rules and a shared team rule library. The rewrite itself stays free."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Make This Sound Professional",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (runs in the browser)",
+        "url": "https://makethissoundprofessional.com/",
+        "description": "A free browser-based workplace message rewriter: paste a message, pick an audience and tone, and get a professional version that preserves facts, deadlines and refusals.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "description": "Monthly subscription with a 7-day free trial"
+          },
+          {
+            "@type": "Offer",
+            "name": "Team",
+            "price": "19.00",
+            "priceCurrency": "USD",
+            "description": "Monthly subscription for up to 10 members"
+          }
+        ]
+      }
+    ]
+  }
+}

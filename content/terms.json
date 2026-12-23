@@ -1,0 +1,77 @@
+{
+  "title": "Terms of Service — Make This Sound Professional",
+  "description": "The terms for using Make This Sound Professional: what the free rewriter does, what the paid plans add, and the limits of the service.",
+  "h1": "Terms of Service",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "Make This Sound Professional rewrites English workplace messages you paste into it. You choose an audience preset (manager, client, colleague, HR) and a tone, and the tool returns a professional version that keeps your deadlines, names, numbers, URLs and stated boundaries intact — your deadline preserved exactly as you wrote it. When it cannot rewrite a sentence with confidence, it returns your original text unchanged rather than guessing. The free tool runs in your browser; paid plans add saved presets and shared team phrase rules. Distinct versions of the rewriter, such as the tone checker, follow these same terms.",
+      "items": [
+        {
+          "title": "Your content",
+          "body": "You keep all rights to the messages you paste and the results you get. Your text is not uploaded (see the privacy policy), so there is nothing for us to store or license back."
+        },
+        {
+          "title": "Acceptable use",
+          "body": "Use the tool for your own workplace writing. Do not use it to harass anyone, to impersonate a person or company, or to break the law."
+        }
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Paid plans are described, priced and billed on the pricing page. Subscriptions renew until you cancel; cancelling stops the next charge, and our refund page explains when money already paid comes back. Trial terms, if a plan offers one, are shown at checkout before you pay.",
+      "items": [
+        {
+          "title": "Changes to plans",
+          "body": "If a plan's price or limits change, we announce it on the pricing page before it applies to your next renewal, and you can cancel first."
+        }
+      ]
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The rewriter is a writing aid, not a decision-maker. You are responsible for the messages you send, including checking that a rewritten version still says what you mean — for example that a refusal is left unchanged and a deadline still reads as a deadline before you hit send. The site is provided as is, without a guarantee that it is uninterrupted or fits every purpose.",
+      "items": [
+        {
+          "title": "Limitation of liability",
+          "body": "To the extent the law allows, the site's owner is not liable for indirect losses that follow from using or being unable to use the service."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who is behind this site?",
+      "answer": "An independent site, built and run by its owner, with no company behind it and no affiliation with any writing brand it mentions."
+    },
+    {
+      "question": "Can I use the rewrites in my work emails and chats?",
+      "answer": "Yes. The results are yours to use. Read them before sending: the tool aims to keep your deadline, facts and refusals intact, but you own what you send."
+    },
+    {
+      "question": "How do I cancel a paid plan?",
+      "answer": "Cancel from your account or by writing through the contact form. Cancelling stops future charges; the refund page says when already-paid time is refunded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Make This Sound Professional",
+      "url": "https://makethissoundprofessional.com/"
+    },
+    "isAccessibleForFree": true
+  }
+}

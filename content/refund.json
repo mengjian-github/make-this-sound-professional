@@ -1,0 +1,67 @@
+{
+  "title": "Refunds and Cancellation — Make This Sound Professional",
+  "description": "How cancelling works on Make This Sound Professional, when a paid subscription stops charging, and when money already paid is refunded.",
+  "h1": "Refunds and Cancellation",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "View the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling",
+      "body": "You can cancel a paid plan at any time. Cancelling stops the next renewal charge and keeps your plan's features — saved tone presets, team phrase rules and any other paid features — until the end of the period you already paid for. After that your account returns to the free rewriter.",
+      "items": [
+        {
+          "title": "The trial",
+          "body": "Where a plan offers a free trial, it is charged at $0 today and the plan's regular price starts only after the trial ends. Cancel during the trial and you pay nothing; the pricing page states each plan's trial length."
+        }
+      ]
+    },
+    {
+      "id": "when-money-comes-back",
+      "title": "When money comes back",
+      "body": "A subscription you cancel runs to the end of its paid period, so time already paid is not refunded by default. We refund in these cases: a charge made after you cancelled, a duplicate charge, or a renewal charged within 48 hours before you cancelled for a plan you no longer use. Ask through the contact form with the email on the payment and roughly when you were charged, and we handle it through Stripe.",
+      "items": [
+        {
+          "title": "What we do not refund",
+          "body": "A period you used in full is not refunded after the fact. If a paid feature is broken for you, write to us first — we would rather fix it or credit you than keep money for something you could not use."
+        }
+      ]
+    },
+    {
+      "id": "billing-problems",
+      "title": "Billing problems",
+      "body": "Wrong amount, charged twice, or a receipt you cannot find? Write through the contact form with what you were charged and when. Refunds go back to the original payment method and usually take a few days to appear on your statement."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I stop future charges?",
+      "answer": "Cancel from your account or ask us through the contact form. Once cancelled, no further renewal is charged, and you keep paid features until the period you paid for ends."
+    },
+    {
+      "question": "Can I get a refund after using a month?",
+      "answer": "A month you used in full is not refunded. We do refund charges made in error, after cancellation, or in duplicate."
+    },
+    {
+      "question": "Does cancelling delete my saved presets?",
+      "answer": "Your account returns to the free rewriter when the paid period ends. Saved presets and team phrase rules belong to the paid plans, so they stop being available then, but your browser-held rewriting history and undo rewrite records were never ours to delete."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refunds and Cancellation",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Make This Sound Professional",
+      "url": "https://makethissoundprofessional.com/"
+    },
+    "isAccessibleForFree": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Contact and Support",
+  "description": "Write to the owner of Make This Sound Professional: a rewrite that looks wrong, a missing feature, a billing question or a privacy request.",
+  "h1": "Contact and support",
+  "heroText": "The message form on this page reaches the site's owner directly. Write in English if you can; you will usually get an answer within a couple of days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "A result that looks wrong: paste the message you put in, the audience and tone you chose, and what you expected instead. A missing feature or a wording rule you wish existed. A billing question about a Pro or Team plan, ideally with the date of the charge. A privacy request, such as deleting your account email."
+    },
+    {
+      "id": "what-to-include",
+      "title": "Help the answer come faster",
+      "body": "Include the text you submitted wherever it matters, plus what you expected to get back. For billing questions, the email address on the account is enough to find the purchase."
+    },
+    {
+      "id": "not-handled",
+      "title": "What this site cannot help with",
+      "body": "It cannot write a message for you from scratch; that is a job for a drafting assistant, and this tool only rewrites what you give it. It also cannot give legal or HR advice on the content of your messages, or take payment details in any form: checkout runs entirely on Stripe's hosted page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact and support",
+    "author": {
+      "@type": "Organization",
+      "name": "Make This Sound Professional"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Make This Sound Professional"
+    },
+    "url": "https://makethissoundprofessional.com/contact/"
+  }
+}

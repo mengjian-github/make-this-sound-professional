@@ -1,0 +1,102 @@
+{
+  "title": "Cookie Notice — Make This Sound Professional",
+  "description": "The cookies Make This Sound Professional uses: none for the rewriting itself, only what the site needs to run and take payments.",
+  "h1": "Cookie Notice",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Back to the rewriter",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-we-use",
+      "title": "Cookies we use",
+      "body": "The rewriter itself needs no cookies: it works on your pasted text in your browser without setting one. The cookies this site does set exist to keep the site working and to take payments securely.",
+      "items": [
+        {
+          "title": "No tracking cookies",
+          "body": "We set no advertising or cross-site tracking cookies, and the rewriter keeps your tone presets and audience presets in your browser's local storage, not in a cookie."
+        }
+      ],
+      "table": {
+        "caption": "Cookies on this site",
+        "columns": [
+          "Purpose",
+          "What it does",
+          "Who sets it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Payments",
+              "Keeps your checkout session open while you pay for a plan",
+              "Stripe"
+            ],
+            "status": "working",
+            "recordKey": "cookie-payments",
+            "observedAt": "2026-12-23",
+            "sourceUrl": "https://stripe.com/cookies-policy/legal"
+          },
+          {
+            "cells": [
+              "Sign-in",
+              "Remembers that you are signed in to a paid plan",
+              "Make This Sound Professional"
+            ],
+            "status": "working",
+            "recordKey": "cookie-signin",
+            "observedAt": "2026-12-23",
+            "sourceUrl": "https://makethissoundprofessional.com/terms/"
+          },
+          {
+            "cells": [
+              "Site security",
+              "Protects the site against abuse and bots",
+              "Cloudflare"
+            ],
+            "status": "working",
+            "recordKey": "cookie-cloudflare",
+            "observedAt": "2026-12-23",
+            "sourceUrl": "https://www.cloudflare.com/cookie-policy/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-23"
+      }
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "You can clear or block cookies in your browser settings. Blocking the payment cookie may stop a checkout from completing; blocking the others does not affect the free rewriter at all.",
+      "items": [
+        {
+          "title": "Questions",
+          "body": "If something on this page does not match what you see in your browser, write through the contact form and tell us which browser you use."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the rewriter need cookies to work?",
+      "answer": "No. Paste your message and rewrite it without any cookie being set. Only checkout, sign-in and the site's security layer use cookies."
+    },
+    {
+      "question": "Do you use advertising trackers?",
+      "answer": "No. There are no advertising or cross-site tracking cookies on this site."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Notice",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Make This Sound Professional",
+      "url": "https://makethissoundprofessional.com/"
+    },
+    "isAccessibleForFree": true
+  }
+}
