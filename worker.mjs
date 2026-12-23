@@ -202,8 +202,9 @@ export const siteWorker = {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const apiResponse = await apiRoute(request, env, ctx);
-    if (apiResponse) return apiResponse;
+    // API routes are answered only by the createSite factory hook below
+    // (backend/api.mjs passes the site's apiRoute into it). This base
+    // page-serving path serves the asset layer alone.
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

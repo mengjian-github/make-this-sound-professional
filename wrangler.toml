@@ -1,5 +1,5 @@
 name = "makethissoundprofessional-com"
-main = "worker.mjs"
+main = "backend/api.mjs"
 compatibility_date = "2026-07-01"
 compatibility_flags = ["nodejs_compat"]
 workers_dev = true
