@@ -75,6 +75,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
 
   function run() {
     if (!canRun) {
+      setState("error");
       setStatus({ kind: "error", text: ui.emptyError });
       inputRef.current?.focus();
       return;
@@ -309,6 +310,8 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
               id="mtsp-status"
               role="status"
               aria-live="polite"
+              data-tool-output={status.kind === "error" ? "true" : undefined}
+              data-tool-output-value={status.kind === "error" ? status.text : undefined}
             >
               {status.text}
             </p>
