@@ -64,7 +64,7 @@
 
 .doc-h1 {
   font-family: var(--font-display, Georgia, serif);
-  font-size: var(--step-4);
+  font-size: var(--step-5);
   line-height: 1.1;
   margin: 0;
   color: var(--text);
@@ -189,5 +189,24 @@
 
 .doc-cta:where(:hover, :focus-visible) {
   color: var(--accent-ink, var(--accent));
+}
+
+/* The frame draws the header, title band and FAQ with hairlines and the
+   featured plan with a 1px outline shadow; the site's taste rule here is to
+   separate those surfaces with tone and space instead. */
+header.ss-header {
+  border-bottom: none;
+}
+section.doc-title-band {
+  border-bottom: none;
+}
+.ss-faq {
+  border-bottom: none;
+}
+.ss-faq-item {
+  border-top: none;
+}
+.ss-plan[data-featured] {
+  box-shadow: none;
 }
 

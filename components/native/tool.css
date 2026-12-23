@@ -1,4 +1,8 @@
 /* The tool card: one bounded panel, conventional controls, one filled primary. */
+.mtsp-lede,
+.mtsp-prose {
+  max-width: 80ch;
+}
 
 .ss-tool {
   background: var(--surface);

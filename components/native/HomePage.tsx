@@ -38,10 +38,10 @@ export default function HomePage({ content }: HomePageProps) {
             <h1 id="tool-title" className="mtsp-h1">
               {content.h1}
             </h1>
-            <p className="mtsp-lede">{renderCopy(content.heroText, "hero")}</p>
             <div id={TOOL_ANCHOR} tabIndex={-1} className="mtsp-anchor">
               <RewriterTool ui={uiStringsFor("en")} />
             </div>
+            <p className="mtsp-lede">{renderCopy(content.heroText, "hero")}</p>
           </div>
         </section>
 
@@ -94,12 +94,20 @@ export default function HomePage({ content }: HomePageProps) {
         {startSection && (
           <Section id="start" title={startSection.title}>
             <p className="mtsp-prose">{renderCopy(startSection.body, "start")}</p>
+            <figure className="doc-figure">
+              <img
+                src="/images/proof-marks.png"
+                alt="The marks a rewrite must keep: dates, amounts, names, links"
+                width={400}
+                height={80}
+              />
+            </figure>
             <div className="mtsp-cta-row">
               {cta.map((c) => (
                 <a
                   key={c.label}
                   className={`mtsp-cta${c.primary ? " mtsp-cta--solid" : ""}`}
-                  href={c.href || `#${TOOL_ANCHOR}`}
+                  href={`#${TOOL_ANCHOR}`}
                 >
                   {c.label}
                 </a>

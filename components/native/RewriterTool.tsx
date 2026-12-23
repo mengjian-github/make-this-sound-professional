@@ -237,7 +237,6 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
             type="button"
             data-jtbd-action="rewrite"
             className={`mtsp-primary${canRun ? "" : " mtsp-primary--notready"}`}
-            aria-disabled={!canRun}
             aria-busy={state === "processing"}
             onClick={run}
           >
