@@ -38,6 +38,11 @@ const MEASUREMENT_SCRIPT_HOSTS = [
   "https://www.clarity.ms", "https://*.clarity.ms",
   "https://static.cloudflareinsights.com",
   "https://plausible.io",
+  // Plausible's script origin is configured per site in lib/site-config.json's
+  // analyticsTags.plausible.src (generate-csp-manifest adds it to the
+  // manifest's hosts, and worker.mjs merges those into this header). This list
+  // only covers the default plausible.io origin when that config is absent.
+  "https://plausible.shipsolo.io",
 ];
 const MEASUREMENT_CONNECT_HOSTS = [
   ...MEASUREMENT_SCRIPT_HOSTS,

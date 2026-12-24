@@ -28,6 +28,11 @@ export const SANCTIONED_SCRIPT_URL_PREFIXES = Object.freeze([
   // Google Tag Manager's container loader (the owner's analyticsTags.gtm).
   "https://www.googletagmanager.com/gtm.js",
   "https://www.clarity.ms/tag/",
+  // Plausible: the script origin is configured per site in
+  // lib/site-config.json's analyticsTags.plausible.src (generate-csp-manifest
+  // adds it to the manifest, and worker.mjs merges it into the enforced
+  // header), so a host of this shape is only a safety net for the default
+  // plausible.io origin when that config is absent.
   "https://plausible.io/js/script.js",
   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
 ]);
