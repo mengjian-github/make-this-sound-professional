@@ -24,6 +24,7 @@ export default function PricingPage({ content }: { content: any }) {
   const plans = sections.find((s: any) => s.id === "plans");
   const comparison = sections.find((s: any) => s.id === "comparison");
   const trustLine = sections.find((s: any) => s.id === "trust-line");
+  const example = sections.find((s: any) => s.id === "example");
   const faq = content.faq ?? [];
 
   return (
@@ -109,6 +110,19 @@ export default function PricingPage({ content }: { content: any }) {
             />
           </Plans>
         </Section>
+
+        {example ? (
+          <Section id="example" title={example.title} lead={example.body || undefined}>
+            <div className="ss-example">
+              {(example.items ?? []).map((item: any) => (
+                <div key={item.title} className="ss-example-item">
+                  <h3>{item.title}</h3>
+                  <p>{item.body}</p>
+                </div>
+              ))}
+            </div>
+          </Section>
+        ) : null}
 
         {comparison?.table ? (
           <Section id="comparison" title={comparison.title}>

@@ -210,3 +210,17 @@ section.doc-title-band {
   box-shadow: none;
 }
 
+
+/* Pricing page: the reproducible Free vs Pro rewrite example. */
+.ss-example {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 80ch;
+}
+.ss-example-item h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+.ss-example-item p {
+  margin: 0;
+}
