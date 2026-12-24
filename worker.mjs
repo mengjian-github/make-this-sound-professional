@@ -73,6 +73,10 @@ export function withMeasurementHosts(policy, extraHosts = []) {
 }
 
 function loadCspManifest(env, requestUrl) {
+  // The manifest lives in the asset layer; without an assets binding (an
+  // environment that mounts this worker alone) there is no manifest to
+  // load, so answer with null instead of throwing on the fetch.
+  if (!env.ASSETS) return Promise.resolve(null);
   let cached = cspManifestCache.get(env.ASSETS);
   if (!cached) {
     cached = env.ASSETS.fetch(new URL("/__shipsite/csp.json", requestUrl))
@@ -209,8 +213,12 @@ export const siteWorker = {
     if (canonical) return Response.redirect(canonical, 308);
     // API routes are answered only by the createSite factory hook below
     // (backend/api.mjs passes the site's apiRoute into it). This base
-    // page-serving path serves the asset layer alone.
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    // page-serving path serves the asset layer alone. Without an assets
+    // binding (a harness that mounts this worker directly) there is no
+    // asset layer: answer honestly instead of throwing on the fetch.
+    const response = env.ASSETS
+      ? await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx)
+      : new Response("Service unavailable: no asset layer bound.", { status: 503, headers: { "content-type": "text/plain; charset=utf-8" } });
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -222,7 +230,10 @@ export const siteWorker = {
     // without a declared type is served as plain text, so the block message
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
-    const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+    // The platform's preview noindex: every page and redirect of a preview
+    // (any host but production's) carries the header; production carries none.
+    const preview = env.SHIPSITE_ENVIRONMENT !== "production";
+    if (preview && !headers.has("X-Robots-Tag")) headers.set("X-Robots-Tag", "noindex, nofollow");
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
