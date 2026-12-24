@@ -238,12 +238,27 @@
       "copyContractRef": "copy:d0919652708d3b118b9e7549457b791d51e59d16d434c4dbd8c3c41931967c22",
       "verdict": "not_applicable",
       "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/firm-but-polite/",
+      "contentKey": "firm-but-polite",
+      "role": "tool_variant",
+      "title": "Make This Sound Firm but Polite: Message Rewriter",
+      "description": "Make it sound firm but polite before you send: paste your message, pick the Firm tone, and get a version that keeps your deadline, numbers and refusal intact.",
+      "index": true,
+      "navLabel": "Firm but polite",
+      "lastModified": "2026-12-24",
+      "canonical": "/firm-but-polite/"
     }
   ],
   "nav": [
     {
       "label": "Rewrite",
       "href": "/"
+    },
+    {
+      "label": "Firm but polite",
+      "href": "/firm-but-polite/"
     },
     {
       "label": "Pricing",
@@ -1314,6 +1329,7 @@
   ],
   "footerNote": "Make This Sound Professional is an independent site run by its owner, with no affiliation with any writing tool brand mentioned. Rewrites are rule-based suggestions for English workplace notes; you review every change before sending.",
   "contactEmail": "hello@makethissoundprofessional.com",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1321,7 +1337,6 @@
       "google_sign_in"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-3KT4V9PSL4",
     "clarity": "zxkh8wd15j",
