@@ -269,6 +269,7 @@ export const siteWorker = {
 
 import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
 import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { fulfillStripeEvent } from "./backend/pay.mjs";
 
 // The site's own API routes live in backend/api.mjs. createSite hands the
 // page-serving worker above this single hook so /api/* is answered before
@@ -287,10 +288,7 @@ export function createSite({ apiRoute }) {
 
     const relayResponse = await handleShipsiteRelay(request, env, {
       projectId: env.SHIPSITE_PROJECT_ID,
-      fulfill: async (event, e) => {
-        const backend = await import("./backend/api.mjs");
-        return backend.fulfillStripeEvent(event, e);
-      },
+      fulfill: (event, e) => fulfillStripeEvent(event, e),
     });
     if (relayResponse) return relayResponse;
 
@@ -301,15 +299,11 @@ export function createSite({ apiRoute }) {
   return worker;
 }
 
-// Stripe fulfillment lives in backend/api.mjs beside the site's webhook: both
-// /api/pay/webhook (signature-verified) and /api/pay/relay (relay-verified)
-// hand an already-verified event to the same shared code, which has no
-// signature checks of its own. Resolved lazily to keep the circular import
-// (api.mjs imports createSite from here) from running at module load.
-async function fulfillStripeEvent(event, env) {
-  const backend = await import("./backend/api.mjs");
-  return backend.fulfillStripeEvent(event, env);
-}
+// Stripe fulfillment lives in backend/pay.mjs: both /api/pay/webhook
+// (signature-verified) and /api/pay/relay (relay-verified) hand an
+// already-verified event to the same shared code, which has no signature
+// checks of its own. Imported statically at the top, so backend/api.mjs never
+// has to import this module's site factory at load time.
 
 // A harness that mounts this worker directly (the build check's tool smoke,
 // a bare `wrangler dev`) still gets the site's API routes: the default export

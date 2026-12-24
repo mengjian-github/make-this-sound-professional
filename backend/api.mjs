@@ -6,6 +6,7 @@
 // The tool itself runs entirely in the visitor's browser and never posts.
 
 import { createSite } from "../worker.mjs";
+import { fulfillStripeEvent } from "./pay.mjs";
 
 // ---------------------------------------------------------------------------
 // helpers
@@ -171,6 +172,14 @@ function signInConfig() {
 
 function notConfigured(detail) {
   return json({ error: "not_configured", detail }, 503);
+}
+
+/** True only when the caller wants JSON (a fetch), not a browser navigation. */
+function wantsJson(request) {
+  const mode = (request.headers.get("sec-fetch-mode") || "").toLowerCase();
+  if (mode === "navigate" || mode === "nested-navigate") return false;
+  const accept = (request.headers.get("accept") || "").toLowerCase();
+  return accept.includes("application/json") && !accept.includes("text/html");
 }
 
 // ---------------------------------------------------------------------------
@@ -581,7 +590,13 @@ async function payWebhook(request, env) {
   } catch {
     return json({ error: "bad_request" }, 400);
   }
-  await fulfillStripeEvent(event, env);
+  try {
+    await fulfillStripeEvent(event, env);
+  } catch {
+    // Unfulfilled: report failure so Stripe retries; the shared code has
+    // already not answered {received:true} to the relay.
+    return json({ error: "fulfillment_failed" }, 500);
+  }
   return json({ received: true });
 }
 
@@ -609,7 +624,19 @@ async function apiRoute(request, env, _ctx) {
 
   if (path === "/api/auth/config") return signInConfig();
   if (path === "/api/auth/google/start" || path === "/api/auth/google/callback") {
-    return notConfigured("Google sign-in is not connected on this site yet.");
+    // The original direct Google handlers, reached only when the sign-in
+    // bridge is not bound (handleShipsiteAuth returned null). No configured
+    // client on this site, so the flow cannot start: a browser is redirected
+    // to the site's own explanation and a script gets JSON 409 — never a
+    // dead link, never a broker error fallback.
+    if (wantsJson(request)) {
+      return json({ error: "google_auth_not_configured" }, 409);
+    }
+    const origin = new URL(request.url).origin;
+    return new Response(null, {
+      status: 302,
+      headers: { Location: `${origin}/?signin=unavailable`, "Cache-Control": "no-store" },
+    });
   }
   if (path === "/api/auth/me") return sessionMe(request, env);
   if (path === "/api/auth/logout") return sessionLogout(request, env);
