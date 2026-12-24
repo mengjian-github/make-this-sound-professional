@@ -302,6 +302,9 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                   {ui.clearLabel}
                 </button>
               </div>
+              <p className="mtsp-feedback">
+                Was this rewrite useful? <a href="/contact/">Tell us</a> what worked and what did not.
+              </p>
             </div>
           ) : null}
           {status ? (

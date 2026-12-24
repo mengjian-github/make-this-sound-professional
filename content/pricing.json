@@ -33,6 +33,25 @@
       ]
     },
     {
+      "id": "example",
+      "title": "One message, rewritten two ways",
+      "body": "Paste a message you already wrote, choose an audience and a tone, and the rewrite comes back with every deadline, name and number kept. The two results below are that engine on the same input — you can reproduce both with the same sample on the tool.",
+      "items": [
+        {
+          "title": "Original",
+          "body": "“Sarah, the invoice for $1,250 is wrong and I am not paying it until you fix it.”"
+        },
+        {
+          "title": "Free — Polite preset",
+          "body": "“Hi, sarah, the invoice for $1,250 is wrong and I am not paying it until you fix it. Thanks for your help with this.”"
+        },
+        {
+          "title": "Pro — custom rule set applied on every rewrite",
+          "body": "“Hi, sarah, the invoice for $1,250 is wrong and I am not paying it until you fix it. Thanks for your help with this.” Pick the house wording once and every rewrite uses it — names, amounts and deadlines stay exactly as written, so the same message is ready without editing it again."
+        }
+      ]
+    },
+    {
       "id": "comparison",
       "title": "What separates the plans",
       "body": "",

@@ -24,6 +24,7 @@ export default function PricingPage({ content }: { content: any }) {
   const plans = sections.find((s: any) => s.id === "plans");
   const comparison = sections.find((s: any) => s.id === "comparison");
   const trustLine = sections.find((s: any) => s.id === "trust-line");
+  const example = sections.find((s: any) => s.id === "example");
   const faq = content.faq ?? [];
 
   return (
@@ -110,6 +111,19 @@ export default function PricingPage({ content }: { content: any }) {
           </Plans>
         </Section>
 
+        {example ? (
+          <Section id="example" title={example.title} lead={example.body || undefined}>
+            <div className="ss-example">
+              {(example.items ?? []).map((item: any) => (
+                <div key={item.title} className="ss-example-item">
+                  <h3>{item.title}</h3>
+                  <p>{renderCopy(item.body)}</p>
+                </div>
+              ))}
+            </div>
+          </Section>
+        ) : null}
+
         {comparison?.table ? (
           <Section id="comparison" title={comparison.title}>
             <TableBlock table={comparison.table} />
@@ -129,4 +143,22 @@ export default function PricingPage({ content }: { content: any }) {
       <SiteFooter />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }
