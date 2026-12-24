@@ -134,9 +134,15 @@
   background: var(--accent-deep, #2c0f23);
 }
 .mtsp-primary--notready {
-  background: var(--accent-soft, #e8d3de);
-  color: var(--accent-ink-soft, #7a4a68);
-  cursor: not-allowed;
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+}
+.mtsp-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
 }
 .mtsp-primary[aria-busy="true"] {
   cursor: progress;

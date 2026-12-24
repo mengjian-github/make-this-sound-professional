@@ -1,5 +1,5 @@
 {
-  "title": "Pricing: Free Rewriter and Paid Team Features",
+  "title": "Professional Rewriter Pricing: Free Rewriter and Paid Team Features",
   "description": "The rewrite is free with no quota. Paid plans add saved presets, custom phrase rules and a shared team rule library, from $9/month with a 7-day free trial.",
   "h1": "Pricing: start free, pay only to save and share",
   "heroText": "Everyone rewrites free, with no quota and no sign-up. The plans below are for people who keep fixing the same kinds of messages and want their preferred wording saved, applied on every rewrite, or shared with a team. The billing toggle opens on monthly; yearly works out to ten months' price.",
@@ -92,13 +92,13 @@
     {
       "id": "trust-line",
       "title": "Payments",
-      "body": "Checkout is hosted by Stripe. Card, Apple Pay, Google Pay and Link accepted."
+      "body": "Checkout is hosted by Stripe."
     }
   ],
   "faq": [
     {
       "question": "What does the 7-day free trial charge?",
-      "answer": "$0 today. On day 8 it becomes the regular $9/month unless you cancel, and you can cancel anytime before that, with no charge for the trial itself."
+      "answer": "$0 today. On day 8 it becomes the regular monthly price unless you cancel — you can cancel anytime before that, and the trial itself charges nothing."
     },
     {
       "question": "How do I cancel?",
@@ -110,7 +110,7 @@
     },
     {
       "question": "Can I switch between monthly and yearly?",
-      "answer": "Yes, at any time from the billing portal. Yearly billing works out to ten months' price, which is the 17% saving shown on the yearly cards."
+      "answer": "Yes, at any time from the billing portal. Yearly billing works out to ten months' price."
     },
     {
       "question": "How is payment taken?",

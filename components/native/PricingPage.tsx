@@ -13,7 +13,7 @@ import { DocTitle, DocTable as TableBlock } from "./pages";
 function ComingSoon({ plan }: { plan: string }) {
   return (
     <p className="ss-plan-terms" data-plan-coming-soon={plan}>
-      Paid plan — coming soon. The rewrite stays free meanwhile.
+      Paid plan — coming soon.
     </p>
   );
 }
@@ -58,7 +58,7 @@ export default function PricingPage({ content }: { content: any }) {
               name="Pro"
               price="$0"
               period="today"
-              terms="Then $9/month, cancel anytime. 7-day free trial."
+              terms="7-day free trial. Cancel anytime."
               featured
               features={[
                 "Everything in Free, still on your device",
@@ -98,7 +98,7 @@ export default function PricingPage({ content }: { content: any }) {
               name="Team yearly"
               price="$15.83"
               period="/month"
-              terms="Billed $190 yearly. Save 17% against monthly."
+              terms="Billed $190 yearly."
               billing="year"
               features={[
                 "The same Team entitlements",
