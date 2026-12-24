@@ -1313,6 +1313,7 @@
     }
   ],
   "footerNote": "Make This Sound Professional is an independent site run by its owner, with no affiliation with any writing tool brand mentioned. Rewrites are rule-based suggestions for English workplace notes; you review every change before sending.",
+  "contactEmail": "hello@makethissoundprofessional.com",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1320,6 +1321,7 @@
       "google_sign_in"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-3KT4V9PSL4",
     "clarity": "zxkh8wd15j",
