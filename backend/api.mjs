@@ -346,7 +346,7 @@ async function sessionLogout(request, env) {
 // ALREADY VERIFIED event; no secret check happens in here.
 // ---------------------------------------------------------------------------
 
-async function fulfillStripeEvent(event, env) {
+export async function fulfillStripeEvent(event, env) {
   if (!env.DB) return false;
   const type = event?.type || "";
   const data = event?.data?.object || {};
