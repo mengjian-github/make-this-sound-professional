@@ -52,6 +52,7 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-9d3de874-0b4-make-this-sound.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj-9d3de874-0b4"
 
 [env.production]
 name = "makethissoundprofessional-com"

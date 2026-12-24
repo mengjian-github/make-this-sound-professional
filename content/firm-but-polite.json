@@ -108,6 +108,306 @@
       "id": "facts-and-boundaries",
       "title": "Facts and boundaries stay as written",
       "body": "Dates, amounts, names, links, quotes and refusals are kept as written. The tool rewrites tone rather than filling gaps with its own guesses. If it is unsure how to make a change safely, it returns your original text instead.\n\nPaste the message you are about to send, keep Firm selected, and [Rewrite](#tool)."
+    },
+    {
+      "id": "worked-example",
+      "title": "A full worked example: chasing an overdue deliverable",
+      "body": "Walk through one realistic exchange. Nora manages a design studio; Owen leads a contractor's build team and owes revised floor plans before a permit submission. Her first draft apologises twice, buries the date beneath a compliment and offers escape routes. Compare each stage below to see how the rewrite keeps obligations, figures and consequences while removing the static.",
+      "items": [
+        {
+          "title": "Step 1: the draft",
+          "body": "Original draft: “Hi Owen, hope your week is going well! I know things are crazy over there, and I really don't want to be a nuisance, but I was just wondering whether the revised floor plans might possibly be ready soonish? The permit office needs them, though I'm sure they'll be flexible if we're a bit late. No pressure at all!”"
+        },
+        {
+          "title": "Step 2: find the request and the date",
+          "body": "Underline the actual ask: send revised floor plans. Identify the deadline hiding behind “soonish” and the permit office's schedule. Everything before that clause — greeting filler, flattery, self-deprecation — is scaffolding. Removing it costs the reader nothing because it carries no commitment."
+        },
+        {
+          "title": "Step 3: the firm but polite rewrite",
+          "body": "“Hi Owen, please send the revised floor plans by Wednesday noon so we can lodge the permit submission before the Friday cutoff.” The request leads, the date is concrete, the reason is factual. Politeness survives through “please” and an ordinary greeting; firmness arrives through precision rather than volume."
+        },
+        {
+          "title": "Step 4: follow-up if the date slips",
+          "body": "If Wednesday passes silently, avoid sarcasm and repeated apologies. Try: “The floor plans were due Wednesday noon. Please send them today and confirm the revised lodging date.” Two sentences, one reminder, one consequence. Escalation adds clarity about deadlines, never insults about character."
+        },
+        {
+          "title": "Step 5: correcting the record afterwards",
+          "body": "Suppose Owen replies blaming the delay on unclear briefs. Answer with chronology: “The brief was approved on 3 March. The drawings were scheduled for 19 March and arrived on 26 March. Please confirm the new submission slot.” Facts, dates and a question outperform adjectives such as unacceptable or disappointing."
+        },
+        {
+          "title": "Step 6: check before sending",
+          "body": "Read aloud. Highlight every numeral, name, date and promise; they must match your draft exactly. Ask whether a stranger could act after reading only the first sentence. If not, move the request upward, delete pleasantries, and stop editing before politeness turns stiff."
+        }
+      ]
+    },
+    {
+      "id": "decision-criteria",
+      "title": "Deciding when firmness is the right register",
+      "body": "Firm is a practical choice, not a personality. These criteria help you judge whether a direct rewrite suits the situation or whether a warmer template serves better.",
+      "items": [
+        {
+          "title": "A commitment already exists",
+          "body": "When a contract, ticket, schedule or earlier email established an obligation, stating it plainly is fair and expected. Firm wording simply restates the agreement; the recipient is not surprised by a brand-new demand."
+        },
+        {
+          "title": "Repetition has occurred",
+          "body": "First reminders can stay gentle. Once you have asked twice about the same invoice, approval or handoff, remove elaborate hedging: repetition plus long apologies signals that the request is optional."
+        },
+        {
+          "title": "The reader needs a decision",
+          "body": "Questions that invite “maybe later” waste everyone's calendar. If someone must approve budget, choose a vendor or sign a change order by Thursday, say so directly and name the consequence of silence."
+        },
+        {
+          "title": "Your own authority is limited",
+          "body": "Firmness is not a substitute for permission. If you lack sign-off, write: “I support this proposal, though the final decision rests with finance.” Never imply authority you do not hold; credibility erodes faster than popularity."
+        },
+        {
+          "title": "The relationship is new",
+          "body": "Early contact benefits from warmth, yet clarity still matters. Pair a courteous opening with an unambiguous request. Politeness and vagueness are not synonyms; newcomers often appreciate knowing exactly what happens next."
+        },
+        {
+          "title": "Emotions run high",
+          "body": "When you feel angry, write the honest angry version privately, then run the civil draft through the rewriter. Check that every sentence describes behaviour and consequences rather than motives or character."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Troubleshooting rewrites that feel off",
+      "body": "A result that reads strangely usually traces to one predictable cause. Work through these symptoms before sending.",
+      "items": [
+        {
+          "title": "The rewrite sounds cold or rude",
+          "body": "Often the original contained no greeting. Add a brief opening yourself — “Hi Priya,” — and one human sentence, then keep the body direct. Politeness markers such as please, thank you and a courteous sign-off carry more goodwill than stacked apologies."
+        },
+        {
+          "title": "A date or figure disappeared",
+          "body": "Restore it immediately from your source text. Never trust a paraphrase for deadlines, currencies, percentages, room numbers or version identifiers. Verify numerals character by character, especially 15 versus 50 or 12 March versus 21 March."
+        },
+        {
+          "title": "A refusal turned into a promise",
+          "body": "Words like perhaps, reconsider, revisit or let me think can accidentally commit you later. Replace them with the boundary you intended: “I cannot attend the June session.” If the rewrite hedges a boundary, tighten it manually."
+        },
+        {
+          "title": "The message grew longer",
+          "body": "Direct editing should shorten padding, not stretch the core. Delete clauses that explain feelings. If three sentences still repeat one request, keep the earliest clear statement and cut the rest."
+        },
+        {
+          "title": "The template changed your meaning",
+          "body": "Templates illustrate structure; they are not mandates. Paste your own wording first, choose the closest template for phrasing ideas, then judge the output against your original facts before accepting it."
+        },
+        {
+          "title": "You cannot paste text",
+          "body": "Some browsers block clipboard access on insecure or embedded pages. Use keyboard paste instead, or type a short excerpt. The rewriter works offline inside the tab and never uploads drafts to a server."
+        },
+        {
+          "title": "The tone still feels passive",
+          "body": "Look for constructions such as it was decided, mistakes were made or a decision will be communicated. Name the actor and action: “Finance approved the invoice on Monday” or “Please approve the invoice by Monday.”"
+        },
+        {
+          "title": "You dread pressing send",
+          "body": "Dread usually signals ambiguity, not harshness. Read the first sentence aloud; if it names the request and deadline, you have done your part. Courtesy does not require pre-emptive surrender."
+        }
+      ]
+    },
+    {
+      "id": "phrase-reference",
+      "title": "Phrase reference: weak padding and its direct replacement",
+      "body": "Keep this list beside your draft when editing by hand. Every entry preserves the underlying request while trimming self-protective padding.",
+      "items": [
+        {
+          "title": "“Just checking in”",
+          "body": "Replace with: “Please confirm the status of invoice 482 by Friday.” Checking in names no action; confirming names the document and the date."
+        },
+        {
+          "title": "“Sorry to bother you”",
+          "body": "Replace with: “I need your approval on the travel budget today.” Apologising for making a request suggests the request itself is an imposition."
+        },
+        {
+          "title": "“Whenever you get a chance”",
+          "body": "Replace with: “Please reply by Tuesday at noon.” Vague timing converts a task into an optional favour and invites delay."
+        },
+        {
+          "title": "“I was just wondering if maybe”",
+          "body": "Replace with: “Could you send the signed contract by Thursday?” One question, one artefact, one date."
+        },
+        {
+          "title": "“No pressure at all”",
+          "body": "Replace with: “This blocks the launch review.” If timing genuinely does not matter, omit the clause entirely instead of disclaiming urgency."
+        },
+        {
+          "title": "“As per my last email”",
+          "body": "Replace with: “Please answer the two questions in my message of 4 May.” Reference the date and items; the reproach disappears while accountability remains."
+        },
+        {
+          "title": "“It would be great if you could”",
+          "body": "Replace with: “Please complete the handover checklist before your holiday.” Describe the deliverable directly rather than implying a preference."
+        },
+        {
+          "title": "“I hate to say no, but”",
+          "body": "Replace with: “I cannot join the panel this quarter.” Announce the boundary; do not perform guilt about it."
+        },
+        {
+          "title": "“I might be wrong, but”",
+          "body": "Replace with: “The total appears to be $2,480; please verify the line items.” State the observation and request the check."
+        },
+        {
+          "title": "“Can you possibly help me out”",
+          "body": "Replace with: “Can you cover the 3 pm briefing on Wednesday?” Specify the task, clock time and weekday so the reader can answer yes or no immediately."
+        },
+        {
+          "title": "“Please try to prioritise this”",
+          "body": "Replace with: “Please finish the accessibility audit before 14 June.” Priority becomes a dated obligation that can be tracked."
+        },
+        {
+          "title": "“Thanks in advance for your patience”",
+          "body": "Replace with: “Thank you for rescheduling; the revised date is 9 July.” Thank people for what happened, not for tolerance you expect them to extend."
+        }
+      ]
+    },
+    {
+      "id": "situations",
+      "title": "Situations where this rewrite fits",
+      "body": "Workplace writing spans industries and hierarchies. These sketches show what changes when the same firmness travels into different settings.",
+      "items": [
+        {
+          "title": "Freelance invoicing",
+          "body": "A photographer emails: “I absolutely hate chasing money, but invoice 771, which covered the April product shoot, is now twenty-nine days overdue under our thirty-day terms. Please arrange payment of $1,850 by Friday, or tell me what approval step remains.”"
+        },
+        {
+          "title": "Project management",
+          "body": "A coordinator writes to a vendor: “The integration build slipped from 6 June to 13 June. Please confirm the new test window today so the training sessions can move without cancelling attendees.”"
+        },
+        {
+          "title": "Teaching and tutoring",
+          "body": "A lecturer addresses an absent student: “You missed the second seminar and the assignment closes on 12 May. Please submit the form today and book a tutorial slot this week.”"
+        },
+        {
+          "title": "Healthcare administration",
+          "body": "A clinic scheduler replies: “The appointment on 21 May requires rescheduling because the consultant is on leave. Please confirm a Tuesday or Thursday slot before 5 pm tomorrow.”"
+        },
+        {
+          "title": "Sales and procurement",
+          "body": "A buyer writes: “Your quote expired on 30 April. Please confirm whether the unit price of $140 still holds, or issue a revised quotation before Thursday.”"
+        },
+        {
+          "title": "Hiring and interviews",
+          "body": "A candidate replies: “Thank you for the offer. I can start on 1 September at the stated salary of $92,000. Please send the written contract by Friday so I can sign before my current notice ends.”"
+        },
+        {
+          "title": "Repairing a mistake",
+          "body": "A designer writes: “The proof I sent yesterday shows the wrong sponsor logo above the fold. Please replace it with the file attached here and confirm once updated.”"
+        },
+        {
+          "title": "Internal boundaries",
+          "body": "An engineer writes: “I cannot take on the migration before 10 June because the billing release needs two testers. Please assign a second reviewer if the deadline cannot move.”"
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-edge-cases",
+      "title": "Troubleshooting edge cases",
+      "body": "When output surprises you, match the symptom to its cause below.",
+      "items": [
+        {
+          "title": "Slang vanished",
+          "body": "Regional slang, in-jokes or internet abbreviations confuse meaning checks, so substitute plain synonyms beforehand."
+        },
+        {
+          "title": "Bullets flattened",
+          "body": "Paste each bullet on its own line with a hyphen; separate paragraphs with a blank line so structure survives."
+        },
+        {
+          "title": "Quoted clause rewritten",
+          "body": "Wrap legal wording, contract excerpts, statutory text or safety instructions inside quotation marks; citations remain untouched."
+        },
+        {
+          "title": "Bilingual note",
+          "body": "Write Spanish, French, German, Japanese or Korean characters normally. Punctuation adapts, yet non-English phrasing is preserved rather than translated."
+        },
+        {
+          "title": "Signature stripped",
+          "body": "Sign-offs disappear when terse mode treats them as padding. Re-add your closing, phone number, department or office hours manually."
+        },
+        {
+          "title": "Acronyms expanded",
+          "body": "Shorthand like PTO, SLA, RFP, ASAP, FYI, EOD or KPI occasionally triggers rewording; capitalise unfamiliar acronyms so they register as nouns."
+        },
+        {
+          "title": "Structured table moved",
+          "body": "Tab-separated columns or CSV rows lose alignment inside prose; keep schedules, rota grids or budget columns outside the tool."
+        },
+        {
+          "title": "Mixed urgency",
+          "body": "Two requests sharing one mailbox message compete for focus. Split unrelated asks into separate paragraphs, each with its own deadline."
+        }
+      ]
+    },
+    {
+      "id": "channel-and-format",
+      "title": "Match the channel and keep the format clean",
+      "body": "Grammar, register and layout matter once the wording is direct. Use these checks when your message goes through chat software, issue trackers, shared documents or an internal wiki instead of electronic mail.",
+      "items": [
+        {
+          "title": "Chat and instant messaging",
+          "body": "Keep greetings minimal, put the ask in the opening clause and avoid fragmented threads. Replace ambiguous emoji shrugs with a stated date and a named owner. Quote the exact ticket identifier so colleagues search less."
+        },
+        {
+          "title": "Project trackers and bug reports",
+          "body": "Lead with reproduction steps, observed behaviour and expected outcome. Strip emotional adjectives from the summary field; attach screenshots separately. Assign severity honestly and mention blocked colleagues explicitly."
+        },
+        {
+          "title": "Shared documents and wikis",
+          "body": "Write headings as instructions, not hints. Number revision notes, date your comments and delete stale drafts. Cross-reference related spreadsheets by filename so future readers navigate without asking."
+        },
+        {
+          "title": "Invoices, purchase orders and collections",
+          "body": "State reference numbers, due dates and accepted settlement methods. Avoid apologetic preambles that weaken enforcement; cite the original agreement politely. List overdue balances plainly and propose one concrete deadline."
+        },
+        {
+          "title": "Meeting invitations and follow-ups",
+          "body": "Name the decision required, allocate minutes realistically and circulate preparatory reading beforehand. Summarise commitments afterward with owners and milestones, then archive recordings rather than relying on memory."
+        }
+      ]
+    },
+    {
+      "id": "editorial-checklist",
+      "title": "A final check before you send",
+      "intro": "Run this pass over any draft once the tone feels right, so the message reads clean as well as steady.",
+      "items": [
+        {
+          "title": "Read it aloud",
+          "body": "Speaking the draft exposes clumsy rhythm, accidental sarcasm and sentences that sprawl. Anywhere your voice trips, tighten the clause or split the sentence in half."
+        },
+        {
+          "title": "Count the asks",
+          "body": "A message carrying four requests gets ignored. Pick the single outcome you need, state it plainly, and park the rest for a later note."
+        },
+        {
+          "title": "Name the deadline",
+          "body": "Vague urgency invites delay. Give a concrete date, hour or working day, then explain why that moment matters to the project or the customer."
+        },
+        {
+          "title": "Cut repeated adjectives",
+          "body": "Words such as urgent, immediately and asap stack up without adding weight. One precise verb such as approve, reschedule or confirm does far more work."
+        },
+        {
+          "title": "Check names and figures",
+          "body": "Verify spelling of people, invoice numbers, quantities and dates. A firm note loses authority when a sum or surname is mistaken."
+        },
+        {
+          "title": "Offer one route forward",
+          "body": "Close with a clear next step: a call, a revised quote, a decision by Friday. The recipient should never wonder what happens after reading."
+        },
+        {
+          "title": "Keep a copy warm",
+          "body": "File the sent version beside your notes. If the issue escalates, earlier wording proves you stayed measured, factual and reasonable throughout."
+        },
+        {
+          "title": "Sleep on angry drafts",
+          "body": "Revisit heated replies after twenty minutes. Cooling down lets you remove blame while preserving the boundary and the consequence you described."
+        }
+      ]
     }
   ],
   "faq": [
@@ -134,6 +434,94 @@
     {
       "question": "Can I change the result before I send it?",
       "answer": "Yes. Edit the result directly, undo an earlier version, copy the text or export it as a TXT file."
+    },
+    {
+      "question": "What happens if my message is already firm?",
+      "answer": "The rewrite removes padding without inventing aggression. Already concise wording often changes very little."
+    },
+    {
+      "question": "Does the tool keep my greeting and sign-off?",
+      "answer": "Standard openings and closings remain when they are part of the wording you paste; filler between them is trimmed."
+    },
+    {
+      "question": "Can I use it for a text message or chat post?",
+      "answer": "Yes. Short channels benefit most from naming the ask and the deadline without stacked hedging."
+    },
+    {
+      "question": "Which template should I pick for a first reminder?",
+      "answer": "Holding a deadline suits calendar-driven asks, while asking for a change fits pricing, scope or scheduling corrections."
+    },
+    {
+      "question": "Can I draft in another language?",
+      "answer": "Rewriting preserves the language you paste and does not translate between tongues."
+    },
+    {
+      "question": "What is the difference between Firm and a softer tone?",
+      "answer": "Softer pairings retain more optionality and relationship language; Firm leads with the request and the boundary."
+    },
+    {
+      "question": "Will it add words like urgent or immediately?",
+      "answer": "No. Urgency appears only when your own wording conveys it, through dates or consequences."
+    },
+    {
+      "question": "How do I save the edited version?",
+      "answer": "Copy the result or export it as a plain TXT file, then paste it into your email client or messaging app."
+    },
+    {
+      "question": "Will it translate my note?",
+      "answer": "No. Multilingual drafts emerge in their original language; translation belongs to dedicated software."
+    },
+    {
+      "question": "Does punctuation matter?",
+      "answer": "Exclamation stacks, ellipses and repeated question marks indicate timidity, so terse rewriting trims excess marks while preserving question intent."
+    },
+    {
+      "question": "Should I include context?",
+      "answer": "Brief background helps disambiguate sarcasm, irony or cultural politeness customs, though lengthy histories dilute the request."
+    },
+    {
+      "question": "What about emojis?",
+      "answer": "Smileys, thumbs-up symbols and reaction stickers read as informal padding; delete decorative emoji while keeping signposts and em-dashes sensible."
+    },
+    {
+      "question": "Can I paste meeting minutes?",
+      "answer": "Summaries describing decisions benefit from numbered actions, owner names, budget figures and explicit due dates written plainly."
+    },
+    {
+      "question": "How do I preserve humour?",
+      "answer": "Wry remarks, playfulness and warmth vanish under strict directness; request neutral phrasing first, then sprinkle intended levity back by hand."
+    },
+    {
+      "question": "Will the rewrite destroy my formatting?",
+      "answer": "Paragraph breaks survive; lists and quotation marks stay recognizable, though exotic styling such as coloured highlights should be reapplied manually."
+    },
+    {
+      "question": "Should I include spoilers or confidential details?",
+      "answer": "Anything typed remains inside your device, yet sensible practice still means omitting passwords, salary bands and personal identifiers before sharing exported files."
+    },
+    {
+      "q": "How do I stay polite when a client ignores three reminders?",
+      "a": "Switch channel and shorten the note. Quote the original date, restate the outstanding deliverable, name the consequence of delay and propose one specific deadline, without sarcasm or blame."
+    },
+    {
+      "q": "Should I apologise for being firm?",
+      "a": "No. A brief courtesy is fine, yet apologising for having standards weakens the request. Replace sorry with thanks for your help and the recipient hears confidence rather than guilt."
+    },
+    {
+      "q": "What if culture expects softer wording?",
+      "a": "Adjust indirectness, not clarity. Use a gentler opener and more context, but keep the decision, date and responsible person explicit so nobody guesses the outcome."
+    },
+    {
+      "q": "How do I correct my own mistake firmly?",
+      "a": "Own the error in one sentence, explain the fix and give a revised timeline. Avoid over-explaining or self-punishment; readers trust ownership paired with action."
+    },
+    {
+      "q": "Can I use humour to soften a boundary?",
+      "a": "Sparingly, and only when the relationship already holds warmth. Sarcasm travels badly through email, so leave jokes out of invoices, escalations and performance notes."
+    },
+    {
+      "q": "How long should a workplace email run?",
+      "a": "Aim for three short paragraphs: context, request and deadline. Anything longer belongs in an attachment or a meeting where questions get answered directly."
     }
   ]
 }

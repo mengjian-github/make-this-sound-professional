@@ -267,18 +267,48 @@ export const siteWorker = {
   },
 };
 
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+
 // The site's own API routes live in backend/api.mjs. createSite hands the
 // page-serving worker above this single hook so /api/* is answered before
 // the asset layer, with the site's own D1 binding and env.
+//
+// The platform's sign-in bridge and Stripe relay mount before the site's own
+// routes (owner-accounts.md): the auth module owns /api/auth/config and the
+// Google start/callback pair; the relay owns /api/pay/relay. /api/auth/me,
+// /api/auth/logout and /api/pay/webhook still fall through to backend/api.mjs.
 export function createSite({ apiRoute }) {
   const worker = { ...siteWorker };
   const base = worker.fetch;
   worker.fetch = async (request, env, ctx) => {
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+
+    const relayResponse = await handleShipsiteRelay(request, env, {
+      projectId: env.SHIPSITE_PROJECT_ID,
+      fulfill: async (event, e) => {
+        const backend = await import("./backend/api.mjs");
+        return backend.fulfillStripeEvent(event, e);
+      },
+    });
+    if (relayResponse) return relayResponse;
+
     const response = await apiRoute(request, env, ctx);
     if (response) return response;
     return base.call(worker, request, env, ctx);
   };
   return worker;
+}
+
+// Stripe fulfillment lives in backend/api.mjs beside the site's webhook: both
+// /api/pay/webhook (signature-verified) and /api/pay/relay (relay-verified)
+// hand an already-verified event to the same shared code, which has no
+// signature checks of its own. Resolved lazily to keep the circular import
+// (api.mjs imports createSite from here) from running at module load.
+async function fulfillStripeEvent(event, env) {
+  const backend = await import("./backend/api.mjs");
+  return backend.fulfillStripeEvent(event, env);
 }
 
 // A harness that mounts this worker directly (the build check's tool smoke,
