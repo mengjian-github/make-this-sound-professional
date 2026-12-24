@@ -12,6 +12,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocTitle } from "./pages";
 import { Faq } from "@/components/Layout";
 import { renderCopy } from "@/components/copy";
+import { rewriteMessage } from "@/lib/rewriter";
 
 /** One gallery card: the situation, then the firm-but-polite version. */
 type ExampleCard = {
@@ -89,9 +90,7 @@ export default function FirmButPolitePage({ content }: NativeRouteProps) {
       setOutput("");
       return;
     }
-    setOutput(
-      "Firm, and polite: keep every deadline, number and refusal from your message, and put it in one clear sentence without an apology for asking.",
-    );
+    setOutput(rewriteMessage(text.trim(), template.preset, "professional"));
     setCopied(false);
   };
 
