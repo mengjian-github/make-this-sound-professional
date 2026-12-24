@@ -30,7 +30,7 @@ export default function PricingPage({ content }: { content: any }) {
     <>
       <SiteEvents />
       <SiteHeader />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <DocTitle h1={content.h1} lede={hero?.description} />
 
         <Section id="plans" title={plans?.title ?? "Plans"} lead={plans?.body || undefined}>

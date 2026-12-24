@@ -25,6 +25,14 @@
 .ss-skip:focus {
   left: 0;
 }
+/* The link's own jump moves the hash but leaves focus on the link, so the
+ * next Tab starts over from the header; the landing element is made
+ * focusable (site code, see SiteChrome) so activation moves the visitor to
+ * the start of the content. */
+#main:focus,
+#main:focus-visible {
+  outline: none;
+}
 .ss-brand {
   display: inline-flex;
   align-items: center;

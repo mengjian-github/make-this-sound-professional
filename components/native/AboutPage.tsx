@@ -9,7 +9,7 @@ export default function AboutPage({ content }: NativeRouteProps) {
   return (
     <>
       <SiteHeader />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <DocTitle h1={content.h1} lede={content.heroText || undefined} />
         <div className="doc-body">{renderSections(content)}</div>
         <div className="doc-body">

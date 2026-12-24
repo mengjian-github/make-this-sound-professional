@@ -110,7 +110,7 @@ export default function FirmButPolitePage({ content }: NativeRouteProps) {
   return (
     <>
       <SiteHeader />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <DocTitle h1={content.h1} lede={content.heroText || undefined} />
 
         {gallery ? (

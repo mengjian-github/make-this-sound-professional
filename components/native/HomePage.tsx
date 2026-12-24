@@ -31,7 +31,7 @@ export default function HomePage({ content }: HomePageProps) {
   return (
     <>
       <SiteHeader />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         {/* First screen: the tool's title as one compact line, then the tool. */}
         <section className="mtsp-hero" aria-labelledby="tool-title">
           <div className="mtsp-hero__inner">
