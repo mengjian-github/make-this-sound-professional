@@ -500,28 +500,28 @@
       "answer": "Anything typed remains inside your device, yet sensible practice still means omitting passwords, salary bands and personal identifiers before sharing exported files."
     },
     {
-      "q": "How do I stay polite when a client ignores three reminders?",
-      "a": "Switch channel and shorten the note. Quote the original date, restate the outstanding deliverable, name the consequence of delay and propose one specific deadline, without sarcasm or blame."
+      "question": "How do I stay polite when a client ignores three reminders?",
+      "answer": "Switch channel and shorten the note. Quote the original date, restate the outstanding deliverable, name the consequence of delay and propose one specific deadline, without sarcasm or blame."
     },
     {
-      "q": "Should I apologise for being firm?",
-      "a": "No. A brief courtesy is fine, yet apologising for having standards weakens the request. Replace sorry with thanks for your help and the recipient hears confidence rather than guilt."
+      "question": "Should I apologise for being firm?",
+      "answer": "No. A brief courtesy is fine, yet apologising for having standards weakens the request. Replace sorry with thanks for your help and the recipient hears confidence rather than guilt."
     },
     {
-      "q": "What if culture expects softer wording?",
-      "a": "Adjust indirectness, not clarity. Use a gentler opener and more context, but keep the decision, date and responsible person explicit so nobody guesses the outcome."
+      "question": "What if culture expects softer wording?",
+      "answer": "Adjust indirectness, not clarity. Use a gentler opener and more context, but keep the decision, date and responsible person explicit so nobody guesses the outcome."
     },
     {
-      "q": "How do I correct my own mistake firmly?",
-      "a": "Own the error in one sentence, explain the fix and give a revised timeline. Avoid over-explaining or self-punishment; readers trust ownership paired with action."
+      "question": "How do I correct my own mistake firmly?",
+      "answer": "Own the error in one sentence, explain the fix and give a revised timeline. Avoid over-explaining or self-punishment; readers trust ownership paired with action."
     },
     {
-      "q": "Can I use humour to soften a boundary?",
-      "a": "Sparingly, and only when the relationship already holds warmth. Sarcasm travels badly through email, so leave jokes out of invoices, escalations and performance notes."
+      "question": "Can I use humour to soften a boundary?",
+      "answer": "Sparingly, and only when the relationship already holds warmth. Sarcasm travels badly through email, so leave jokes out of invoices, escalations and performance notes."
     },
     {
-      "q": "How long should a workplace email run?",
-      "a": "Aim for three short paragraphs: context, request and deadline. Anything longer belongs in an attachment or a meeting where questions get answered directly."
+      "question": "How long should a workplace email run?",
+      "answer": "Aim for three short paragraphs: context, request and deadline. Anything longer belongs in an attachment or a meeting where questions get answered directly."
     }
   ]
 }

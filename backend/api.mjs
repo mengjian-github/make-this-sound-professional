@@ -349,53 +349,10 @@ async function sessionLogout(request, env) {
   return json({ ok: true, signedIn: false }, 200, headers);
 }
 
-// ---------------------------------------------------------------------------
-// Stripe fulfillment, shared by /api/pay/webhook (after signature verification)
-// and /api/pay/relay (after the platform relay's own verification). Takes an
-// ALREADY VERIFIED event; no secret check happens in here.
-// ---------------------------------------------------------------------------
-
-export async function fulfillStripeEvent(event, env) {
-  if (!env.DB) return false;
-  const type = event?.type || "";
-  const data = event?.data?.object || {};
-  if (!event?.id || !type) return false;
-
-  // Dedupe by Stripe event id across webhook and relay.
-  try {
-    const seen = await env.DB
-      .prepare(
-        "INSERT OR IGNORE INTO shipsite_stripe_events (event_id, kind, livemode) VALUES (?1, ?2, ?3)"
-      )
-      .bind(event.id, type, event.livemode ? 1 : 0)
-      .run();
-    if (!seen || seen.meta?.changes === 0) return { received: true, duplicate: true };
-  } catch (err) {
-    // Table missing on an unmigrated database: still process the business effect.
-    if (!String(err?.message || "").includes("no such table")) throw err;
-  }
-
-  // Dedupe by order / business effect: every write below is idempotent.
-  try {
-    if (type === "checkout.session.completed") {
-      await fulfillCheckoutCompleted(data, event, env);
-    } else if (
-      type === "customer.subscription.created" ||
-      type === "customer.subscription.updated" ||
-      type === "customer.subscription.deleted"
-    ) {
-      await fulfillSubscriptionChange(data, event, env);
-    } else if (type === "charge.refunded" || type === "refund.updated" || type === "refund.created") {
-      await fulfillRefund(data, event, env);
-    }
-    // invoice.* and unrelated notifications: acknowledged, no side effects.
-    return { received: true };
-  } catch (err) {
-    // Failed before commit: forget the event id so a retry can run it again.
-    await env.DB.prepare("DELETE FROM shipsite_stripe_events WHERE event_id = ?1").bind(event.id).run().catch(() => {});
-    throw err;
-  }
-}
+// Stripe fulfillment itself lives in backend/pay.mjs and is imported above
+// (fulfillStripeEvent), shared by /api/pay/webhook (after Stripe signature
+// verification) and /api/pay/relay (after the platform relay's own
+// verification). Nothing below here redeclares it.
 
 async function upsertOrder(env, orderId, fields) {
   const existing = await env.DB.prepare("SELECT status FROM shipsite_orders WHERE order_id = ?1").bind(orderId).first();

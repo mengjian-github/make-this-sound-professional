@@ -156,6 +156,12 @@
   margin: 0 0 var(--space-2xs);
 }
 
+.doc-list li > strong,
+.doc-steps li > strong,
+.doc-table-caption {
+  overflow-wrap: anywhere;
+}
+
 .doc-table-checked {
   color: var(--text-muted);
   font-size: var(--step--1);
