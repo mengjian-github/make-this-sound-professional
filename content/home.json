@@ -7,19 +7,21 @@
     {
       "label": "Rewrite a message now",
       "href": "/",
-      "primary": true
+      "primary": true,
+      "action": "link"
     },
     {
       "label": "See the plans",
       "href": "/pricing/",
-      "primary": false
+      "primary": false,
+      "action": "link"
     }
   ],
   "sections": [
     {
       "id": "tool",
       "title": "What the rewriter does",
-      "body": "Most rewriting tools trade accuracy for polish. This one keeps deadlines, amounts, names, links and the order of events exactly where you put them, so your facts stay yours.",
+      "body": "You give it one short workplace message, a Slack reply, a Teams note, a request or a difficult answer, and it returns the polite version or the firmer one you asked for, on the same screen as your original text. Pick your audience (manager, client, colleague or HR) and a tone (polite, direct, firm or warm), press the rewrite button, and read the two versions side by side. Compare changes line by line, undo a rewrite if you prefer your wording, copy the result to your clipboard or export it as a TXT file.",
       "items": [
         {
           "title": "Made for messages you already wrote",
@@ -68,7 +70,8 @@
             ]
           }
         ]
-      }
+      },
+      "items": []
     },
     {
       "id": "presets",
@@ -96,7 +99,7 @@
     {
       "id": "trust",
       "title": "Your meaning stays intact",
-      "body": "You give it one short workplace message: a Slack reply, a Teams nudge, an email, or an apology after a missed deadline. You choose the situation — a manager, a colleague, a client, a team — and how it should sound: direct, warm, formal. Then press Rewrite.",
+      "body": "Most rewriting tools trade accuracy for polish. This one treats that as the failure mode. It keeps deadlines, amounts, names, links and the order of events exactly where you put them: the facts preserved are your facts, not paraphrased ones. A refusal stays a refusal. It never turns an 'I cannot approve' into a 'let me look into it', never softens a date you set and never invents an apology you didn't write. And when it is not sure it can improve a message without changing what you meant, it says so and hands the original back unchanged.",
       "items": [
         {
           "title": "Text stays private",
@@ -110,8 +113,9 @@
     },
     {
       "id": "start",
-      "title": "Add a message to rewrite",
-      "body": "The rewriter above is ready: paste your message and see the difference."
+      "title": "Ready when you are",
+      "body": "Paste your message and see the difference on the rewriter above.",
+      "items": []
     }
   ],
   "faq": [

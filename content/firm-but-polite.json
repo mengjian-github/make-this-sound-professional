@@ -1,0 +1,139 @@
+{
+  "title": "Make This Sound Firm but Polite: Message Rewriter",
+  "description": "Make it sound firm but polite before you send: paste your message, pick the Firm tone, and get a version that keeps your deadline, numbers and refusal intact.",
+  "h1": "Make this sound firm but polite",
+  "heroText": "Firm is preselected. Edit the example or paste your own message, then choose Rewrite.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool-example",
+      "title": "What a firm but polite rewrite looks like",
+      "body": "The tool opens with the original below and the rewrite pre-filled in the result area. Change the original and choose Rewrite to try your own wording. The result is editable, and you can compare changes, undo, copy or export it as a TXT file.",
+      "items": [
+        {
+          "title": "Original",
+          "body": "Sorry to chase, but could you please send the report by Friday? No rush if you're busy."
+        },
+        {
+          "title": "Rewritten with Firm",
+          "body": "Please send the report by Friday."
+        }
+      ]
+    },
+    {
+      "id": "workplace-examples",
+      "title": "Three ready-to-send workplace messages",
+      "body": "Each rewrite removes the padding without removing the request, boundary or correction.",
+      "items": [
+        {
+          "title": "Chasing a report",
+          "body": "Original: “Hi Sam, sorry to nag — do you think you could get me the sales report by Thursday afternoon?”\n\nRewritten: “Hi Sam, please send me the sales report by Thursday afternoon.”"
+        },
+        {
+          "title": "Declining extra work",
+          "body": "Original: “I can’t take on the extra project this week, though I hate to say no.”\n\nRewritten: “I can’t take on the extra project this week.”"
+        },
+        {
+          "title": "Correcting an error",
+          "body": "Original: “The invoice lists the wrong fee. The correct amount is $500. Sorry about this.”\n\nRewritten: “The invoice lists the wrong fee. The correct amount is $500. Please update it.”"
+        }
+      ]
+    },
+    {
+      "id": "firm-not-harsh",
+      "title": "How to be firm without being harsh",
+      "body": "Firmness comes from a clear request and a steady boundary, not from a sharper accusation.",
+      "items": [
+        {
+          "title": "State the ask first",
+          "body": "Lead with what you need and when you need it. The reader should not have to get through an apology to find the point."
+        },
+        {
+          "title": "Keep the boundary",
+          "body": "A no stays a no. Do not explain it into a maybe or soften it into an offer to reconsider."
+        },
+        {
+          "title": "Drop filler hedging",
+          "body": "Phrases such as “sorry to bother you,” “just checking” and “whenever you get a chance” can undercut a deadline without adding useful information."
+        },
+        {
+          "title": "Never add an apology",
+          "body": "If you did not write an apology, the rewrite will not invent one for you."
+        }
+      ]
+    },
+    {
+      "id": "audience-and-tone",
+      "title": "Choose the audience, then the tone",
+      "body": "The audience selector sets the workplace relationship: Manager, Client, Colleague or HR. The tone selector sets how directly the message is phrased; Firm is selected for this page. Switch audience when the same request needs a different level of formality, and use a softer tone pairing when preserving openness matters more than pressing the point.",
+      "items": [
+        {
+          "title": "Manager",
+          "body": "Choose Firm for a clear boundary on workload or an unmet dependency. Use a softer pairing when you are raising a concern and still want room for guidance."
+        },
+        {
+          "title": "Client",
+          "body": "Choose Firm for scope, payment or approval boundaries stated as fact. A softer pairing can fit an early reminder where the relationship is still being established."
+        },
+        {
+          "title": "Colleague",
+          "body": "Choose Firm for repeated missed handoffs or a deadline that cannot move. A softer pairing often fits a first, low-stakes reminder."
+        },
+        {
+          "title": "HR",
+          "body": "Choose Firm when documenting a correction or stating a policy boundary plainly. Use a softer pairing for a sensitive request that does not require an immediate decision."
+        }
+      ]
+    },
+    {
+      "id": "wording-changes",
+      "title": "What changes in the wording — and what does not",
+      "body": "Compare these pairs to see the kinds of edits Firm makes.",
+      "items": [
+        {
+          "title": "From hesitant to direct",
+          "body": "Original: “Whenever you get a minute, could you possibly send an update?”\n\nRewrite: “Please send me an update.”\n\nThe request stays the same; the vague timing and stacked politeness markers go."
+        },
+        {
+          "title": "From a refusal with an excuse to a refusal",
+          "body": "Original: “I’d love to help, but I really can’t take this on right now, sorry.”\n\nRewrite: “I can’t take this on right now.”\n\nThe refusal and timing remain intact; the apology and softening lead-in are removed."
+        },
+        {
+          "title": "From a pointed reminder to a clean request",
+          "body": "Original: “As per my last email, you still haven’t replied.”\n\nRewrite: “Please reply to my last email.”\n\nThe reference to the earlier email remains, while the blame-heavy phrasing is replaced with an action."
+        }
+      ]
+    },
+    {
+      "id": "facts-and-boundaries",
+      "title": "Facts and boundaries stay as written",
+      "body": "Dates, amounts, names, links, quotes and refusals are kept as written. The tool rewrites tone rather than filling gaps with its own guesses. If it is unsure how to make a change safely, it returns your original text instead.\n\nPaste the message you are about to send, keep Firm selected, and [Rewrite](#tool)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tool soften a refusal?",
+      "answer": "No. A refusal remains a refusal, with its stance intact."
+    },
+    {
+      "question": "Can it move a deadline?",
+      "answer": "No. A deadline such as Friday or Thursday afternoon is kept rather than replaced with a vaguer time."
+    },
+    {
+      "question": "Will it change numbers or amounts?",
+      "answer": "No. Amounts such as $500 stay as written, and the tool does not substitute a different figure."
+    },
+    {
+      "question": "Do I need an account to rewrite a message?",
+      "answer": "No. You can rewrite without signing in, and there is no monthly quota on the free rewrite."
+    },
+    {
+      "question": "Does my message leave my browser?",
+      "answer": "No. Rewriting runs locally in your browser. Your message is not sent to a server or included in telemetry."
+    },
+    {
+      "question": "Can I change the result before I send it?",
+      "answer": "Yes. Edit the result directly, undo an earlier version, copy the text or export it as a TXT file."
+    }
+  ]
+}
