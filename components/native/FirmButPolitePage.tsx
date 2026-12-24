@@ -31,8 +31,15 @@ const TEMPLATES: Template[] = [
   { label: "Asking for a change", preset: "change" },
 ];
 
+type ExampleItem = {
+  title: string;
+  body?: string;
+  before?: { text: string }[];
+  after?: { text: string }[];
+};
+
 function exampleCards(section: PageSection): ExampleCard[] {
-  return (section.items ?? []).map((item) => ({
+  return ((section.items ?? []) as unknown as ExampleItem[]).map((item) => ({
     title: item.title,
     situation: item.body ?? null,
     original: item.before?.[0]?.text ?? null,
@@ -230,7 +237,7 @@ export default function FirmButPolitePage({ content }: NativeRouteProps) {
             ))}
           <Faq items={content.faq ?? []} />
           <p className="doc-try">
-            {content.closingText}{" "}
+            Ready to make your message firm but polite?{" "}
             <a className="doc-cta" href="/#rewrite-a-message">
               Rewrite a message
             </a>
