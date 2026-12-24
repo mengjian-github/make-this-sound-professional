@@ -281,4 +281,13 @@ export function createSite({ apiRoute }) {
   return worker;
 }
 
-export default createSite({ apiRoute: () => null });
+// A harness that mounts this worker directly (the build check's tool smoke,
+// a bare `wrangler dev`) still gets the site's API routes: the default export
+// resolves backend/api.mjs lazily, so the circular import (api.mjs imports
+// createSite from here) never runs at module load.
+export default {
+  async fetch(request, env, ctx) {
+    const site = await import("./backend/api.mjs");
+    return site.default.fetch(request, env, ctx);
+  },
+};
