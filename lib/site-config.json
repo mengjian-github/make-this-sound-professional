@@ -48,7 +48,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Pricing: Free Rewriter and Paid Team Features",
-      "description": "The rewrite is free with no quota. Paid plans add saved presets, custom phrase rules and a shared team rule library, from $9/month with a 7-day free trial.",
+      "description": "The rewrite is free with no quota. Paid plans add saved presets, custom phrase rules and a shared team rule library, with a 7-day free trial.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -1314,6 +1314,7 @@
   ],
   "footerNote": "Make This Sound Professional is an independent site run by its owner, with no affiliation with any writing tool brand mentioned. Rewrites are rule-based suggestions for English workplace notes; you review every change before sending.",
   "contactEmail": "hello@makethissoundprofessional.com",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1321,7 +1322,6 @@
       "google_sign_in"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-3KT4V9PSL4",
     "clarity": "zxkh8wd15j",

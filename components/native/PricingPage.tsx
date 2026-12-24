@@ -72,7 +72,7 @@ export default function PricingPage({ content }: { content: any }) {
               name="Pro yearly"
               price="$7.50"
               period="/month"
-              terms="Billed $90 yearly. Save 17% against monthly."
+              terms="Billed $90 yearly: ten months' price."
               billing="year"
               features={[
                 "The same Pro entitlements",

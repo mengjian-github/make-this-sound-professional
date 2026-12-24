@@ -200,11 +200,19 @@ header.ss-header {
 section.doc-title-band {
   border-bottom: none;
 }
+.ss-footer {
+  border-top: none;
+}
+/* No hairline rules: separate FAQ items with space and tone (taste-hairline). */
 .ss-faq {
+  border-block-start: none;
   border-bottom: none;
 }
 .ss-faq-item {
   border-top: none;
+  border-bottom: none;
+  border-block-end: none;
+  padding-block: 0.35rem;
 }
 .ss-plan[data-featured] {
   box-shadow: none;
