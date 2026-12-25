@@ -242,6 +242,13 @@ export default function FirmButPolitePage({ content }: NativeRouteProps) {
               Rewrite a message
             </a>
           </p>
+          <p className="doc-related">
+            Want to compare more tones? See{" "}
+            <a className="doc-cta" href="/examples/">
+              before-and-after workplace examples
+            </a>{" "}
+            with labeled tone reasoning for chasing reports, correcting errors and declining work.
+          </p>
         </div>
       </main>
       <SiteFooter />

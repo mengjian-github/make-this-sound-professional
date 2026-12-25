@@ -5,6 +5,7 @@ import type { Route, SiteConfig } from "@/lib/site-config";
 import HomePage from "./HomePage";
 import PricingPage from "./PricingPage";
 import FirmButPolitePage from "./FirmButPolitePage";
+import ExamplesPage from "./ExamplesPage";
 import AboutPage from "./AboutPage";
 import ContactPage from "./ContactPage";
 import PrivacyPage from "./PrivacyPage";
@@ -52,6 +53,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies": CookiesPage,
   "/refund": RefundPage,
   "/firm-but-polite": FirmButPolitePage,
+  "/examples": ExamplesPage,
 };
 
 export default registry;

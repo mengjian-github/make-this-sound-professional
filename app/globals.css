@@ -230,3 +230,120 @@ section.doc-title-band {
 .ss-example-item p {
   margin: 0;
 }
+
+/* Examples page: equal-width before/after cards and the editor they open. */
+.ex-ctas {
+  gap: var(--space-2xs);
+}
+.ex-cards {
+  list-style: none;
+  margin: var(--space-s) 0 0;
+  padding: 0;
+}
+.ex-card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2xs);
+  padding: var(--space-m);
+  background: var(--surface);
+  border-radius: var(--radius);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.ex-card h3 {
+  margin: 0;
+  font-size: var(--step-1);
+  line-height: 1.25;
+}
+.ex-card p {
+  margin: 0;
+}
+.ex-preset {
+  color: var(--text-muted);
+  font-size: var(--step--1);
+  font-weight: 600;
+}
+.ex-card .ex-edit {
+  justify-self: start;
+  margin-top: var(--space-2xs);
+}
+.ex-editor {
+  display: grid;
+  gap: var(--space-s);
+  padding: var(--space-m-l);
+  background: var(--surface);
+  border-radius: var(--radius);
+  container-type: inline-size;
+}
+.ex-editor-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-s);
+}
+.ex-editor-head h2 {
+  margin: 0;
+}
+.ex-preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-m);
+}
+.ex-templates {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3xs) var(--space-2xs);
+  min-inline-size: 0;
+}
+.ex-templates-label {
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-inline-end: var(--space-2xs);
+}
+.ex-template {
+  box-sizing: border-box;
+  min-block-size: var(--ss-control);
+  padding-inline: var(--space-s);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: var(--step--1);
+  cursor: pointer;
+}
+.ex-template:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+.ex-template[aria-pressed="true"] {
+  background: var(--surface-alt);
+  color: var(--text);
+  font-weight: 600;
+}
+.ex-pending {
+  margin: 0;
+}
+.ex-result {
+  display: grid;
+  gap: var(--space-2xs);
+  padding: var(--space-m);
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+}
+.ex-result-label {
+  margin: 0;
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.ex-result-text {
+  margin: 0;
+  font-size: var(--step-1);
+  line-height: 1.5;
+  color: var(--text);
+}

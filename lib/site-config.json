@@ -249,6 +249,17 @@
       "navLabel": "Firm but polite",
       "lastModified": "2026-12-24",
       "canonical": "/firm-but-polite/"
+    },
+    {
+      "path": "/examples/",
+      "contentKey": "examples",
+      "role": "guide",
+      "title": "Make This Sound More Professional: Before & After Examples",
+      "description": "Real workplace messages rewritten to sound more professional, with the tone choices explained, facts kept intact, and a link to rewrite your own message.",
+      "index": true,
+      "navLabel": "Examples",
+      "lastModified": "2026-12-25",
+      "canonical": "/examples/"
     }
   ],
   "nav": [
@@ -259,6 +270,10 @@
     {
       "label": "Firm but polite",
       "href": "/firm-but-polite/"
+    },
+    {
+      "label": "Examples",
+      "href": "/examples/"
     },
     {
       "label": "Pricing",
@@ -1285,6 +1300,10 @@
         {
           "label": "Rewrite a message",
           "href": "/"
+        },
+        {
+          "label": "Examples",
+          "href": "/examples/"
         },
         {
           "label": "Pricing",

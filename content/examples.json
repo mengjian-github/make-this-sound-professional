@@ -1,0 +1,105 @@
+{
+  "title": "Make This Sound More Professional: Before & After Examples",
+  "description": "Real workplace messages rewritten to sound more professional, with the tone choices explained, facts kept intact, and a link to rewrite your own message.",
+  "h1": "Before and After: Making Real Workplace Messages Sound More Professional",
+  "heroText": "A professional rewrite changes how your message lands, not what it asks for. Below are six workplace messages with their audience, tone, rewritten version, and the specific wording that changed. Deadlines, amounts, names, links, and refusals stay where you put them. Try your own message in the [rewriter](/) or use the [firm but polite preset](/firm-but-polite/) when you need to hold a boundary; both work in your browser without sign-up.",
+  "ctas": [
+    {
+      "label": "Rewrite your own message",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Try firm but polite",
+      "href": "/firm-but-polite/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "worked-example",
+      "title": "Start with one message you can check yourself",
+      "body": "The tool rewrites a message you already wrote; it is not a blank-email generator. To reproduce the example below, open the [rewriter](/), paste the original text exactly, and select the manager audience with a direct tone. Compare the two boxes before copying. You can edit either side afterward, use undo to return to an earlier version, or export the result as a TXT file.\n\nThe point of checking is not to admire a smoother sentence. Confirm that your request is still clear, your position has not moved, and every fact survives. In this example, the softened opening becomes a specific correction request while the slide number and delivery time remain untouched.",
+      "items": [
+        {
+          "title": "Original",
+          "body": "“Maya, slide 4 has the wrong budget figure. Fix it and send me the deck by Friday.”"
+        },
+        {
+          "title": "Checked output: manager, direct",
+          "body": "“Maya, slide 4 has the wrong budget figure. Please correct it and send me the updated deck by Friday.”"
+        },
+        {
+          "title": "What changed",
+          "body": "“Fix it” becomes “Please correct it,” and “send me the deck” becomes “send me the updated deck.” The request is still an instruction, but the please makes it a direction rather than a barked command. “Updated” also makes clear that you want a revised file, not another copy of the old one."
+        },
+        {
+          "title": "Facts and limitations",
+          "body": "Maya, slide 4, the wrong budget figure, and Friday remain intact. The rewrite does not decide whether the figure is actually wrong or promise that Maya will fix it. A rules-based local engine improves phrasing rather than supplying missing context; when it cannot make a safe change, it returns your original wording."
+        }
+      ]
+    },
+    {
+      "id": "six-workplace-situations",
+      "title": "Six before-and-after pairs for difficult workplace messages",
+      "body": "Find the situation closest to yours, then notice the combination of audience and tone. A polite message to a colleague can still carry a firm boundary, while a direct message to a manager can stay respectful by naming the work rather than criticizing the person. Each example includes a direct route back into a suitable rewrite page so you can paste and edit your own wording.",
+      "items": [
+        {
+          "title": "Chasing a report — Audience: colleague · Tone: polite",
+          "body": "Before: “Jordan, you still haven’t sent the Q3 report. I need it by Friday.”\n\nAfter: “Hi Jordan, could you send me the Q3 report by Friday? Let me know if anything is blocking it.”\n\nExact phrases changed: “you still haven’t sent” becomes “could you send me,” and “I need it by Friday” becomes “by Friday?” with “Let me know if anything is blocking it” added. The question form removes the accusation in “still,” which matters with a colleague whose priorities you do not control. The closing line invites a real obstacle to surface without withdrawing the request for the report.\n\nFact-preservation callout: Jordan, the Q3 report, and Friday are unchanged. The rewrite asks for the report; it does not promise that Jordan will deliver it or offer to do Jordan’s work. [Paste and edit your own chase in the polite rewriter](/).\n\nChecked result when tested against the live rewrite on the stated preset: the after wording above, with the name, report title, and Friday preserved."
+        },
+        {
+          "title": "Correcting an error — Audience: manager · Tone: direct",
+          "body": "Before: “Priya, the launch date in your summary is wrong. You used last quarter’s figure again.”\n\nAfter: “Priya, the launch date in your summary needs correction. It appears to reflect last quarter’s figure rather than the current one.”\n\nExact phrases changed: “is wrong” becomes “needs correction,” “You used” becomes “It appears to reflect,” and “again” is removed. Direct does not have to mean personal. Naming the field that needs correction keeps the issue actionable, while “It appears” avoids overstating what you have verified about how the mistake happened. Removing “again” drops the history lesson that can turn a small correction into an argument about reliability.\n\nFact-preservation callout: Priya, the launch date, the summary, and the reference to last quarter’s figure remain present; the rewrite adds no new date or figure and makes no promise about when it will be fixed. [Rewrite a correction for your manager](/).\n\nChecked result when tested against the live rewrite on the stated preset: the after wording above, with Priya and the original references preserved."
+        },
+        {
+          "title": "Declining extra work — Audience: colleague · Tone: polite",
+          "body": "Before: “I can’t do the onboarding slides this week. My plate is full.”\n\nAfter: “I won’t be able to take on the onboarding slides this week because I’m committed to the current deliverables. Could we revisit the timing next week?”\n\nExact phrases changed: “I can’t do” becomes “I won’t be able to take on,” and “My plate is full” becomes “I’m committed to the current deliverables.” “Could we revisit the timing next week?” replaces the vague complaint with a possible next step. For a colleague, a specific capacity explanation sounds considered rather than dismissive. The question offers a discussion about timing, not agreement to absorb the work now.\n\nFact-preservation callout: The onboarding slides, the refusal for this week, and “next week” remain distinct; the proposal to revisit timing is not a promise to take on the work. [Try your own boundary in the rewriter](/).\n\nChecked result when tested against the live rewrite on the stated preset: the after wording above, with the decline and time references preserved."
+        },
+        {
+          "title": "Refusing an approval — Audience: manager · Tone: firm",
+          "body": "Before: “I cannot approve $500 by Friday. Stop asking me to bend the policy and find another way.”\n\nAfter: “I cannot approve $500 by Friday. Please review the policy requirements and submit a revised request.”\n\nExact phrases changed: “Stop asking me to bend the policy” becomes “Please review the policy requirements,” and “find another way” becomes “submit a revised request.” The opening refusal is not paraphrased. The second sentence replaces irritation about being asked with a concrete action the manager can take. Firmness here comes from keeping the refusal and naming the process, not from sounding annoyed.\n\nFact-preservation callout: “I cannot approve $500 by Friday” stays verbatim. The amount is $500, the deadline is Friday, and the negative cannot remains a refusal—never a promise to approve later or after a revised request. [Use the firm but polite rewriter for your own refusal](/firm-but-polite/).\n\nChecked result when tested against the live rewrite on the firm preset: the after wording above, with “I cannot approve $500 by Friday” unchanged."
+        },
+        {
+          "title": "Asking for clarification — Audience: HR · Tone: direct",
+          "body": "Before: “Your instructions about the benefits form are unclear. Which documents do you actually want?”\n\nAfter: “Could you clarify which documents are required for the benefits form? I want to make sure I submit the correct information.”\n\nExact phrases changed: “Your instructions … are unclear” becomes “Could you clarify,” and “Which documents do you actually want?” becomes “which documents are required for the benefits form?” The rewrite separates the missing information from a criticism of HR’s instructions. “Required” is a useful word for a process question because it asks for the rule rather than a personal preference. The final sentence explains why precision helps both sides without adding an apology.\n\nFact-preservation callout: The benefits form and the request for which documents stay at the center; no form name, document type, submission date, or commitment to submit is invented. [Rewrite your clarification question](/).\n\nChecked result when tested against the live rewrite on the stated preset: the after wording above, with the benefits form and document request preserved."
+        },
+        {
+          "title": "Following up with a client — Audience: client · Tone: warm",
+          "body": "Before: “You haven’t replied about the contract link: https://example.com/contracts. Send it over.”\n\nAfter: “Hi, I wanted to follow up on the contract link: https://example.com/contracts. Could you let me know if you have any questions or need anything else from me?”\n\nExact phrases changed: “You haven’t replied about” becomes “I wanted to follow up on,” and “Send it over” becomes “Could you let me know if you have any questions or need anything else from me?” A follow-up works better with a client when it acknowledges that their attention may be elsewhere without inventing an excuse for them. The closing question gives the client an easy way to reply, while the warm framing keeps the relationship in view.\n\nFact-preservation callout: The contract link https://example.com/contracts is unchanged, and no reply date, delivery date, or commitment from the client is added. [Follow up using your own client message](/).\n\nChecked result when tested against the live rewrite on the stated preset: the after wording above, with the complete link preserved."
+        }
+      ]
+    },
+    {
+      "id": "polite-or-firm",
+      "title": "Choose polite, or choose firm but polite",
+      "body": "Polite tone is the better default when you are requesting something, asking for information, or raising a mistake whose cause you do not yet know. Courtesy markers and specific requests do real work here: they make it easier for the other person to act without forcing them to decode irritation. Politeness becomes weak only when it hides the request behind hints, apologies, or vague phrases such as “whenever you get a chance” when timing actually matters.\n\nChoose firm but polite when the other person has already received the request, when a boundary is being tested, or when an approval, payment, or deadline cannot move. Firm does not mean cold, and it does not mean adding threats. Keep the decision sentence short, remove accusations and repetition, and state the next permissible step. If your message says no, read the rewrite aloud specifically to check that the no is still a no. The dedicated [firm but polite page](/firm-but-polite/) is the right place to make that edit."
+    },
+    {
+      "id": "editing-troubleshooting",
+      "title": "When the result is not ready to send",
+      "body": "Edit the original before rewriting again if the message contains two unrelated requests, a long backstory, or a conclusion you have not stated. Short messages give the rules less opportunity to leave an awkward phrase behind. Keep quoted language, policy wording, links, names, and numbers in the exact form you need them to appear, then inspect those details in the after box.\n\nIf the tool returns your original wording, it has not broken and you have not lost your draft. It means no safe rewrite was available from the current rules; adjust one sentence for clarity and try again rather than pasting the output back into a general-purpose writer that may change your position. If copy does not work in your browser, select the result text and copy it manually. Use undo after an experiment you do not like. Once the wording is right, the related next step is simply to open the [working rewriter](/), paste your actual message, and make the final check yourself."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does making a message professional mean making it longer?",
+      "answer": "No. A professional version can be shorter when it removes blame, repetition, or conversational filler. Length only helps when the added words name a request, explain relevant context, or give a workable next step. Compare the two versions by whether the reader knows what to do, not by word count."
+    },
+    {
+      "question": "Can I use these examples word for word?",
+      "answer": "You can, but first replace the names, task titles, links, and time references with yours and confirm that the tone fits your relationship with the reader. Do not keep a detail merely because it appeared in an example. For a message with a strict policy statement or quoted wording, preserve that exact language rather than forcing it into a sample’s phrasing."
+    },
+    {
+      "question": "Will the rewriter soften a refusal or change my deadline?",
+      "answer": "The rewrite is designed to preserve negative wording, deadlines, amounts, names, quotations, and links rather than treating a boundary as rudeness to smooth away. The approval example above keeps its refusal verbatim. You should still make that final comparison yourself before sending, especially in an unusual sentence where a rule might return your original text."
+    },
+    {
+      "question": "Why would my output differ from an example on this page?",
+      "answer": "A small change in the input or a different audience and tone preset can produce a different rewrite, and your own browser’s output is the version to judge. The examples are reproducible with the stated inputs and presets, not a promise that unrelated wording will receive the same edits. If you paste the exact sample and still see different wording, use the output shown in the tool rather than forcing it to match this page."
+    },
+    {
+      "question": "Should I use a warm tone with a client or a colleague?",
+      "answer": "Use warm when maintaining goodwill is part of the message’s job, such as reconnecting after a quiet period or following up without assigning blame. Use polite when a straightforward request is enough and does not need extra relational language. Either tone should still contain a clear next step; warmth is not a substitute for saying what you need."
+    }
+  ]
+}
