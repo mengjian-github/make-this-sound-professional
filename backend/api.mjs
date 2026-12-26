@@ -6,7 +6,7 @@
 // The tool itself runs entirely in the visitor's browser and never posts.
 
 import { createSite } from "../worker.mjs";
-import { fulfillStripeEvent } from "./pay.mjs";
+import { fulfillStripeEvent, payCheckout, payReturn, payPortal, paymentKey, paymentMode, priceIdFor, TIER_CATALOG } from "./pay.mjs";
 
 // ---------------------------------------------------------------------------
 // helpers
@@ -233,15 +233,19 @@ function plansPayload() {
   });
 }
 
-function payStatus() {
+function payStatus(env) {
+  const key = paymentKey(env);
+  const products = Object.keys(TIER_CATALOG)
+    .map((tier) => ({ tier, price: priceIdFor(env, tier) }))
+    .filter((entry) => entry.price);
+  const ready = Boolean(key) && products.length === Object.keys(TIER_CATALOG).length;
   return json({
-    keysBound: false,
-    mode: "setup",
-    ready: false,
-    selling: false,
-    reason: "sales_paused",
-    project: process.env.SHIPSITE_PROJECT_ID || null,
-    products: [],
+    keysBound: Boolean(key),
+    mode: key ? paymentMode(key) : "setup",
+    ready,
+    selling: ready,
+    project: env.SHIPSITE_PROJECT_ID || null,
+    products,
   });
 }
 
@@ -251,7 +255,7 @@ function checkoutPaused() {
       error: "checkout_unavailable",
       reason: "sales_paused",
       detail:
-        "Sales are paused on this site. Nothing is charged and no checkout starts; the free rewriter keeps working.",
+        "Sales are not open yet. Nothing is charged and no checkout starts; the free rewriter keeps working.",
       plansHref: "/pricing/",
     },
     409
@@ -598,16 +602,11 @@ async function apiRoute(request, env, _ctx) {
   if (path === "/api/auth/me") return sessionMe(request, env);
   if (path === "/api/auth/logout") return sessionLogout(request, env);
 
-  if (path === "/api/pay/plan" || path === "/api/pay/status") {
-    return path === "/api/pay/status" ? payStatus() : plansPayload();
-  }
-  if (path === "/api/pay/checkout" || path === "/api/pay/portal") return checkoutPaused();
-  if (path === "/api/pay/return") {
-    return json(
-      { ok: false, reason: "sales_paused", detail: "No payment is in progress on this site." },
-      409
-    );
-  }
+  if (path === "/api/pay/plan") return plansPayload();
+  if (path === "/api/pay/status") return payStatus(env);
+  if (path === "/api/pay/checkout") return payCheckout(request, env);
+  if (path === "/api/pay/portal") return payPortal(request, env);
+  if (path === "/api/pay/return") return payReturn(request, env);
   if (path === "/api/pay/webhook") return payWebhook(request, env);
 
   return null;
