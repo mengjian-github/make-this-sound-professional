@@ -21,7 +21,9 @@ export function DocTitle({
     <section className="doc-title-band">
       <div className="container">
         <h1 className="doc-h1">{h1}</h1>
-        {lede ? <p className="doc-lede">{lede}</p> : null}
+        {lede ? (
+          <p className="doc-lede">{renderCopy(lede, "lede")}</p>
+        ) : null}
         {action ? <div className="doc-title-action">{action}</div> : null}
       </div>
     </section>

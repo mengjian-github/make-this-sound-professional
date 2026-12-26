@@ -26,7 +26,15 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
 
   return (
     <header className="ss-header">
-      <a href="#main" className="ss-skip">
+      <a
+        href="#main"
+        className="ss-skip"
+        onClick={() => {
+          /* A hash jump moves the URL, not focus; give focus to the content
+           * start so the next Tab continues from there. */
+          document.getElementById("main")?.focus();
+        }}
+      >
         Skip to content
       </a>
       <div className="ss-header-inner">
