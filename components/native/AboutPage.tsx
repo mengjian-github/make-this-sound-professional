@@ -15,7 +15,7 @@ export default function AboutPage({ content }: NativeRouteProps) {
         <div className="doc-body">
           <p className="doc-try">
             Try it now:{" "}
-            <a className="doc-cta" href="/#rewrite-a-message">
+            <a className="doc-cta" href="/#rewrite">
               Rewrite a workplace message
             </a>
           </p>

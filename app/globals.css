@@ -217,6 +217,12 @@ section.doc-title-band {
 }
 
 
+/* Pricing page: reading measure. The page's body paragraphs and example
+ * prose share one measure within the kit's 45–75 characters. */
+main[data-page="pricing"] {
+  --ss-measure: 68ch;
+}
+
 /* Pricing page: the reproducible Free vs Pro rewrite example. */
 .ss-example {
   display: grid;

@@ -21,7 +21,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
           <Section id="back-to-the-tool" title="Back to the tool">
             <p className="doc-try">
               The form is for questions and problems. To fix a message right
-              now, <a className="doc-cta" href="/#rewrite-a-message">rewrite it in the tool</a>.
+              now, <a className="doc-cta" href="/#rewrite">rewrite it in the tool</a>.
             </p>
           </Section>
           <DocFaq content={content} />

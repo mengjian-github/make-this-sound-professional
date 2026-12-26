@@ -99,8 +99,20 @@
     {
       "id": "trust",
       "title": "Your meaning stays intact",
-      "body": "Most rewriting tools trade accuracy for polish. This one treats that as the failure mode. It keeps deadlines, amounts, names, links and the order of events exactly where you put them: the facts preserved are your facts, not paraphrased ones. A refusal stays a refusal. It never turns an 'I cannot approve' into a 'let me look into it', never softens a date you set and never invents an apology you didn't write. And when it is not sure it can improve a message without changing what you meant, it says so and hands the original back unchanged.",
+      "body": "Most rewriting tools trade accuracy for polish. This one treats that as the failure mode.",
       "items": [
+        {
+          "title": "Your facts are your facts",
+          "body": "It keeps deadlines, amounts, names, links and the order of events exactly where you put them: the facts preserved are your facts, not paraphrased ones."
+        },
+        {
+          "title": "A refusal stays a refusal",
+          "body": "It never turns an 'I cannot approve' into a 'let me look into it', never softens a date you set and never invents an apology."
+        },
+        {
+          "title": "When it is unsure, it says so",
+          "body": "If it cannot make a change safely, it returns your original text instead."
+        },
         {
           "title": "Text stays private",
           "body": "Everything happens in your browser. Your message is never uploaded, stored or sent anywhere; there is no server and nothing to leak."

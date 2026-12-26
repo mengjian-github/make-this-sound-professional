@@ -42,9 +42,13 @@ main:has(.mtsp-hero) .ss-container {
   grid-template-columns: minmax(0, 1fr);
   gap: 1.75rem;
 }
-.mtsp-grid:has(.mtsp-result-col:not(:empty)) {
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+@media (min-width: 861px) {
+  .mtsp-grid:has(.mtsp-result-col:not(:empty)) {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
 }
+/* On a phone the tool reads in the order it is used: inputs, start, then the
+ * result and its controls directly under the start button (one column). */
 .mtsp-result-col:empty {
   display: none;
 }

@@ -31,7 +31,7 @@ export default function PricingPage({ content }: { content: any }) {
     <>
       <SiteEvents />
       <SiteHeader />
-      <main id="main" tabIndex={-1}>
+      <main id="main" data-page="pricing" tabIndex={-1}>
         <DocTitle h1={content.h1} lede={hero?.description} />
 
         <Section id="plans" title={plans?.title ?? "Plans"} lead={plans?.body || undefined}>
@@ -50,7 +50,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "Save 1 preset of your own",
               ]}
               action={
-                <a className="ss-primary ss-cta" href="/#rewrite-a-message">
+                <a className="ss-primary ss-cta" href="/#rewrite">
                   Rewrite a message
                 </a>
               }

@@ -107,7 +107,7 @@
     {
       "id": "facts-and-boundaries",
       "title": "Facts and boundaries stay as written",
-      "body": "Dates, amounts, names, links, quotes and refusals are kept as written. The tool rewrites tone rather than filling gaps with its own guesses. If it is unsure how to make a change safely, it returns your original text instead.\n\nPaste the message you are about to send, keep Firm selected, and [Rewrite](#tool)."
+      "body": "Dates, amounts, names, links, quotes and refusals are kept as written. The tool rewrites tone rather than filling gaps with its own guesses. If it is unsure how to make a change safely, it returns your original text instead.\n\nPaste the message you are about to send, keep Firm selected, and [Rewrite](/#rewrite)."
     },
     {
       "id": "worked-example",
@@ -143,7 +143,7 @@
     {
       "id": "decision-criteria",
       "title": "Deciding when firmness is the right register",
-      "body": "Firm is a practical choice, not a personality. These criteria help you judge whether a direct rewrite suits the situation or whether a warmer template serves better.",
+      "body": "Firm is a practical choice, not a personality. These criteria help you judge whether a direct rewrite suits the situation or whether a warmer template serves better. For a full worked walk-through of declining extra work, see [the guide](/how-to-decline-extra-work/).",
       "items": [
         {
           "title": "A commitment already exists",
@@ -207,166 +207,6 @@
         {
           "title": "You dread pressing send",
           "body": "Dread usually signals ambiguity, not harshness. Read the first sentence aloud; if it names the request and deadline, you have done your part. Courtesy does not require pre-emptive surrender."
-        }
-      ]
-    },
-    {
-      "id": "phrase-reference",
-      "title": "Phrase reference: weak padding and its direct replacement",
-      "body": "Keep this list beside your draft when editing by hand. Every entry preserves the underlying request while trimming self-protective padding.",
-      "items": [
-        {
-          "title": "“Just checking in”",
-          "body": "Replace with: “Please confirm the status of invoice 482 by Friday.” Checking in names no action; confirming names the document and the date."
-        },
-        {
-          "title": "“Sorry to bother you”",
-          "body": "Replace with: “I need your approval on the travel budget today.” Apologising for making a request suggests the request itself is an imposition."
-        },
-        {
-          "title": "“Whenever you get a chance”",
-          "body": "Replace with: “Please reply by Tuesday at noon.” Vague timing converts a task into an optional favour and invites delay."
-        },
-        {
-          "title": "“I was just wondering if maybe”",
-          "body": "Replace with: “Could you send the signed contract by Thursday?” One question, one artefact, one date."
-        },
-        {
-          "title": "“No pressure at all”",
-          "body": "Replace with: “This blocks the launch review.” If timing genuinely does not matter, omit the clause entirely instead of disclaiming urgency."
-        },
-        {
-          "title": "“As per my last email”",
-          "body": "Replace with: “Please answer the two questions in my message of 4 May.” Reference the date and items; the reproach disappears while accountability remains."
-        },
-        {
-          "title": "“It would be great if you could”",
-          "body": "Replace with: “Please complete the handover checklist before your holiday.” Describe the deliverable directly rather than implying a preference."
-        },
-        {
-          "title": "“I hate to say no, but”",
-          "body": "Replace with: “I cannot join the panel this quarter.” Announce the boundary; do not perform guilt about it."
-        },
-        {
-          "title": "“I might be wrong, but”",
-          "body": "Replace with: “The total appears to be $2,480; please verify the line items.” State the observation and request the check."
-        },
-        {
-          "title": "“Can you possibly help me out”",
-          "body": "Replace with: “Can you cover the 3 pm briefing on Wednesday?” Specify the task, clock time and weekday so the reader can answer yes or no immediately."
-        },
-        {
-          "title": "“Please try to prioritise this”",
-          "body": "Replace with: “Please finish the accessibility audit before 14 June.” Priority becomes a dated obligation that can be tracked."
-        },
-        {
-          "title": "“Thanks in advance for your patience”",
-          "body": "Replace with: “Thank you for rescheduling; the revised date is 9 July.” Thank people for what happened, not for tolerance you expect them to extend."
-        }
-      ]
-    },
-    {
-      "id": "situations",
-      "title": "Situations where this rewrite fits",
-      "body": "Workplace writing spans industries and hierarchies. These sketches show what changes when the same firmness travels into different settings.",
-      "items": [
-        {
-          "title": "Freelance invoicing",
-          "body": "A photographer emails: “I absolutely hate chasing money, but invoice 771, which covered the April product shoot, is now twenty-nine days overdue under our thirty-day terms. Please arrange payment of $1,850 by Friday, or tell me what approval step remains.”"
-        },
-        {
-          "title": "Project management",
-          "body": "A coordinator writes to a vendor: “The integration build slipped from 6 June to 13 June. Please confirm the new test window today so the training sessions can move without cancelling attendees.”"
-        },
-        {
-          "title": "Teaching and tutoring",
-          "body": "A lecturer addresses an absent student: “You missed the second seminar and the assignment closes on 12 May. Please submit the form today and book a tutorial slot this week.”"
-        },
-        {
-          "title": "Healthcare administration",
-          "body": "A clinic scheduler replies: “The appointment on 21 May requires rescheduling because the consultant is on leave. Please confirm a Tuesday or Thursday slot before 5 pm tomorrow.”"
-        },
-        {
-          "title": "Sales and procurement",
-          "body": "A buyer writes: “Your quote expired on 30 April. Please confirm whether the unit price of $140 still holds, or issue a revised quotation before Thursday.”"
-        },
-        {
-          "title": "Hiring and interviews",
-          "body": "A candidate replies: “Thank you for the offer. I can start on 1 September at the stated salary of $92,000. Please send the written contract by Friday so I can sign before my current notice ends.”"
-        },
-        {
-          "title": "Repairing a mistake",
-          "body": "A designer writes: “The proof I sent yesterday shows the wrong sponsor logo above the fold. Please replace it with the file attached here and confirm once updated.”"
-        },
-        {
-          "title": "Internal boundaries",
-          "body": "An engineer writes: “I cannot take on the migration before 10 June because the billing release needs two testers. Please assign a second reviewer if the deadline cannot move.”"
-        }
-      ]
-    },
-    {
-      "id": "troubleshooting-edge-cases",
-      "title": "Troubleshooting edge cases",
-      "body": "When output surprises you, match the symptom to its cause below.",
-      "items": [
-        {
-          "title": "Slang vanished",
-          "body": "Regional slang, in-jokes or internet abbreviations confuse meaning checks, so substitute plain synonyms beforehand."
-        },
-        {
-          "title": "Bullets flattened",
-          "body": "Paste each bullet on its own line with a hyphen; separate paragraphs with a blank line so structure survives."
-        },
-        {
-          "title": "Quoted clause rewritten",
-          "body": "Wrap legal wording, contract excerpts, statutory text or safety instructions inside quotation marks; citations remain untouched."
-        },
-        {
-          "title": "Bilingual note",
-          "body": "Write Spanish, French, German, Japanese or Korean characters normally. Punctuation adapts, yet non-English phrasing is preserved rather than translated."
-        },
-        {
-          "title": "Signature stripped",
-          "body": "Sign-offs disappear when terse mode treats them as padding. Re-add your closing, phone number, department or office hours manually."
-        },
-        {
-          "title": "Acronyms expanded",
-          "body": "Shorthand like PTO, SLA, RFP, ASAP, FYI, EOD or KPI occasionally triggers rewording; capitalise unfamiliar acronyms so they register as nouns."
-        },
-        {
-          "title": "Structured table moved",
-          "body": "Tab-separated columns or CSV rows lose alignment inside prose; keep schedules, rota grids or budget columns outside the tool."
-        },
-        {
-          "title": "Mixed urgency",
-          "body": "Two requests sharing one mailbox message compete for focus. Split unrelated asks into separate paragraphs, each with its own deadline."
-        }
-      ]
-    },
-    {
-      "id": "channel-and-format",
-      "title": "Match the channel and keep the format clean",
-      "body": "Grammar, register and layout matter once the wording is direct. Use these checks when your message goes through chat software, issue trackers, shared documents or an internal wiki instead of electronic mail.",
-      "items": [
-        {
-          "title": "Chat and instant messaging",
-          "body": "Keep greetings minimal, put the ask in the opening clause and avoid fragmented threads. Replace ambiguous emoji shrugs with a stated date and a named owner. Quote the exact ticket identifier so colleagues search less."
-        },
-        {
-          "title": "Project trackers and bug reports",
-          "body": "Lead with reproduction steps, observed behaviour and expected outcome. Strip emotional adjectives from the summary field; attach screenshots separately. Assign severity honestly and mention blocked colleagues explicitly."
-        },
-        {
-          "title": "Shared documents and wikis",
-          "body": "Write headings as instructions, not hints. Number revision notes, date your comments and delete stale drafts. Cross-reference related spreadsheets by filename so future readers navigate without asking."
-        },
-        {
-          "title": "Invoices, purchase orders and collections",
-          "body": "State reference numbers, due dates and accepted settlement methods. Avoid apologetic preambles that weaken enforcement; cite the original agreement politely. List overdue balances plainly and propose one concrete deadline."
-        },
-        {
-          "title": "Meeting invitations and follow-ups",
-          "body": "Name the decision required, allocate minutes realistically and circulate preparatory reading beforehand. Summarise commitments afterward with owners and milestones, then archive recordings rather than relying on memory."
         }
       ]
     },

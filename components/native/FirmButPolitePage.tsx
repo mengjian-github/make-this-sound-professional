@@ -246,7 +246,7 @@ export default function FirmButPolitePage({ content }: NativeRouteProps) {
           <Faq items={content.faq ?? []} />
           <p className="doc-try">
             Ready to make your message firm but polite?{" "}
-            <a className="doc-cta" href="/#rewrite-a-message">
+            <a className="doc-cta" href="/#rewrite">
               Rewrite a message
             </a>
           </p>
