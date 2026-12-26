@@ -166,7 +166,12 @@ main:has(.mtsp-hero) .ss-container {
 .mtsp-primary:active {
   background: var(--accent-deep, #2c0f23);
 }
+/* Until a message is written the primary reads as a button, not a banner: it
+ * keeps a button's own fixed width instead of filling the tool's full row. */
 .mtsp-primary--notready {
+  width: fit-content;
+  min-width: 15rem;
+  padding-inline: 1.5rem;
   background: var(--accent);
   color: var(--on-accent);
   cursor: pointer;
