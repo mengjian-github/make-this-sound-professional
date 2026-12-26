@@ -235,6 +235,14 @@ export default function FirmButPolitePage({ content }: NativeRouteProps) {
                 ) : null}
               </section>
             ))}
+          <p className="doc-try">
+            Need to turn extra work down without the friction?{" "}
+            <a className="doc-cta" href="/how-to-decline-extra-work/">
+              How to decline extra work politely
+            </a>{" "}
+            walks the same structure for saying no — with sendable rewrites for a manager or a
+            colleague.
+          </p>
           <Faq items={content.faq ?? []} />
           <p className="doc-try">
             Ready to make your message firm but polite?{" "}

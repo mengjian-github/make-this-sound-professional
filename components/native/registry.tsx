@@ -5,6 +5,7 @@ import type { Route, SiteConfig } from "@/lib/site-config";
 import HomePage from "./HomePage";
 import PricingPage from "./PricingPage";
 import FirmButPolitePage from "./FirmButPolitePage";
+import HowToDeclineExtraWorkPage from "./HowToDeclineExtraWorkPage";
 import AboutPage from "./AboutPage";
 import ContactPage from "./ContactPage";
 import PrivacyPage from "./PrivacyPage";
@@ -34,6 +35,8 @@ export type Registry = Record<string, RegistryEntry>;
 const registry: Registry = {
   "/": { importPath: "./HomePage", exportName: "default" },
   "/pricing/": { importPath: "./PricingPage", exportName: "default" },
+  "/firm-but-polite/": { importPath: "./FirmButPolitePage", exportName: "default" },
+  "/how-to-decline-extra-work/": { importPath: "./HowToDeclineExtraWorkPage", exportName: "default" },
   "/about/": { importPath: "./AboutPage", exportName: "default" },
   "/contact/": { importPath: "./ContactPage", exportName: "default" },
   "/privacy/": { importPath: "./PrivacyPage", exportName: "default" },
@@ -52,6 +55,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies": CookiesPage,
   "/refund": RefundPage,
   "/firm-but-polite": FirmButPolitePage,
+  "/how-to-decline-extra-work": HowToDeclineExtraWorkPage,
 };
 
 export default registry;

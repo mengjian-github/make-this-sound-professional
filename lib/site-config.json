@@ -249,6 +249,17 @@
       "navLabel": "Firm but polite",
       "lastModified": "2026-12-24",
       "canonical": "/firm-but-polite/"
+    },
+    {
+      "path": "/how-to-decline-extra-work/",
+      "contentKey": "how-to-decline-extra-work",
+      "role": "guide",
+      "title": "How to Decline Extra Work Politely (With Examples)",
+      "description": "Learn how to decline extra work politely with a three-part structure and worked examples, then rewrite your own draft in the tool without losing your no.",
+      "index": true,
+      "navLabel": "Decline extra work",
+      "lastModified": "2026-12-26",
+      "canonical": "/how-to-decline-extra-work/"
     }
   ],
   "nav": [
@@ -259,6 +270,10 @@
     {
       "label": "Firm but polite",
       "href": "/firm-but-polite/"
+    },
+    {
+      "label": "Decline extra work",
+      "href": "/how-to-decline-extra-work/"
     },
     {
       "label": "Pricing",
