@@ -601,7 +601,19 @@ async function apiRoute(request, env, _ctx) {
   if (path === "/api/pay/plan" || path === "/api/pay/status") {
     return path === "/api/pay/status" ? payStatus() : plansPayload();
   }
-  if (path === "/api/pay/checkout" || path === "/api/pay/portal") return checkoutPaused();
+  if (path === "/api/pay/checkout") {
+    // A browser visitor following a link gets a friendly landing on the
+    // pricing page, not a raw JSON error; API/POST machine clients (Accept:
+    // application/json) keep the JSON answer.
+    if (request.headers.get("Accept")?.includes("application/json")) {
+      return checkoutPaused();
+    }
+    return new Response(null, {
+      status: 303,
+      headers: { Location: `${url.origin}/pricing/?checkout=unavailable`, "Cache-Control": "no-store" },
+    });
+  }
+  if (path === "/api/pay/portal") return checkoutPaused();
   if (path === "/api/pay/return") {
     return json(
       { ok: false, reason: "sales_paused", detail: "No payment is in progress on this site." },

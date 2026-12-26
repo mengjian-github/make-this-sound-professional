@@ -236,3 +236,24 @@ main[data-page="pricing"] {
 .ss-example-item p {
   margin: 0;
 }
+
+/* Checkout-unavailable notice: a friendly banner after a redirect from
+ * /api/pay/checkout, shared rule, kit spacing and the kit's button. */
+.ss-checkout-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  max-width: var(--ss-measure, 68ch);
+  margin: 0 auto 1.5rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--line, #ddd);
+  border-radius: 0.5rem;
+}
+.ss-checkout-notice p {
+  margin: 0;
+}
+.ss-checkout-notice button {
+  flex: none;
+}

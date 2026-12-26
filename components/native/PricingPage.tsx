@@ -9,6 +9,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { SiteEvents } from "@/components/SiteEvents";
 import { Faq, Plans, PlanCard, Section } from "@/components/Layout";
 import { DocTitle, DocTable as TableBlock } from "./pages";
+import CheckoutNotice from "./CheckoutNotice";
 
 function ComingSoon({ plan }: { plan: string }) {
   return (
@@ -33,6 +34,7 @@ export default function PricingPage({ content }: { content: any }) {
       <SiteHeader />
       <main id="main" data-page="pricing" tabIndex={-1}>
         <DocTitle h1={content.h1} lede={hero?.description} />
+        <CheckoutNotice />
 
         <Section id="plans" title={plans?.title ?? "Plans"} lead={plans?.body || undefined}>
           <Plans
