@@ -27,7 +27,7 @@
         },
         {
           "title": "Checked tool output — Colleague, Polite",
-          "body": "Hi, I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it. Thanks for your understanding.\n\nVerification: the refusal still contains “cannot,” the amount is still “$500,” and the deadline is still “Friday.” The added greeting and closing change the delivery, not the decision. This version is firm enough to prevent someone from treating the message as a request for more information."
+          "body": "The tool returns the original above verbatim, with a “Hi, ” open and a “Thanks for your understanding.” close added — the refusal, the amount and the deadline come back untouched.\n\nVerification: the refusal still contains “cannot,” the amount is still “$500,” and the deadline is still “Friday.” The added greeting and closing change the delivery, not the decision. This version is firm enough to prevent someone from treating the message as a request for more information."
         }
       ]
     },
@@ -38,7 +38,7 @@
       "items": [
         {
           "title": "Extra project — Manager, Polite",
-          "body": "**Your original:** “I can’t take on the analytics project this week because I’m already covering the launch and support backlog. I won’t be able to do a good job of either if I add another project.”\n\n**Tool output:** “Hi, I can’t take on the analytics project this week because I’m already covering the launch and support backlog. I won’t be able to do a good job of either if I add another project. Thanks for your understanding.”\n\n**What to verify:** “can’t take on” is still a refusal, “this week” stays put, and the launch and the support backlog both remain in the explanation. The greeting and closing soften the opening without turning the no into “I’ll try”. If the reason sounds defensive in your voice, shorten it to “My current commitments already fill this week” — keep it concrete."
+          "body": "**Your original:** “I can’t take on the analytics project this week because I’m already covering the launch and support backlog. I won’t be able to do a good job of either if I add another project.”\n\n**Tool output:** the original above with a “Hi, ” open and a “Thanks for your understanding.” close added; every word of the refusal, the workload fact and the consequence is unchanged.\n\n**What to verify:** “can’t take on” is still a refusal, “this week” stays put, and the launch and the support backlog both remain in the explanation. The greeting and closing soften the opening without turning the no into “I’ll try”. If the reason sounds defensive in your voice, shorten it to “My current commitments already fill this week” — keep it concrete."
         },
         {
           "title": "Weekend request — Colleague, Firm",

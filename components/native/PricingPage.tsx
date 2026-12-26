@@ -59,9 +59,9 @@ export default function PricingPage({ content }: { content: any }) {
             />
             <PlanCard
               name="Pro"
-              price="$0"
-              period="today"
-              terms="7-day free trial. Cancel anytime."
+              price="$9"
+              period="/month"
+              terms="7-day free trial — $0 today, then $9/month. Cancel anytime."
               featured
               features={[
                 "Everything in Free, still on your device",
@@ -73,9 +73,9 @@ export default function PricingPage({ content }: { content: any }) {
             />
             <PlanCard
               name="Pro yearly"
-              price="$7.50"
-              period="/month"
-              terms="Billed $90 yearly. Save 17% against monthly."
+              price="$90"
+              period="/year"
+              terms="Billed yearly. Save 17% against monthly."
               billing="year"
               features={[
                 "The same Pro entitlements",
@@ -99,9 +99,9 @@ export default function PricingPage({ content }: { content: any }) {
             />
             <PlanCard
               name="Team yearly"
-              price="$15.83"
-              period="/month"
-              terms="Billed $190 yearly."
+              price="$190"
+              period="/year"
+              terms="Billed yearly."
               billing="year"
               features={[
                 "The same Team entitlements",
