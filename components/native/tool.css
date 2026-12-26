@@ -4,6 +4,31 @@
   max-width: 80ch;
 }
 
+/* Hero: the page's own rhythm. The title carries the display face at its own
+ * size (the base reset only sets body copy), with a clear gap under the header. */
+.mtsp-hero {
+  padding-top: 2rem;
+}
+.mtsp-hero__inner {
+  max-width: 1120px;
+  margin-inline: auto;
+}
+.mtsp-h1 {
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(1.75rem, 1.1rem + 2.6vw, 2.75rem);
+  line-height: 1.15;
+  color: var(--text);
+  margin: 0 0 1.5rem;
+}
+.mtsp-lede {
+  margin: 2.5rem 0 0;
+}
+/* The page's heart matches the hero: every section container and the tool sit
+ * on the same 1120px measure, so help and body copy share one left edge. */
+main:has(.mtsp-hero) .ss-container {
+  max-inline-size: 1120px;
+}
+
 .ss-tool {
   background: var(--surface);
   border: 2px solid var(--accent);
@@ -12,8 +37,16 @@
 }
 .mtsp-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  /* No output yet: the input fills the panel. With a result the grid opens a
+   * balanced second column for the before/after comparison. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.75rem;
+}
+.mtsp-grid:has(.mtsp-result-col:not(:empty)) {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+.mtsp-result-col:empty {
+  display: none;
 }
 .mtsp-textarea {
   width: 100%;
@@ -303,6 +336,11 @@
   }
   .mtsp-select-row {
     grid-template-columns: 1fr;
+  }
+  /* On small screens the input borders read too light against the surface. */
+  .mtsp-textarea,
+  .mtsp-select-wrap select {
+    border-color: var(--text-muted, #56606a);
   }
 }
 
