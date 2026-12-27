@@ -14,7 +14,7 @@
     {
       "id": "cancelling",
       "title": "Cancelling",
-      "body": "You can cancel a paid plan at any time. Cancelling stops the next renewal charge and keeps your plan's features — saved tone presets, team phrase rules and any other paid features — until the end of the period you already paid for. After that your account returns to the free rewriter.",
+      "body": "You can cancel a paid plan at any time. Cancelling stops the next renewal charge and keeps your plan's features — saved tone presets, team phrase rules and any other paid features — until the end of the period you already paid for. After that your account returns to the free rewriter.\n\nTo cancel or manage billing, use [Manage or cancel your subscription](/pricing/#manage-billing) on the pricing page (or the \"Manage subscription\" link in the footer), which opens our Stripe billing portal where cancellation is self-serve. If you cannot access the portal or prefer us to cancel it for you, write to us through the [contact form](/contact/) with your receipt order id.",
       "items": [
         {
           "title": "The trial",
@@ -25,7 +25,7 @@
     {
       "id": "when-money-comes-back",
       "title": "When money comes back",
-      "body": "A subscription you cancel runs to the end of its paid period, so time already paid is not refunded by default. We refund in these cases: a charge made after you cancelled, a duplicate charge, or a renewal charged within 48 hours before you cancelled for a plan you no longer use. Ask through the contact form with the email on the payment and roughly when you were charged, and we handle it through Stripe.",
+      "body": "A subscription you cancel runs to the end of its paid period, so time already paid is not refunded by default. We refund in these cases: a charge made after you cancelled, a duplicate charge, or a renewal charged within 48 hours before you cancelled for a plan you no longer use. Ask through the contact form with the email on the payment and roughly when you were charged, and we handle it through Stripe.\n\nTo cancel or manage billing, use [Manage or cancel your subscription](/pricing/#manage-billing) on the pricing page (or the \"Manage subscription\" link in the footer), which opens our Stripe billing portal where cancellation is self-serve. If you cannot access the portal or prefer us to cancel it for you, write to us through the [contact form](/contact/) with your receipt order id.",
       "items": [
         {
           "title": "What we do not refund",

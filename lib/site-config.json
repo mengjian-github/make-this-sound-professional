@@ -1304,6 +1304,10 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "href": "/api/pay/portal",
+          "label": "Manage subscription"
         }
       ]
     },

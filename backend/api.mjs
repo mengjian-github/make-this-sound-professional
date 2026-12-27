@@ -238,11 +238,24 @@ function tierCatalog() {
 
 function plansPayload(env) {
   const selling = sellingReady(env);
+  const limitsByTier = {
+    free: { monthly_quota: 0, saved_presets: 1, custom_rule_sets: 0, team_members: 1, shared_rule_sets: 0 },
+    pro: { monthly_quota: 0, saved_presets: 20, custom_rule_sets: 3, team_members: 1, shared_rule_sets: 0 },
+    "pro-annual": { monthly_quota: 0, saved_presets: 20, custom_rule_sets: 3, team_members: 1, shared_rule_sets: 0 },
+    team: { monthly_quota: 0, saved_presets: 20, custom_rule_sets: 3, team_members: 10, shared_rule_sets: 10 },
+    "team-annual": { monthly_quota: 0, saved_presets: 20, custom_rule_sets: 3, team_members: 10, shared_rule_sets: 10 },
+  };
+  const tiers = tierCatalog().map((t) => ({ ...t, selling: t.selling && selling }));
+  const plansMap = Object.fromEntries(
+    tiers.map((t) => [t.id, { ...limitsByTier[t.id], price_monthly_usd: t.price.monthlyUsd, price_annual_usd: t.price.annualUsd, entitlements: t.entitlements }])
+  );
   return json({
     selling,
     status: selling ? "open" : "free-first",
     reason: selling ? null : "sales_paused",
-    tiers: tierCatalog().map((t) => ({ ...t, selling: t.selling && selling })),
+    tiers,
+    plans: plansMap,
+    limits: limitsByTier,
   });
 }
 
@@ -474,32 +487,106 @@ async function returnHandler(request, env, url) {
 }
 
 // POST /api/pay/portal — Stripe's customer portal for an existing subscriber.
+function portalHtmlPage(title, bodyHtml) {
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${title} — Make This Sound Professional</title><style>body{font-family:system-ui,-apple-system,sans-serif;max-width:640px;margin:64px auto;padding:0 24px;color:#14242e;line-height:1.6}h1{font-size:28px}a.btn{display:inline-block;margin:8px 12px 8px 0;padding:10px 18px;border-radius:10px;background:#14242e;color:#fff;text-decoration:none;font-weight:600}a.plain{display:inline-block;margin:8px 12px 8px 0;padding:10px 18px;border-radius:10px;border:1px solid #9aaab5;color:#14242e;text-decoration:none;font-weight:600}</style></head><body>${bodyHtml}</body></html>`;
+  return new Response(html, {
+    status: 200,
+    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+  });
+}
+
 async function portalHandler(request, env, url) {
-  if (!sellingReady(env)) return checkoutPaused(url);
+  const origin = url.origin;
+  const wantsJson = url.searchParams.get("format") === "json" || !(request.headers.get("Accept") || "").includes("text/html") && (request.headers.get("Sec-Fetch-Mode") || "") !== "navigate";
+  const isBrowser = !wantsJson;
+  const htmlOrJson = (title, html, err, status) =>
+    isBrowser ? portalHtmlPage(title, html) : json({ error: err, detail: title }, status);
+
+  if (!sellingReady(env)) {
+    return htmlOrJson(
+      "Subscription management is not open yet",
+      `<h1>Subscription management is not open yet</h1><p>Online billing management is temporarily unavailable. If you already subscribed, we can still cancel or refund your plan for you — send your receipt order id through the contact form.</p><p><a class="btn" href="/contact/">Contact support</a><a class="plain" href="/pricing/">Back to pricing</a></p>`,
+      "sales_paused",
+      409
+    );
+  }
+
+  // Resolve the signed-in user from the session cookie (and any guest orders
+  // linked to the same email or user_sub).
+  let userSub = null;
+  let userEmail = null;
   const token = cookieValue(request, SESSION_COOKIE);
-  if (!token || !env.DB) return json({ error: "sign_in_required" }, 401);
-  const session = await env.DB
-    .prepare("SELECT user_sub, user_email FROM shipsite_sessions WHERE token_hash = ?1 AND expires_at > ?2 LIMIT 1")
-    .bind(await sha256Hex(token), new Date().toISOString())
-    .first()
-    .catch(() => null);
-  if (!session) return json({ error: "sign_in_required" }, 401);
-  const order = await env.DB
-    .prepare(
-      `SELECT customer_id FROM shipsite_orders
-       WHERE (user_sub = ?1 OR LOWER(user_email) = LOWER(?2)) AND customer_id IS NOT NULL AND status = 'paid'
-       ORDER BY updated_at DESC LIMIT 1`
-    )
-    .bind(session.user_sub, session.user_email || "")
-    .first()
-    .catch(() => null);
-  if (!order?.customer_id) return json({ error: "not_configured", detail: "No subscription on file to manage." }, 409);
+  if (token && env.DB) {
+    try {
+      const session = await env.DB
+        .prepare("SELECT user_sub, user_email FROM shipsite_sessions WHERE token_hash = ?1 AND expires_at > ?2 LIMIT 1")
+        .bind(await sha256Hex(token), new Date().toISOString())
+        .first();
+      if (session) {
+        userSub = session.user_sub;
+        userEmail = session.user_email || null;
+      }
+    } catch {}
+  }
+
+  if (!userSub) {
+    const returnTo = encodeURIComponent("/api/pay/portal");
+    return htmlOrJson(
+      "Sign in to manage or cancel your subscription",
+      `<h1>Manage or cancel your subscription</h1><p>Sign in with the Google account whose email is on your Stripe receipt to open the secure billing portal, where you can cancel, update your card or download invoices.</p><p><a class="btn" href="/api/auth/google/start?returnTo=${returnTo}">Sign in to manage billing</a><a class="plain" href="/contact/">Get help without signing in</a></p><p>If you checked out as a guest or cannot access that email, contact us with your receipt order id and we will cancel or restore your plan for you.</p>`,
+      "sign_in_required",
+      401
+    );
+  }
+
+  if (!env.DB) {
+    return htmlOrJson(
+      "Billing records unavailable",
+      `<h1>Billing records are unavailable right now</h1><p>We could not reach your billing record. Please try again in a moment or contact support with your receipt order id.</p><p><a class="plain" href="/pricing/">Back to pricing</a><a class="plain" href="/contact/">Contact support</a></p>`,
+      "storage_unavailable",
+      503
+    );
+  }
+
+  let order = null;
+  try {
+    order = await env.DB
+      .prepare(
+        `SELECT customer_id FROM shipsite_orders
+         WHERE (user_sub = ?1 OR (?2 IS NOT NULL AND LOWER(user_email) = LOWER(?2)))
+           AND customer_id IS NOT NULL AND customer_id != ''
+           AND (status IN ('paid','complete') OR subscription_id IS NOT NULL)
+         ORDER BY COALESCE(paid_at, created_at) DESC LIMIT 1`
+      )
+      .bind(userSub, userEmail)
+      .first();
+  } catch {}
+
+  if (!order || !order.customer_id) {
+    return htmlOrJson(
+      "No paid subscription found for this account",
+      `<h1>No paid subscription found on this sign-in</h1><p>This account has no active paid checkout on record. If you paid with a different email or as a guest, <a href="/api/auth/logout">sign out</a> and sign back in with the email on your Stripe receipt, or send your receipt order id via <a href="/contact/">our contact form</a> to cancel or manage it.</p><p><a class="plain" href="/pricing/">Back to pricing</a></p>`,
+      "no_subscription",
+      200
+    );
+  }
+
   const created = await stripeCall(env, "billing_portal/sessions", {
     customer: order.customer_id,
-    return_url: `${url.origin}/pricing/`,
+    return_url: `${origin}/pricing/`,
   });
-  if (created.error || !created.data?.url) return json({ error: "portal_failed" }, 502);
-  return new Response(null, { status: 303, headers: { Location: created.data.url, "Cache-Control": "no-store" } });
+  if (created.error || !created.data?.url) {
+    return htmlOrJson(
+      "Billing portal could not open",
+      `<h1>The billing portal could not open just now</h1><p>Nothing was changed or charged. Please try again shortly, or contact support through our <a href="/contact/">contact form</a> and we will cancel your subscription for you.</p><p><a class="plain" href="/pricing/">Back to pricing</a></p>`,
+      "portal_failed",
+      502
+    );
+  }
+  return new Response(null, {
+    status: 303,
+    headers: { Location: created.data.url, "Cache-Control": "no-store" },
+  });
 }
 
 // ---------------------------------------------------------------------------

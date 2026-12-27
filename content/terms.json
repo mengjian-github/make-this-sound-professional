@@ -29,7 +29,7 @@
     {
       "id": "paid-plans",
       "title": "Paid plans",
-      "body": "Paid plans are described, priced and billed on the pricing page. Subscriptions renew until you cancel; cancelling stops the next charge, and our refund page explains when money already paid comes back. Trial terms, if a plan offers one, are shown at checkout before you pay.",
+      "body": "Paid plans are described, priced and billed on the pricing page. Subscriptions renew until you cancel; cancelling stops the next charge, and our refund page explains when money already paid comes back. Trial terms, if a plan offers one, are shown at checkout before you pay.\n\nTo cancel or manage billing, use [Manage or cancel your subscription](/pricing/#manage-billing) on the pricing page (or the \"Manage subscription\" link in the footer), which opens our Stripe billing portal where cancellation is self-serve. If you cannot access the portal or prefer us to cancel it for you, write to us through the [contact form](/contact/) with your receipt order id.",
       "items": [
         {
           "title": "Changes to plans",
