@@ -22,7 +22,13 @@ function CheckoutLink({ plan }: { plan: string }) {
       data-shipsite-moment="plan_card"
       data-shipsite-offer={plan === "pro" ? "pro_7_day_free_trial" : plan}
     >
-      Get {plan === "team" || plan === "team-annual" ? "Team" : "Pro"} now
+      {plan === "pro"
+        ? "Start Pro free for 7 days"
+        : plan === "pro-annual"
+          ? "Get Pro yearly"
+          : plan === "team"
+            ? "Get Team now"
+            : "Get Team yearly"}
     </a>
   );
 }
@@ -96,7 +102,7 @@ export default function PricingPage({ content }: { content: any }) {
               name="Pro yearly"
               price="$90"
               period="/year"
-              terms="Billed yearly. Save 17% against monthly."
+              terms="Billed yearly — $90/year. No free trial. Cancel anytime."
               billing="year"
               features={[
                 "The same Pro entitlements",

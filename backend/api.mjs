@@ -217,9 +217,10 @@ function tierCatalog() {
       selling: true,
       entitlements: [
         "Everything in the free rewriter",
-        "Five custom phrase-rule sets and five style presets",
-        "Plain text and Markdown export",
-        "Unlimited saved presets",
+        "Save up to 20 style presets",
+        "Up to 3 custom rule sets applied on every rewrite",
+        "Sync presets and rules across your devices with an account",
+        "Plain text export",
       ],
     },
     {
@@ -228,9 +229,10 @@ function tierCatalog() {
       price: { monthlyUsd: 19, annualUsd: 190, currency: "USD" },
       selling: true,
       entitlements: [
-        "Everything in Pro, for ten seats",
-        "One shared rule library",
-        "One team preset library",
+        "Everything in Pro",
+        "Shared rule library for up to 10 members",
+        "10 shared rule sets and team style presets",
+        "Priority email support",
       ],
     },
   ];
