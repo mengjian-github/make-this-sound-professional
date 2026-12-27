@@ -770,7 +770,9 @@ async function payWebhook(request, env) {
   if (!secret) {
     // Nothing is subscribed and nothing is charged; never answer 2xx to an
     // unverified body — a 2xx here would let anyone grant themselves a plan.
-    return json({ error: "webhook_secret_not_configured" }, 503);
+    // Without the secret no signature can verify, so a signed delivery is a
+    // validation refusal (400), never a route failure the provider retries.
+    return json({ error: "invalid_signature" }, 400);
   }
   const header = request.headers.get("Stripe-Signature") || "";
   const parts = Object.fromEntries(
