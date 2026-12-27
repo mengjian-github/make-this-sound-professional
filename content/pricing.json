@@ -117,15 +117,15 @@
   "faq": [
     {
       "question": "What does the 7-day free trial charge?",
-      "answer": "$0 today. On day 8 it becomes the regular monthly price unless you cancel — you can cancel anytime before that, and the trial itself charges nothing."
+      "answer": "$0 today. On day 8 it becomes the regular monthly price unless you cancel — you can cancel anytime before that, and the trial itself charges nothing. To cancel right now, open [Manage or cancel your subscription](/pricing/#manage-billing) on this pricing page (or the \"Manage subscription\" link in the footer), which goes to our secure billing portal, or [contact us](/contact/) and we will cancel it for you."
     },
     {
       "question": "How do I cancel?",
-      "answer": "Cancel in the account billing portal in a couple of clicks, no reason required. Your plan stays active to the end of the period you paid for, and the free rewrite never stops working."
+      "answer": "Cancel with the [Manage or cancel your subscription](/pricing/#manage-billing) control in the Manage or cancel your plan section on this pricing page (or the Manage subscription link in the footer), which opens the secure Stripe billing portal. It takes a couple of clicks and no reason is required. Your plan stays active to the end of the period you paid for, and the free rewrite never stops working."
     },
     {
       "question": "Can I get a refund?",
-      "answer": "Refunds follow the policy on the [refund page](/refund/); annual plans cancelled early are handled case by case there. Cancelling always keeps your access to the end of the paid period."
+      "answer": "Refunds follow the policy on the [refund page](/refund/); annual plans cancelled early are handled case by case there. Cancelling always keeps your access to the end of the paid period. To cancel right now, open [Manage or cancel your subscription](/pricing/#manage-billing) on this pricing page (or the \"Manage subscription\" link in the footer), which goes to our secure billing portal, or [contact us](/contact/) and we will cancel it for you."
     },
     {
       "question": "Can I switch between monthly and yearly?",

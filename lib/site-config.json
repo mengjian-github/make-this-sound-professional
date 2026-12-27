@@ -1033,9 +1033,9 @@
       "Paste an English workplace message and get a professional version in your chosen audience and tone, keeping deadlines, names, numbers, URLs, negation and boundaries unchanged and returning the original when unsure, all in your browser."
     ],
     "requiresAuth": true,
-    "requiresBilling": false
+    "requiresBilling": true
   },
-  "publicSalesAllowed": false,
+  "publicSalesAllowed": true,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1304,6 +1304,10 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "href": "/api/pay/portal",
+          "label": "Manage subscription"
         }
       ]
     },
@@ -1345,13 +1349,6 @@
   "footerNote": "Make This Sound Professional is an independent site run by its owner, with no affiliation with any writing tool brand mentioned. Rewrites are rule-based suggestions for English workplace notes; you review every change before sending.",
   "contactEmail": "hello@makethissoundprofessional.com",
   "attribution": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "analyticsTags": {
     "ga4": "G-3KT4V9PSL4",
     "clarity": "zxkh8wd15j",

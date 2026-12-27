@@ -44,12 +44,17 @@
   gap: 0.55rem;
   text-decoration: none;
   color: var(--text);
+  min-width: 0;
+  flex: 1 1 auto;
 }
 .ss-brand-name {
   font-family: var(--font-display, Georgia, serif);
   font-weight: 700;
   font-size: 1rem;
   line-height: 1.2;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  min-width: 0;
 }
 .ss-nav ul {
   display: flex;
@@ -137,14 +142,22 @@
   .ss-header-cta {
     display: none;
   }
+  .ss-header-actions {
+    display: none;
+  }
   .ss-menu-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     margin-left: auto;
+    flex-shrink: 0;
+    flex: 0 0 auto;
+    max-width: 44px;
   }
   .ss-header-inner {
-    gap: 0.75rem;
+    gap: 0.5rem;
+    padding: 0.65rem 0.75rem;
+    min-width: 0;
   }
 }
 /* Desktop and mobile navigation are mutually exclusive: a mobile menu left

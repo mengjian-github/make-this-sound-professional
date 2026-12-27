@@ -53,6 +53,11 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-9d3de874-0b4-make-this-sound.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 SHIPSITE_PROJECT_ID = "prj_9d3de874-0b4"
+# Test-mode Stripe prices (tier ids the checkout links carry), test store only.
+PAYMENT_PRICE_PRO = "price_1UqyLHGILeKe9UoaSk7cqHdf"
+PAYMENT_PRICE_PRO_ANNUAL = "price_1UqyLJGILeKe9UoawvaUzJsK"
+PAYMENT_PRICE_TEAM = "price_1UqyLKGILeKe9Uoaqa5UYSau"
+PAYMENT_PRICE_TEAM_ANNUAL = "price_1UqyLLGILeKe9UoaGRz7LBPD"
 
 [env.production]
 name = "makethissoundprofessional-com"
@@ -74,6 +79,11 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-9d3de874-0b4-make-this-sound.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 SHIPSITE_PROJECT_ID = "prj_9d3de874-0b4"
+# Live Stripe prices; production always charges with the live keys.
+PAYMENT_PRICE_PRO = "price_1UqyLDGILeKe9UoaL2apWnv3"
+PAYMENT_PRICE_PRO_ANNUAL = "price_1UqyLEGILeKe9UoaWzc5t5OR"
+PAYMENT_PRICE_TEAM = "price_1UqyLFGILeKe9Uoa6HfR9jZc"
+PAYMENT_PRICE_TEAM_ANNUAL = "price_1UqyLGGILeKe9UoaRADXprCT"
 
 [[env.production.d1_databases]]
 binding = "DB"
