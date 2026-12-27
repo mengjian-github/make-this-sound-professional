@@ -21,8 +21,20 @@
     {
       "id": "tool",
       "title": "What the rewriter does",
-      "body": "You give it one short workplace message, a Slack reply, a Teams note, a request or a difficult answer, and it returns the polite version or the firmer one you asked for, on the same screen as your original text. Pick your audience (manager, client, colleague or HR) and a tone (polite, direct, firm or warm), press the rewrite button, and read the two versions side by side. Compare changes line by line, undo a rewrite if you prefer your wording, copy the result to your clipboard or export it as a TXT file.",
+      "body": "You give it one short workplace message, a Slack reply, a Teams note, a request or a difficult answer, and it returns the polite version or the firmer one you asked for, on the same screen as your original text.",
       "items": [
+        {
+          "title": "Pick audience and tone",
+          "body": "Choose your audience (manager, client, colleague or HR) and a tone (polite, direct, firm or warm), then press the rewrite button."
+        },
+        {
+          "title": "Read the two versions side by side",
+          "body": "Compare the changes line by line, and undo a rewrite if you prefer your wording."
+        },
+        {
+          "title": "Take the result with you",
+          "body": "Copy it to your clipboard or export it as a TXT file."
+        },
         {
           "title": "Made for messages you already wrote",
           "body": "This is not a drafting assistant. It takes your existing note and adjusts how it lands: the words and the stance stay yours."
