@@ -1,0 +1,113 @@
+{
+  "title": "Make This Sound More Professional: Before & After Examples",
+  "description": "Real before-and-after examples of workplace messages made more professional: manager updates, client requests, Slack replies and saying no to extra work.",
+  "h1": "Make This Sound More Professional: Before and After Examples",
+  "heroText": "Making a workplace message sound more professional means keeping its facts, deadlines and refusals intact while changing how it lands. Compare the before-and-after pairs below, then [paste your own draft into the rewriter](/) when you are ready.",
+  "ctas": [
+    {
+      "label": "Rewrite my message",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Open Firm but Polite",
+      "href": "/firm-but-polite/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-professional-changes",
+      "title": "What changes — and what must not change",
+      "body": "Making a message sound more professional keeps the original text’s facts, deadlines and refusals unchanged and changes only how it lands. The before-and-after pairs below show exactly that. A more professional version does not agree to work you meant to refuse, turn “Friday” into “soon,” or replace a clear request with vague pleasantries.\n\nIn practice, the work happens in three passes. First, find the sentence the reader must act on and move it near the top. Second, underline every date, time, amount, name and negative statement so you can check them after editing. Third, cut language that only cushions the sender’s nerves — “sorry to bother you,” “just wondering,” “kind of” — while keeping any hedge that states genuine uncertainty. A courteous greeting and a clear reason for the ask usually do more than extra apologies.\n\nThe examples are labelled by how they were made. Hand-edited pairs show fuller restructuring, such as reordering sentences and removing hedges. Tool-checked pairs show the live homepage rewriter’s actual behaviour on the listed presets, including cases where its honest fallback returns the original unchanged. Open the [homepage rewriter](/) alongside this page if you want to test variations as you read."
+    },
+    {
+      "id": "editable-worked-example",
+      "title": "Editable worked example: try this in the tool first",
+      "body": "Start with a short message whose boundary matters more than its polish. The pair below was checked on the homepage rewriter using **Colleague** and **Firm**. Read it as a two-column comparison on desktop; on a narrow screen, read Original first and Rewrite second.\n\nTo try it, [open the working tool](/), paste the starting draft into the original-text field, select **Colleague** and **Firm**, and compare the result with your own edit. Then change the day or the availability sentence in your draft and run it again rather than editing only the output.",
+      "items": [
+        {
+          "title": "Original — editable starting draft",
+          "body": "“I’m not working on this over the weekend. I can look at it on Monday morning, and please don’t expect an update before then.”\n\nBefore running it, mark the three commitments: no weekend work, availability on Monday morning, and no update expected earlier. Those commitments are the message; the bluntness comes from presenting all three as separate instructions without any softening around them."
+        },
+        {
+          "title": "Checked tool output — Colleague, Firm",
+          "body": "“I’m not working on this over the weekend. I can look at it on Monday morning, and please don’t expect an update before then.”\n\nThe tool returns the original word for word. This is the honest fallback: where the rule engine has no safe improvement to offer, it returns your text rather than inventing a softer boundary, adding an apology you did not write, or changing an availability promise."
+        },
+        {
+          "title": "Verification, concrete edits and troubleshooting",
+          "body": "Verification: “not working” remains a refusal, “Monday morning” has not moved, and “I can look at it” has not been upgraded to “I will finish it.” No hedging was removed because the original contains none; the concrete improvement is the check itself, plus the decision not to dilute a clear boundary.\n\nIf you want warmer delivery, make a hand edit around — not inside — the boundary: “Thanks for checking with me. I’m not working on this over the weekend, but I can look at it on Monday morning. Please don’t expect an update before then.” If a tool result ever reads too soft, remove hedges such as “maybe” or “I’ll try” from your own draft and run **Firm** again. If a result changes a literal commitment, keep your original wording and shorten the surrounding explanation before rerunning."
+        }
+      ]
+    },
+    {
+      "id": "before-and-after-pairs",
+      "title": "Four before-and-after pairs for common workplace messages",
+      "body": "The next four pairs are **hand-edited examples**, not claimed tool outputs. They show edits a rule-based rewriter may not make, especially moving the request to the first sentence and cutting several hedges at once. Use them as editing models, then run your own draft through the tool to check tone and preservation.",
+      "items": [
+        {
+          "title": "Manager update — hand-edited pair",
+          "body": "**Before:** “Sorry to bother you — did you get a chance to look at the Q3 forecast? I’m kind of blocked until I know your thoughts. Could you maybe send them by Thursday at 2 p.m.?”\n\n**After:** “Hi — could you send me your thoughts on the Q3 forecast by Thursday at 2 p.m.? I’m blocked on the next step until I have your decision. Thanks for taking a look.”\n\n**Concrete edits:** The ask now leads after the greeting instead of arriving in the third sentence. The deadline stays exact: **Thursday at 2 p.m.** is neither rounded nor moved. “Sorry to bother you,” “kind of” and “maybe” are removed without adding blame; the reason for the request stays factual (“I’m blocked on the next step”), and “Thanks for taking a look” supplies warmth that an apology was doing poorly before."
+        },
+        {
+          "title": "Client request — hand-edited pair",
+          "body": "**Before:** “Hi Sam, sorry to chase this again — could you send the signed scope by Tuesday, May 13? We can’t start the build without it, and kickoff is booked for May 14.”\n\n**After:** “Hi Sam, please send the signed scope by Tuesday, May 13. We can’t start the build without it, and kickoff is booked for May 14. Let me know if anything is holding it up on your side.”\n\n**Concrete edits:** The request is already early, so the edit makes it a direct “please send” sentence and stops apologising for following up. Both dates stay exact: the scope deadline is still **Tuesday, May 13**, and kickoff remains **May 14**. The negative constraint (“We can’t start the build without it”) is untouched because it is project reality, not rudeness. The final sentence adds a constructive opening without turning the request into a negotiation over the deadline."
+        },
+        {
+          "title": "Colleague follow-up — hand-edited pair",
+          "body": "**Before:** “Hey, just checking in again on the onboarding notes — I asked last Tuesday but haven’t seen them yet. Do you know when they might be ready? I need them for Friday’s training, though no worries if you’re swamped!”\n\n**After:** “Hi — when can I expect the onboarding notes? I asked last Tuesday, and I need them for Friday’s training. If that timing is a problem, let me know today.”\n\n**Concrete edits:** The question leads, so the reader does not have to work through a recap to find the request. The facts stay exact: the earlier ask was **last Tuesday** and the need date is **Friday’s training**; nothing new is promised. “Just,” “might” and the contradictory “no worries” hedge are removed. The message stays polite because it offers a practical next step — flag a problem today — instead of accusing the colleague of ignoring the first request."
+        },
+        {
+          "title": "Slack or Teams reply — hand-edited pair",
+          "body": "**Before:** “tbh I don’t think that’s going to work lol. The API change breaks the billing sync, and we can’t ship it like that. Can we talk at 3:30 p.m.?”\n\n**After:** “This approach won’t work as written: the API change breaks the billing sync, and we can’t ship it in this state. Can we review the options at 3:30 p.m.?”\n\n**Concrete edits:** In chat, leading with the position works better than burying it after small talk, and the original already puts the technical objection first. The edit keeps the technical fact — the API change breaks the billing sync — and the negative boundary (“we can’t ship it”) intact. The meeting time stays exact at **3:30 p.m.** Only the hedging slang (“tbh,” “I don’t think,” “lol”) and vague “like that” go away; “Can we review the options” keeps the tone collaborative without pretending the objection is optional."
+        }
+      ]
+    },
+    {
+      "id": "saying-no-to-extra-work",
+      "title": "Worked example: say no to extra work with the refusal intact",
+      "body": "Saying no is the highest-risk place for an over-eager rewrite, because a warmer phrase can accidentally turn a boundary into a delay. Below is a tool-checked example using **Colleague** and **Polite** on the homepage rewriter, followed by what to inspect before you send it.\n\nFor the full walkthrough of structure, reasons and repeat requests, read [How to Decline Extra Work Politely](/how-to-decline-extra-work/). That guide goes deeper into when to give a reason and when an offer of alternative help is genuinely safe to make.",
+      "items": [
+        {
+          "title": "Before — original refusal",
+          "body": "“I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it.”\n\nThe refusal is already in the first sentence. The amount is **$500**, the deadline is **Friday**, and the instruction about the purchase order is explicit. The message sounds severe mainly because it gives no greeting and closes on an instruction, not because the refusal itself is wrong."
+        },
+        {
+          "title": "After — checked tool output, Colleague, Polite",
+          "body": "“Hi, I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it. Thanks for your understanding.”\n\nThe tool adds a “Hi, ” opening and a “Thanks for your understanding.” close, leaving every original word between them unchanged.\n\n**Concrete edits and verification:** The boundary leads immediately, so there is no extra ask to move forward. “Cannot” is still an unambiguous refusal rather than “may not be able to,” **$500** is unchanged, and **Friday** has not become “end of week” or “soon.” There was no hedging in the original to remove. The only edits are social framing — greeting and close — which make the refusal easier to receive without making it negotiable. Check that the closing matches your real stance: if you do not expect pushback to be resolved by understanding alone, delete it by hand."
+        }
+      ]
+    },
+    {
+      "id": "recurring-moves",
+      "title": "The recurring moves behind every stronger version",
+      "body": "When you edit your own draft, run this short pattern list after checking the facts. Stop when the message is clear; professional writing does not need to sound formal for its own sake.\n\n• **Put the action first:** ask the question or state the decision in the first sentence after the greeting.\n• **Protect exact facts:** keep dates, times, amounts, names and quoted terms identical to the original.\n• **Cut nervous hedges:** remove “sorry to bother you,” “just,” “kind of” and “maybe” when you are not expressing real uncertainty.\n• **Keep honest limits:** retain “can’t,” “cannot” and “won’t” whenever they describe a real constraint or refusal.\n• **Give one concrete reason:** a workload, dependency or technical fact explains the ask better than a long apology.\n• **End with a workable next step:** offer a check-in, a review or a clear condition only if you can actually deliver it."
+    },
+    {
+      "id": "try-your-own-message",
+      "title": "Try your own message in the rewriter",
+      "body": "Paste your draft into the [homepage rewriter](/) and compare Original with Rewrite before copying. The tool is free, requires no sign-up and can be run as many times as you need. Each rewrite runs in your browser, so your text stays private on your device rather than being sent to a remote writing service.\n\nFor messages where you want a firmer default without losing courtesy — chasing an overdue item, pushing back on a vague request, or repeating a boundary — start with the [firm-but-polite preset](/firm-but-polite/). Use **Polite** on the homepage when you mainly want a warmer frame, and **Firm** when an earlier message has been treated as negotiable.\n\nKeep two limits in mind. The rewriter works best on short English workplace messages — up to a few paragraphs — rather than long documents, non-English text or a blank page. It rewrites a draft you already have; it does not write the facts for you. Before sending, read only for names, dates, amounts, negations and promises, and use the comparison and undo controls if you want to go back to an earlier version. A warm greeting is never worth a changed deadline."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does removing hedging make a message sound rude?",
+      "answer": "Not by itself. Rudeness usually comes from blame, commands without context or dismissing the other person’s constraints — not from saying “Could you send this by Thursday?” instead of “Could you maybe possibly send this by Thursday?” Pair the direct ask with one genuine reason and a courteous greeting. Keep hedges that express honest uncertainty, such as “I haven’t confirmed with legal yet,” because removing those would misstate what you know."
+    },
+    {
+      "question": "Will a rewrite change what I mean?",
+      "answer": "It should not change your stance, but you are still responsible for the final check. The homepage tool’s honesty guards preserve negations, refusals, deadlines, amounts, names and quotations, and it returns the original when it cannot make a safe improvement. Hand edits carry more freedom and more risk: reordering sentences is usually safe, whereas replacing “I can look at it” with “I’ll deliver it” changes a commitment."
+    },
+    {
+      "question": "Should Slack and Teams messages be rewritten differently from email?",
+      "answer": "Yes, mainly in length and framing. In Slack or Teams, lead with the position or request, drop multi-line apologies and keep the technical or scheduling reason to one sentence. Email can carry a short greeting, one sentence of context and a closing, which helps when the recipient was not part of the earlier thread. Neither channel needs slang removed by becoming stiff: “This won’t work as written” is professional in both."
+    },
+    {
+      "question": "What stays untouched when the tool rewrites my draft?",
+      "answer": "The protected categories are deadlines and dates, amounts and numbers, names, quoted material, negative statements and refusals, and commitments you have already made. Just as important is what the tool refuses to invent: it does not add a fake apology, promise future capacity you did not offer, or turn a no into “I’ll see what I can do.” Always verify those items visually in the side-by-side view."
+    },
+    {
+      "question": "What should I do if the tool returns my text unchanged?",
+      "answer": "Treat that as information, not a failure. It often means your boundary or wording is already explicit and the engine has no safe rule-based change to make. Decide whether you actually want warmth or structure rather than softer meaning: add a greeting or reason yourself, or remove any hedges you typed before running it again. If your draft already says exactly what you mean, sending it unchanged can be the right edit."
+    }
+  ]
+}

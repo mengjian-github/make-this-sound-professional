@@ -260,6 +260,17 @@
       "navLabel": "Decline extra work",
       "lastModified": "2026-12-26",
       "canonical": "/how-to-decline-extra-work/"
+    },
+    {
+      "path": "/make-this-sound-more-professional-examples/",
+      "contentKey": "make-this-sound-more-professional-examples",
+      "role": "guide",
+      "title": "Make This Sound More Professional: Before & After Examples",
+      "description": "Real before-and-after examples of workplace messages made more professional: manager updates, client requests, Slack replies and saying no to extra work.",
+      "index": true,
+      "navLabel": "Examples",
+      "lastModified": "2026-12-27",
+      "canonical": "/make-this-sound-more-professional-examples/"
     }
   ],
   "nav": [
@@ -274,6 +285,10 @@
     {
       "label": "Decline extra work",
       "href": "/how-to-decline-extra-work/"
+    },
+    {
+      "label": "Examples",
+      "href": "/make-this-sound-more-professional-examples/"
     },
     {
       "label": "Pricing",
@@ -1300,6 +1315,10 @@
         {
           "label": "Rewrite a message",
           "href": "/"
+        },
+        {
+          "label": "Before and after examples",
+          "href": "/make-this-sound-more-professional-examples/"
         },
         {
           "label": "Pricing",
