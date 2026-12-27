@@ -47,7 +47,7 @@
         },
         {
           "title": "Pro — custom rule set applied on every rewrite",
-          "body": "The same original with the house wording applied: pick it once and every rewrite uses it — names, amounts and deadlines stay exactly as written, so the same message is ready without editing it again. Paid plans add preset libraries, longer messages and batch rewriting."
+          "body": "The same original with the house wording applied: pick it once and every rewrite uses it — names, amounts and deadlines stay exactly as written, so the same message is ready without editing it again. Paid plans add saved preset libraries and custom rule sets applied on every rewrite."
         }
       ]
     },
@@ -58,6 +58,7 @@
       "table": {
         "caption": "Plan differences at a glance",
         "columns": [
+          "Feature",
           "Free",
           "Pro",
           "Team"
@@ -67,6 +68,7 @@
             "cells": [
               "Saved style presets",
               "1",
+              "20",
               "20"
             ]
           },
@@ -74,13 +76,15 @@
             "cells": [
               "Custom rule sets",
               "None",
-              "3"
+              "3",
+              "3 plus 10 shared"
             ]
           },
           {
             "cells": [
               "Cross-device sync",
               "No",
+              "Yes",
               "Yes"
             ]
           },
@@ -88,21 +92,24 @@
             "cells": [
               "Shared team rule library",
               "No",
-              "No"
+              "No",
+              "Yes (up to 10 members)"
             ]
           },
           {
             "cells": [
               "Team members",
               "1",
-              "1"
+              "1",
+              "Up to 10"
             ]
           },
           {
             "cells": [
               "Priority email support",
               "No",
-              "No"
+              "No",
+              "Yes"
             ]
           }
         ]
