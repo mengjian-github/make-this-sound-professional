@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { siteConfig, type SiteConfig } from "@/lib/site-config";
 import { SiteEvents } from "@/components/SiteEvents";
+import { AccountArea } from "@/components/AccountArea";
 import "./chrome.css";
 
 interface SiteHeaderProps {
@@ -59,9 +60,12 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
             ))}
           </ul>
         </nav>
-        <a className="ss-header-cta" href="/pricing/">
-          See the plans
-        </a>
+        <div className="ss-header-actions">
+          <a className="ss-header-cta" href="/pricing/">
+            See the plans
+          </a>
+          <AccountArea />
+        </div>
         <button
           type="button"
           className="ss-menu-button"
@@ -82,6 +86,7 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
                 </li>
               ))}
             </ul>
+            <AccountArea layout="list" />
           </nav>
         ) : null}
       </div>

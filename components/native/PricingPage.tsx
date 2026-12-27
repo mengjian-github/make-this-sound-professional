@@ -2,20 +2,25 @@
 // one card per plan from the pricing contract (Free, Pro monthly/yearly,
 // Team monthly/yearly) with the entry offer (Pro, $0 today) featured, then
 // the comparison table and the FAQ from content. Every price is the
-// contract's number. The site launches free first: the paid plans are
-// shown as "Coming soon" with nothing to buy today — no checkout control
-// anywhere on the page until payments are switched on.
+// contract's number. Every paid tier's call to action buys it: a checkout
+// link to /api/pay/checkout?plan=<tier id>, charged at exactly the price the
+// card states (Pro's first period is its trial, applied at checkout).
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { SiteEvents } from "@/components/SiteEvents";
 import { Faq, Plans, PlanCard, Section } from "@/components/Layout";
 import { DocTitle, DocTable as TableBlock } from "./pages";
 import CheckoutNotice from "./CheckoutNotice";
 
-function ComingSoon({ plan }: { plan: string }) {
+function CheckoutLink({ plan }: { plan: string }) {
   return (
-    <p className="ss-plan-terms" data-plan-coming-soon={plan}>
-      Paid plan — coming soon.
-    </p>
+    <a
+      className="ss-primary ss-cta"
+      href={`/api/pay/checkout?plan=${plan}`}
+      data-shipsite-checkout
+      data-product={plan}
+    >
+      Get {plan === "team" || plan === "team-annual" ? "Team" : "Pro"} now
+    </a>
   );
 }
 
@@ -69,7 +74,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "Up to 3 custom rule sets applied on every rewrite",
                 "Sync presets and rules across your devices with an account",
               ]}
-              action={<ComingSoon plan="pro" />}
+              action={<CheckoutLink plan="pro" />}
             />
             <PlanCard
               name="Pro yearly"
@@ -82,7 +87,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "20 saved presets, 3 custom rule sets",
                 "Cross-device sync",
               ]}
-              action={<ComingSoon plan="pro-annual" />}
+              action={<CheckoutLink plan="pro-annual" />}
             />
             <PlanCard
               name="Team"
@@ -95,7 +100,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "10 shared rule sets and team style presets",
                 "Priority email support",
               ]}
-              action={<ComingSoon plan="team" />}
+              action={<CheckoutLink plan="team" />}
             />
             <PlanCard
               name="Team yearly"
@@ -108,7 +113,7 @@ export default function PricingPage({ content }: { content: any }) {
                 "10 members, 10 shared rule sets",
                 "Priority email support",
               ]}
-              action={<ComingSoon plan="team-annual" />}
+              action={<CheckoutLink plan="team-annual" />}
             />
           </Plans>
         </Section>

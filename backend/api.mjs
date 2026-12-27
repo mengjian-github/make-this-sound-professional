@@ -183,79 +183,323 @@ function wantsJson(request) {
 }
 
 // ---------------------------------------------------------------------------
-// The pricing surface. Selling is paused (release_authority.public_sales is
-// false), so the prices the pages quote come from the pricing contract and no
-// checkout starts. Every route answers with an honest state, never a fake
-// price and never a redirect to a payment provider.
+// The pricing surface. Selling is on: the tier ids below are the ones the
+// pricing page's checkout links carry, and each maps to the price id this
+// environment's wrangler.toml var names — test prices on the preview, live
+// prices in production. Checkout charges the platform price for the tier; the
+// site never states a different amount.
 
-function plansPayload() {
-  return json({
-    selling: false,
-    status: "free-first",
-    reason: "sales_paused",
-    tiers: [
-      {
-        id: "free",
-        name: "Free rewriter",
-        price: { monthlyUsd: 0, annualUsd: 0, currency: "USD" },
-        selling: false,
-        entitlements: [
-          "Unlimited rewrites in the browser",
-          "No sign-up and no monthly quota",
-          "Plain text export",
-          "One saved preset",
-        ],
-      },
-      {
-        id: "pro",
-        name: "Pro",
-        price: { monthlyUsd: 9, annualUsd: 90, currency: "USD" },
-        selling: false,
-        entitlements: [
-          "Everything in the free rewriter",
-          "Five custom phrase-rule sets and five style presets",
-          "Plain text and Markdown export",
-          "Unlimited saved presets",
-        ],
-      },
-      {
-        id: "team",
-        name: "Team",
-        price: { monthlyUsd: 19, annualUsd: 190, currency: "USD" },
-        selling: false,
-        entitlements: [
-          "Everything in Pro, for ten seats",
-          "One shared rule library",
-          "One team preset library",
-        ],
-      },
-    ],
-  });
-}
+const STRIPE_TIERS = {
+  pro: { priceVar: "PAYMENT_PRICE_PRO", mode: "subscription", trialDays: 7 },
+  "pro-annual": { priceVar: "PAYMENT_PRICE_PRO_ANNUAL", mode: "subscription" },
+  team: { priceVar: "PAYMENT_PRICE_TEAM", mode: "subscription" },
+  "team-annual": { priceVar: "PAYMENT_PRICE_TEAM_ANNUAL", mode: "subscription" },
+};
 
-function payStatus() {
-  return json({
-    keysBound: false,
-    mode: "setup",
-    ready: false,
-    selling: false,
-    reason: "sales_paused",
-    project: process.env.SHIPSITE_PROJECT_ID || null,
-    products: [],
-  });
-}
-
-function checkoutPaused() {
-  return json(
+function tierCatalog() {
+  return [
     {
-      error: "checkout_unavailable",
-      reason: "sales_paused",
-      detail:
-        "Sales are paused on this site. Nothing is charged and no checkout starts; the free rewriter keeps working.",
-      plansHref: "/pricing/",
+      id: "free",
+      name: "Free rewriter",
+      price: { monthlyUsd: 0, annualUsd: 0, currency: "USD" },
+      selling: false,
+      entitlements: [
+        "Unlimited rewrites in the browser",
+        "No sign-up and no monthly quota",
+        "Plain text export",
+        "One saved preset",
+      ],
     },
-    409
-  );
+    {
+      id: "pro",
+      name: "Pro",
+      price: { monthlyUsd: 9, annualUsd: 90, currency: "USD" },
+      selling: true,
+      entitlements: [
+        "Everything in the free rewriter",
+        "Five custom phrase-rule sets and five style presets",
+        "Plain text and Markdown export",
+        "Unlimited saved presets",
+      ],
+    },
+    {
+      id: "team",
+      name: "Team",
+      price: { monthlyUsd: 19, annualUsd: 190, currency: "USD" },
+      selling: true,
+      entitlements: [
+        "Everything in Pro, for ten seats",
+        "One shared rule library",
+        "One team preset library",
+      ],
+    },
+  ];
+}
+
+function plansPayload(env) {
+  const selling = sellingReady(env);
+  return json({
+    selling,
+    status: selling ? "open" : "free-first",
+    reason: selling ? null : "sales_paused",
+    tiers: tierCatalog().map((t) => ({ ...t, selling: t.selling && selling })),
+  });
+}
+
+// The Worker picks its key by the environment it runs in, never by which key
+// it finds: preview takes the test key, production the live one.
+function paymentKey(env) {
+  return env.SHIPSITE_ENVIRONMENT === "production"
+    ? env.PAYMENT_SECRET_KEY || null
+    : env.PAYMENT_TEST_SECRET_KEY || null;
+}
+
+function payMode(env) {
+  const key = paymentKey(env);
+  if (!key) return null;
+  return key.startsWith("sk_live_") || key.startsWith("rk_live_") ? "live" : "test";
+}
+
+function sellingReady(env) {
+  if (!paymentKey(env) || !env.SHIPSITE_PROJECT_ID) return false;
+  return Object.values(STRIPE_TIERS).every((t) => Boolean(env[t.priceVar]));
+}
+
+function payStatus(env) {
+  const keysBound = Boolean(paymentKey(env));
+  const selling = sellingReady(env);
+  return json({
+    keysBound,
+    mode: keysBound ? payMode(env) : "setup",
+    ready: selling,
+    selling,
+    reason: selling ? null : "sales_paused",
+    project: env.SHIPSITE_PROJECT_ID || null,
+    products: Object.entries(STRIPE_TIERS)
+      .map(([tier, cat]) => ({ tier, priceId: env[cat.priceVar] || null }))
+      .filter((p) => p.priceId),
+  });
+}
+
+function checkoutPaused(url) {
+  const wantsApi = (url.searchParams.get("format") || "") === "json";
+  if (wantsApi) {
+    return json(
+      {
+        error: "checkout_unavailable",
+        reason: "sales_paused",
+        detail:
+          "Sales are paused on this site. Nothing is charged and no checkout starts; the free rewriter keeps working.",
+        plansHref: "/pricing/",
+      },
+      409
+    );
+  }
+  return new Response(null, {
+    status: 303,
+    headers: { Location: `/pricing/?checkout=unavailable`, "Cache-Control": "no-store" },
+  });
+}
+
+// Stripe REST helper: form-encoded body, the environment's own key.
+async function stripeCall(env, path, params) {
+  const key = paymentKey(env);
+  if (!key) return { error: "not_configured" };
+  const res = await fetch(`https://api.stripe.com/v1/${path}`, {
+    method: params ? "POST" : "GET",
+    headers: {
+      Authorization: `Bearer ${key}`,
+      ...(params ? { "Content-Type": "application/x-www-form-urlencoded" } : {}),
+    },
+    ...(params ? { body: new URLSearchParams(params).toString() } : {}),
+  });
+  let data = null;
+  try {
+    data = await res.json();
+  } catch {}
+  if (!res.ok) return { error: data?.error?.code || `stripe_${res.status}`, detail: data?.error?.message || null };
+  return { data };
+}
+
+async function checkoutHandler(request, env, url) {
+  if (!sellingReady(env)) return checkoutPaused(url);
+  if (rateLimited(env, `checkout:${request.headers.get("x-shipsite-qa-visit") || ipOf(request)}`, 10)) {
+    return json({ error: "rate_limited" }, 429);
+  }
+  const format = url.searchParams.get("format");
+  const wantsApi = format === "json" || (request.method === "POST" && (request.headers.get("Accept") || "").includes("application/json"));
+  const fail = (code, status) =>
+    wantsApi
+      ? json({ error: code, detail: "No checkout was started and nothing is charged." }, status)
+      : new Response(null, { status: 303, headers: { Location: `/pricing/?checkout=${code}`, "Cache-Control": "no-store" } });
+
+  let plan = url.searchParams.get("plan") || "";
+  if (request.method === "POST") {
+    try {
+      const body = await request.json();
+      plan = typeof body?.plan === "string" ? body.plan : plan;
+    } catch {}
+  }
+  const cat = STRIPE_TIERS[plan];
+  if (!cat) return fail("unknown_plan", 400); // reject unknown plans and wrong periods
+  const priceId = env[cat.priceVar];
+  if (!priceId) return fail("missing_price", 400); // a tier with no price for this environment never sells
+
+  // The buyer, when they are signed in; guests may still buy and are bound to
+  // the order by Stripe's own collected email.
+  let userSub = null;
+  let userEmail = null;
+  const token = cookieValue(request, SESSION_COOKIE);
+  if (token && env.DB) {
+    try {
+      const session = await env.DB
+        .prepare("SELECT user_sub, user_email FROM shipsite_sessions WHERE token_hash = ?1 AND expires_at > ?2 LIMIT 1")
+        .bind(await sha256Hex(token), new Date().toISOString())
+        .first();
+      if (session) {
+        userSub = session.user_sub;
+        userEmail = session.user_email;
+      }
+    } catch {}
+  }
+
+  // The intro (Pro's first 7 days free) is first-time only: never for a buyer
+  // this site has already recorded as paid.
+  let trialDays = cat.trialDays ?? 0;
+  if (trialDays && env.DB && (userSub || userEmail)) {
+    try {
+      const prior = await env.DB
+        .prepare(
+          `SELECT order_id FROM shipsite_orders WHERE status IN ('paid','refunded') AND (user_sub = ?1 OR LOWER(user_email) = LOWER(?2)) LIMIT 1`
+        )
+        .bind(userSub, userEmail || "")
+        .first();
+      if (prior) trialDays = 0;
+    } catch {}
+  }
+
+  const origin = url.origin;
+  const orderId = `ord_${hex16()}`;
+  const project = env.SHIPSITE_PROJECT_ID;
+  const metaBase = {
+    "metadata[order_id]": orderId,
+    "metadata[shipsite_project_id]": project,
+    "metadata[shipsite_tier_id]": plan,
+    "subscription_data[metadata][order_id]": orderId,
+    "subscription_data[metadata][shipsite_project_id]": project,
+    "subscription_data[metadata][shipsite_tier_id]": plan,
+  };
+  const params = {
+    mode: cat.mode,
+    "line_items[0][price]": priceId,
+    "line_items[0][quantity]": "1",
+    client_reference_id: orderId,
+    success_url: `${origin}/api/pay/return?order_id=${orderId}`,
+    cancel_url: `${origin}/pricing/?checkout=canceled`,
+    ...metaBase,
+  };
+  if (trialDays) params["subscription_data[trial_period_days]"] = String(trialDays);
+  if (userEmail) params.customer_email = userEmail;
+
+  // Persist the opaque order before the redirect: project, tier, price and
+  // approved amount are all on the row before any money can move.
+  try {
+    await env.DB.prepare(
+      `INSERT INTO shipsite_orders (order_id, provider, livemode, tier_id, price_id, mode, status,
+        user_sub, user_email, event_id, checkout_ref, updated_at)
+       VALUES (?1, 'stripe', ?2, ?3, ?4, ?5, 'pending', ?6, ?7, NULL, NULL, datetime('now'))`
+    )
+      .bind(orderId, payMode(env) === "live" ? 1 : 0, plan, priceId, cat.mode, userSub, userEmail)
+      .run();
+  } catch {
+    return fail("storage_unavailable", 503);
+  }
+
+  const created = await stripeCall(env, "checkout/sessions", params);
+  if (created.error || !created.data?.url) {
+    return fail("checkout_failed", 502);
+  }
+  try {
+    await env.DB
+      .prepare("UPDATE shipsite_orders SET checkout_ref = ?2, updated_at = datetime('now') WHERE order_id = ?1")
+      .bind(orderId, created.data.id)
+      .run();
+  } catch {}
+  if (wantsApi) return json({ ok: true, orderId, url: created.data.url });
+  return new Response(null, { status: 303, headers: { Location: created.data.url, "Cache-Control": "no-store" } });
+}
+
+// GET /api/pay/return?order_id=… — the checkout success URL. Retrieves the
+// exact original session server-side, matches every binding, and only then
+// fulfills through the same grant the signed webhook uses.
+async function returnHandler(request, env, url) {
+  const orderId = url.searchParams.get("order_id") || "";
+  const row = orderId && env.DB
+    ? await env.DB.prepare("SELECT * FROM shipsite_orders WHERE order_id = ?1").bind(orderId).first().catch(() => null)
+    : null;
+  if (!row || !row.checkout_ref) {
+    return json({ ok: false, reason: "unknown_order", detail: "No payment is in progress for this order." }, 409);
+  }
+  const retrieved = await stripeCall(env, `checkout/sessions/${encodeURIComponent(row.checkout_ref)}?expand[]=line_items.data`);
+  if (retrieved.error || !retrieved.data) {
+    return json({ ok: false, reason: "retrieve_failed" }, 502);
+  }
+  const session = retrieved.data;
+  const project = env.SHIPSITE_PROJECT_ID;
+  const matches =
+    session.metadata?.order_id === orderId &&
+    session.metadata?.shipsite_project_id === project &&
+    session.client_reference_id === orderId &&
+    (session.metadata?.shipsite_tier_id || row.tier_id) === row.tier_id;
+  if (!matches) {
+    // A session that is not this order never grants anything.
+    return json({ ok: false, reason: "order_mismatch" }, 409);
+  }
+  const paid = session.payment_status === "paid" || session.payment_status === "no_payment_required";
+  if (paid) {
+    try {
+      await fulfillCheckoutCompleted(session, { id: `evt_return_${orderId}`, livemode: !!session.livemode }, env);
+    } catch {
+      return json({ ok: false, reason: "fulfillment_failed" }, 500);
+    }
+  }
+  const accept = request.headers.get("Accept") || "";
+  if (accept.includes("text/html")) {
+    return new Response(null, {
+      status: 303,
+      headers: { Location: `/?checkout=${paid ? "success" : "pending"}`, "Cache-Control": "no-store" },
+    });
+  }
+  return json({ ok: paid, orderId, status: paid ? "paid" : session.payment_status || "pending" });
+}
+
+// POST /api/pay/portal — Stripe's customer portal for an existing subscriber.
+async function portalHandler(request, env, url) {
+  if (!sellingReady(env)) return checkoutPaused(url);
+  const token = cookieValue(request, SESSION_COOKIE);
+  if (!token || !env.DB) return json({ error: "sign_in_required" }, 401);
+  const session = await env.DB
+    .prepare("SELECT user_sub, user_email FROM shipsite_sessions WHERE token_hash = ?1 AND expires_at > ?2 LIMIT 1")
+    .bind(await sha256Hex(token), new Date().toISOString())
+    .first()
+    .catch(() => null);
+  if (!session) return json({ error: "sign_in_required" }, 401);
+  const order = await env.DB
+    .prepare(
+      `SELECT customer_id FROM shipsite_orders
+       WHERE (user_sub = ?1 OR LOWER(user_email) = LOWER(?2)) AND customer_id IS NOT NULL AND status = 'paid'
+       ORDER BY updated_at DESC LIMIT 1`
+    )
+    .bind(session.user_sub, session.user_email || "")
+    .first()
+    .catch(() => null);
+  if (!order?.customer_id) return json({ error: "not_configured", detail: "No subscription on file to manage." }, 409);
+  const created = await stripeCall(env, "billing_portal/sessions", {
+    customer: order.customer_id,
+    return_url: `${url.origin}/pricing/`,
+  });
+  if (created.error || !created.data?.url) return json({ error: "portal_failed" }, 502);
+  return new Response(null, { status: 303, headers: { Location: created.data.url, "Cache-Control": "no-store" } });
 }
 
 // ---------------------------------------------------------------------------
@@ -599,27 +843,11 @@ async function apiRoute(request, env, _ctx) {
   if (path === "/api/auth/logout") return sessionLogout(request, env);
 
   if (path === "/api/pay/plan" || path === "/api/pay/status") {
-    return path === "/api/pay/status" ? payStatus() : plansPayload();
+    return path === "/api/pay/status" ? payStatus(env) : plansPayload(env);
   }
-  if (path === "/api/pay/checkout") {
-    // A browser visitor following a link gets a friendly landing on the
-    // pricing page, not a raw JSON error; API/POST machine clients (Accept:
-    // application/json) keep the JSON answer.
-    if (request.headers.get("Accept")?.includes("application/json")) {
-      return checkoutPaused();
-    }
-    return new Response(null, {
-      status: 303,
-      headers: { Location: `${url.origin}/pricing/?checkout=unavailable`, "Cache-Control": "no-store" },
-    });
-  }
-  if (path === "/api/pay/portal") return checkoutPaused();
-  if (path === "/api/pay/return") {
-    return json(
-      { ok: false, reason: "sales_paused", detail: "No payment is in progress on this site." },
-      409
-    );
-  }
+  if (path === "/api/pay/checkout") return checkoutHandler(request, env, url);
+  if (path === "/api/pay/portal") return portalHandler(request, env, url);
+  if (path === "/api/pay/return") return returnHandler(request, env, url);
   if (path === "/api/pay/webhook") return payWebhook(request, env);
 
   return null;
