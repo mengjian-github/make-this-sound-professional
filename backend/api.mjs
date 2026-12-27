@@ -768,8 +768,9 @@ async function payWebhook(request, env) {
   const secret = env.STRIPE_WEBHOOK_SECRET;
   const raw = await request.text();
   if (!secret) {
-    // Nothing is subscribed and nothing is charged; never trust an unverified body.
-    return json({ received: true, ignored: true, reason: "not_configured" });
+    // Nothing is subscribed and nothing is charged; never answer 2xx to an
+    // unverified body — a 2xx here would let anyone grant themselves a plan.
+    return json({ error: "webhook_secret_not_configured" }, 503);
   }
   const header = request.headers.get("Stripe-Signature") || "";
   const parts = Object.fromEntries(
