@@ -6,6 +6,7 @@ import HomePage from "./HomePage";
 import PricingPage from "./PricingPage";
 import FirmButPolitePage from "./FirmButPolitePage";
 import HowToDeclineExtraWorkPage from "./HowToDeclineExtraWorkPage";
+import MakeThisSoundMoreProfessionalExamplesPage from "./MakeThisSoundMoreProfessionalExamplesPage";
 import AboutPage from "./AboutPage";
 import ContactPage from "./ContactPage";
 import PrivacyPage from "./PrivacyPage";
@@ -37,6 +38,7 @@ const registry: Registry = {
   "/pricing/": { importPath: "./PricingPage", exportName: "default" },
   "/firm-but-polite/": { importPath: "./FirmButPolitePage", exportName: "default" },
   "/how-to-decline-extra-work/": { importPath: "./HowToDeclineExtraWorkPage", exportName: "default" },
+  "/make-this-sound-more-professional-examples/": { importPath: "./MakeThisSoundMoreProfessionalExamplesPage", exportName: "default" },
   "/about/": { importPath: "./AboutPage", exportName: "default" },
   "/contact/": { importPath: "./ContactPage", exportName: "default" },
   "/privacy/": { importPath: "./PrivacyPage", exportName: "default" },
@@ -56,6 +58,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/refund": RefundPage,
   "/firm-but-polite": FirmButPolitePage,
   "/how-to-decline-extra-work": HowToDeclineExtraWorkPage,
+  "/make-this-sound-more-professional-examples": MakeThisSoundMoreProfessionalExamplesPage,
 };
 
 export default registry;
