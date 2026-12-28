@@ -41,6 +41,7 @@ interface Token {
 
 function collectProtected(text: string): Token[] {
   const patterns: RegExp[] = [
+    /"[^"\n]+"|“[^”\n]+”|‘[^’\n]+’/g,
     /\bhttps?:\/\/[^\s<>")\]]+/gi,
     /\b[\w.+-]+@[\w-]+\.[\w.-]+\b/g,
     /\b\$[\d][\d,]*(?:\.\d+)?\b/g,
@@ -92,7 +93,7 @@ const BASE_PHRASES: [RegExp, string][] = [
   [/\bgonna\b/gi, "going to"],
   [/\bwanna\b/gi, "want to"],
   [/\bkinda\b/gi, "somewhat"],
-  [/\bwhere is\b/gi, "could you share an update on"],
+  [/^where is\b/i, "could you share an update on"],
   [/\bi asked twice already\b/gi, "I asked about this earlier as well"],
   [/\bthis is really urgent\b/gi, "it is time-sensitive for me"],
   [/\byou clearly didn't read\b/gi, "it looks like the latest version may not have reached you"],
@@ -104,11 +105,11 @@ const BASE_PHRASES: [RegExp, string][] = [
   [/\bfine,? i guess\b/gi, "understood"],
   [/\byou need to\b/gi, "could you please"],
   [/\bi want\b/gi, "I would like"],
-  [/\bsend me\b/gi, "could you send me"],
+  // Add a modal only for a bare request. Keep "can you send me" and
+  // "do not send me" intact.
+  [/^send me\b/i, "could you send me"],
   [/\bnow!!\b/gi, "as soon as possible"],
-  [/\bhey\b/gi, "Hi"],
-  [/\byo\b/gi, "Hi"],
-  [/\bhiya\b/gi, "Hi"],
+  [/^(?:hey|yo|hiya)\b/i, "Hi"],
   [/\bwhatever\b/gi, "whichever works best"],
   [/\bstupid\b/gi, "problematic"],
   [/\bscrewed up\b/gi, "went sideways"],
@@ -141,6 +142,12 @@ function applyPhrases(text: string, tone: Tone): { out: string; applied: string[
       return r;
     });
   }
+  // Separate an opening greeting from the request, leaving names alone.
+  out = out.replace(/^(Hi|Hello)[ \t]+(?=(?:(?:can|could|would|will) you|please|send me|I (?:need|would|am)|we (?:need|are))\b)/i,
+    (_, hi) => {
+      applied.push("punctuated the greeting");
+      return hi + ", ";
+    });
   // Collapse doubled spaces left by removals.
   out = out.replace(/[ \t]{2,}/g, " ").replace(/\s+([,.;!?])/g, "$1");
   return { out, applied };
@@ -169,7 +176,7 @@ const CLOSERS: Record<Audience, Record<Tone, string>> = {
   colleague: {
     polite: "Thanks for your help!",
     direct: "Let me know what works for you.",
-    firm: "Please confirm by end of day.",
+    firm: "Please confirm when you can.",
     warm: "Thanks a lot — really appreciate it!",
   },
   HR: {
@@ -205,9 +212,12 @@ function postCheck(source: string, result: string, tokens: Token[]): boolean {
 export function rewriteMessage({ source, audience, tone }: RewriteInput): RewriteResult {
   const text = source.trim();
   if (!text) throw new EmptyMessageError();
-  if (BOUNDARY_RE.test(text)) {
+  // Protect a refusal after a greeting, including curly apostrophes.
+  const opening = text.replace(/’/g, "'").replace(/^(?:hey|hello|hi|yo|hiya)\b(?:[ \t]+[\p{L}'-]+)?[,:!]\s*|^(?:hey|hello|hi|yo|hiya)\s+/iu, "");
+  if (BOUNDARY_RE.test(opening) || /^(?:I'm|we're)\s+(?:not|unable)\b/i.test(opening)) {
     return { result: text, changes: [], guard: "boundary" };
   }
+  if (text.includes("\u0000")) return { result: text, changes: [], guard: "conservative" };
   const tokens = collectProtected(text);
   let body = mask(text, tokens);
   const phrased = applyPhrases(body, tone);
@@ -221,18 +231,19 @@ export function rewriteMessage({ source, audience, tone }: RewriteInput): Rewrit
   const seed = text.length + audience.length + tone.length;
   if (!GREETING_RE.test(out)) {
     const opener = pick(OPENERS[tone], seed);
-    out = `${opener} ${out.charAt(0).toLowerCase() + out.slice(1)}`;
+    out = opener + "\n\n" + out.charAt(0).toUpperCase() + out.slice(1);
     applied.push("added a greeting");
   } else {
     out = out.charAt(0).toUpperCase() + out.slice(1);
   }
   if (!/[.!?]$/.test(out)) out += ".";
   const closer = CLOSERS[audience][tone];
-  if (!out.toLowerCase().includes(closer.toLowerCase())) {
+  const hasClosing = /\b(?:thanks|thank you|many thanks|best regards|kind regards|regards|sincerely|cheers)\b[^.!?\n]*[.!?]*\s*$/i.test(out);
+  if (!hasClosing && !out.toLowerCase().includes(closer.toLowerCase())) {
     out = `${out} ${closer}`;
     applied.push("added a closing line");
   }
-  const result = unmask(out, tokens).replace(/\s{2,}/g, " ").trim();
+  const result = unmask(out, tokens).trim();
   if (!postCheck(text, result, tokens)) {
     return { result: text, changes: [], guard: "conservative" };
   }

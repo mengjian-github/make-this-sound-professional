@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { EmptyMessageError, rewriteMessage } from "@/lib/rewriter";
 import type { UiStrings } from "@/lib/ui-strings";
 import "./tool.css";
@@ -64,6 +64,30 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
   const resultRef = useRef<HTMLDivElement>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
+  const pending = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function cancelPending() {
+    if (pending.current !== null) clearTimeout(pending.current);
+    pending.current = null;
+  }
+
+  useEffect(() => () => {
+    cancelPending();
+    if (timer.current !== null) clearTimeout(timer.current);
+  }, []);
+
+  // Every result and export belongs to exactly one text and audience/tone pair.
+  function invalidate(nextSource: string) {
+    cancelPending();
+    setSource(nextSource);
+    setState(nextSource.trim() ? "ready" : "empty");
+    setResult("");
+    setOriginal("");
+    setStatus(null);
+    setUndoStack(null);
+    setToast(null);
+  }
+
   const words = source.trim() ? source.trim().split(/\s+/).length : 0;
   const canRun = words > 0;
 
@@ -74,6 +98,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
   }
 
   function run() {
+    invalidate(source);
     if (!canRun) {
       setState("error");
       setStatus({ kind: "error", text: ui.emptyError });
@@ -83,7 +108,8 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
     setState("processing");
     setStatus({ kind: "ok", text: ui.rewriting });
     // Give the working state one painted frame, then answer.
-    setTimeout(() => {
+    pending.current = setTimeout(() => {
+      pending.current = null;
       try {
         const outcome = rewriteMessage({ source, audience: audience as never, tone: tone as never });
         setUndoStack({ source, result: "" });
@@ -119,22 +145,12 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
 
   function undo() {
     if (!undoStack) return;
-    setSource(undoStack.source);
-    setOriginal("");
-    setResult("");
-    setStatus(null);
-    setState(undoStack.source.trim() ? "ready" : "empty");
-    setUndoStack(null);
+    invalidate(undoStack.source);
     inputRef.current?.focus();
   }
 
   function clear() {
-    setSource("");
-    setOriginal("");
-    setResult("");
-    setStatus(null);
-    setState("empty");
-    setUndoStack(null);
+    invalidate("");
     inputRef.current?.focus();
   }
 
@@ -160,9 +176,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
   }
 
   function loadSample() {
-    setSource(SAMPLE);
-    setState("ready");
-    setStatus(null);
+    invalidate(SAMPLE);
     inputRef.current?.focus();
   }
 
@@ -190,11 +204,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
             value={source}
             placeholder={ui.messagePlaceholder}
             rows={7}
-            onChange={(e) => {
-              setSource(e.target.value);
-              setState(e.target.value.trim() ? "ready" : "empty");
-              if (status?.kind === "error") setStatus(null);
-            }}
+            onChange={(e) => invalidate(e.target.value)}
           />
           <div className="mtsp-meta">
             <span className="mtsp-count" id="mtsp-count">
@@ -212,7 +222,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                 {ui.audienceLabel}
               </label>
               <span className="mtsp-select-wrap">
-                <select id="mtsp-aud" data-tool-input="audience" data-tool-input-value={audience} value={audience} onChange={(e) => setAudience(e.target.value)}>
+                <select id="mtsp-aud" data-tool-input="audience" data-tool-input-value={audience} value={audience} onChange={(e) => { invalidate(source); setAudience(e.target.value); }}>
                   <option value="manager">Manager</option>
                   <option value="client">Client</option>
                   <option value="colleague">Colleague</option>
@@ -225,7 +235,7 @@ export function RewriterTool({ ui }: { ui: UiStrings }) {
                 {ui.toneLabel}
               </label>
               <span className="mtsp-select-wrap">
-                <select id="mtsp-tone" data-tool-input="tone" data-tool-input-value={tone} value={tone} onChange={(e) => setTone(e.target.value)}>
+                <select id="mtsp-tone" data-tool-input="tone" data-tool-input-value={tone} value={tone} onChange={(e) => { invalidate(source); setTone(e.target.value); }}>
                   <option value="polite">Polite</option>
                   <option value="direct">Direct</option>
                   <option value="firm">Firm</option>
