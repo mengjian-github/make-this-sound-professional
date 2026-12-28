@@ -190,8 +190,8 @@ type Identity = {
   cancel(): void;
 };
 
-function ContinueHere({ here, options, googleReady, words }: {
-  here: string; options: Options; googleReady: boolean; words: AccountAreaLabels;
+function ContinueHere({ here, options, googleReady, words, withGoogle = true }: {
+  here: string; options: Options; googleReady: boolean; words: AccountAreaLabels; withGoogle?: boolean;
 }) {
   const modal = useRef<HTMLDialogElement>(null);
   const [visible, show] = useState(false);
@@ -246,7 +246,7 @@ function ContinueHere({ here, options, googleReady, words }: {
           <strong id={title}>{words.signIn}</strong>
           <button type="button" aria-label={words.close} style={{border:0,borderRadius:"50%",width:36,height:36,background:"#f1f4f6",color:"#223344",fontSize:22,cursor:"pointer"}} onClick={() => modal.current?.close()}>&times;</button>
         </div>
-        {googleReady && <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted}
+        {withGoogle && googleReady && <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted}
           style={{...look.signIn,justifyContent:"center"}}>{words.google}</a>}
         {options.email && <form style={{display:"grid",gap:10}} onSubmit={async e=>{
           e.preventDefault();
@@ -302,18 +302,16 @@ export function AccountAreaView({ account, layout = "menu", labels, planName, pr
   const leave = useCallback(() => { setOpen(false); void signOut(); }, []);
 
   if (account.status !== "signed-in") {
-    const ready = account.status === "signed-out" && account.signInReady;
     return (
       <div ref={root} className={className} data-shipsite-account="signed-out" style={layout === "list" ? look.list : look.area}>
+        <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted} style={look.signIn}>{words.google}</a>
         {account.status === "signed-out" && account.configUnavailable ? (
-          <button type="button" data-shipsite-retry-config="true" style={look.signIn}
+          <button type="button" data-shipsite-retry-config="true" style={{ ...look.signIn, ...look.disabled }}
             disabled={retrying} aria-busy={retrying} onClick={async () => {
               setRetrying(true);
               try { await refreshAccount(); } finally { setRetrying(false); }
             }}>{words.retrySignIn}</button>
-        ) : account.status === "signed-out" && account.options ? <ContinueHere here={here} options={account.options} googleReady={ready} words={words}/> : ready
-          ? <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted} style={look.signIn}>{words.signIn}</a>
-          : <button type="button" disabled data-shipsite-google-login="true" onClick={loginStarted} style={{ ...look.signIn, ...look.disabled }}>{account.status === "loading" ? words.signIn : words.comingSoon}</button>}
+        ) : account.status === "signed-out" && account.options?.email ? <ContinueHere here={here} options={account.options} googleReady={false} words={words} withGoogle={false}/> : null}
       </div>
     );
   }

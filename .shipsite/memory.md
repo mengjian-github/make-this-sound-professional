@@ -18,7 +18,7 @@ _(none yet)_
 - 2026-12-27 · Maker chose build_backend: backend/pay.mjs fulfills each provider delivery exactly once and grants access correctly. (1) First delivery is never a duplicate: claim each event id by INSERT — why: Layer is backend code. The publish was refused (site_tree_unpublishable) because the commerce check fails on backend/pay.mjs: the built receiver deviates from the plan's payment contract (owner-accounts.md: one fulfillStripeEvent shared by (from run_b6fd11bf-622)
 
 ## Open issues
-_(none yet)_
+- 2026-12-28 · trial_task settlement cannot be produced: this site has no backend/trial-task.mjs, no shipsite_events table in db/schema.sql, and no server-side entitlement/reservation measurement rows — reporting the gap, not inventing — why: grep of backend/, worker.mjs, lib/ and db/schema.sql found no trial_task or shipsite_events anywhere; the task forbids inferring measurement from lane/page/price/plan (from run_c5411fd8-43d)
 
 ## Lessons
 - 2026-12-27 · Payment fulfillment rule: claim each webhook/relay event id by INSERT (unique index) and fulfill only when the insert succeeds — never SELECT-then-skip and never mark processed before granting; dedupe claim, order update — why: Build run_b6fd11bf-622 was refused at publish (site_tree_unpublishable): backend/pay.mjs treated the first delivery as a duplicate, and the commerce check demands atomic dedupe+order+access plus offline retry/concurrency/refund tests on both /api/pay/webhook a (from run_b6fd11bf-622)
