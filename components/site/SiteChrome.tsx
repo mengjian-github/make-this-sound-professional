@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { siteConfig, type SiteConfig } from "@/lib/site-config";
 import { SiteEvents } from "@/components/SiteEvents";
 import { AccountArea } from "@/components/AccountArea";
@@ -22,11 +22,43 @@ interface SiteHeaderProps {
 export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: SiteHeaderProps) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const head = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const bar = head.current;
+    const trigger = bar?.querySelector<HTMLButtonElement>(".ss-menu-button");
+    if (!bar || !trigger) return;
+    const narrow = window.matchMedia("(max-width: 1120px)");
+    const reset = () => {
+      setOpen(false);
+    };
+    const outside = (event: Event) => {
+      const node = event.target;
+      if (!(node instanceof Node)) return;
+      if (!trigger.contains(node) && !bar.querySelector("#site-main-menu")?.contains(node)) setOpen(false);
+    };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key !== "Escape" || event.defaultPrevented || document.querySelector("dialog[open]")) return;
+      if (trigger.getAttribute("aria-expanded") !== "true") return;
+      setOpen(false);
+      trigger.focus({ preventScroll: true });
+    };
+    narrow.addEventListener("change", reset);
+    document.addEventListener("focusin", outside);
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("keydown", escape);
+    return () => {
+      narrow.removeEventListener("change", reset);
+      document.removeEventListener("focusin", outside);
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("keydown", escape);
+    };
+  }, []);
+  const links = config.nav.filter((item) => !/^\/pricing\/?$/.test(item.href));
   const current = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href.replace(/\/$/, ""));
 
   return (
-    <header className="ss-header">
+    <header ref={head} className="ss-header">
       <a
         href="#main"
         className="ss-skip"
@@ -48,7 +80,7 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
         </a>
         <nav className="ss-nav" aria-label="Main">
           <ul>
-            {config.nav.map((link) => (
+            {links.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
@@ -61,7 +93,7 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
           </ul>
         </nav>
         <div className="ss-header-actions">
-          <a className="ss-header-cta" href="/pricing/">
+          <a className="ss-header-cta" aria-current={current("/pricing/") ? "page" : undefined} href="/pricing/">
             See the plans
           </a>
           <AccountArea />
@@ -69,6 +101,7 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
         <button
           type="button"
           className="ss-menu-button"
+          aria-controls="site-main-menu"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
@@ -76,9 +109,9 @@ export function SiteHeader({ config = siteConfig, currentPath: _currentPath }: S
           <span aria-hidden="true">{open ? "✕" : "☰"}</span>
         </button>
         {open ? (
-          <nav className="ss-mobile-menu" aria-label="Main menu">
+          <nav id="site-main-menu" className="ss-mobile-menu" aria-label="Main menu">
             <ul>
-              {[...config.nav, { label: "See the plans", href: "/pricing/" }].map((link) => (
+              {[...links, { label: "See the plans", href: "/pricing/" }].map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} onClick={() => setOpen(false)}>
                     {link.label}
