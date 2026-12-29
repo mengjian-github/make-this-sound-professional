@@ -262,6 +262,17 @@
       "canonical": "/how-to-decline-extra-work/"
     },
     {
+      "path": "/make-this-sound-polite/",
+      "contentKey": "make-this-sound-polite",
+      "role": "tool_variant",
+      "title": "Make This Sound Polite: Message Rewriter",
+      "description": "Make this sound polite before you send: paste your message, keep the Polite preset, and get a version that softens the wording without losing your deadline, numbers or point.",
+      "index": true,
+      "navLabel": "Polite",
+      "lastModified": "2026-12-29",
+      "canonical": "/make-this-sound-polite/"
+    },
+    {
       "path": "/make-this-sound-more-professional-examples/",
       "contentKey": "make-this-sound-more-professional-examples",
       "role": "guide",
@@ -281,6 +292,10 @@
     {
       "label": "Firm but polite",
       "href": "/firm-but-polite/"
+    },
+    {
+      "label": "Polite",
+      "href": "/make-this-sound-polite/"
     },
     {
       "label": "Decline extra work",

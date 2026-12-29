@@ -1,0 +1,194 @@
+{
+  "title": "Make This Sound Polite: Message Rewriter",
+  "description": "Make this sound polite before you send: paste your message, keep the Polite preset, and get a version that softens the wording without losing your deadline, numbers or point.",
+  "h1": "Make this sound polite",
+  "heroText": "Polite is preselected. The example below is already in the editor with its polite rewrite beside it — or paste your own message and choose Make it sound polite.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool-example",
+      "title": "What a polite rewrite looks like",
+      "body": "The tool opens with the original message in the editor and its polite rewrite already in the result area. Change the message or the audience, choose Make it sound polite, then copy the version you want to send. If the tool cannot improve a message it returns it unchanged rather than force an edit — a boundary statement such as “I cannot approve this” stays exactly as written.",
+      "items": [
+        {
+          "title": "Original",
+          "body": "Hey, any update on the invoice?? I asked twice already."
+        },
+        {
+          "title": "Rewritten with Polite",
+          "body": "Hi, any update on the invoice? I asked about this earlier as well. Thanks for your help with this."
+        }
+      ]
+    },
+    {
+      "id": "before-after-examples",
+      "title": "Polite before-and-after examples",
+      "body": "Each pair below is a verified output of the Polite preset on the message beside it. Choose Open this in the editor to load any original into the tool and run it yourself.",
+      "items": [
+        {
+          "title": "Chasing a deadline politely",
+          "body": "To a colleague who owes you a report with a date attached.",
+          "before": [
+            {
+              "text": "where is the sales report? I asked twice already and this is really urgent, I need it by Thursday afternoon."
+            }
+          ],
+          "after": [
+            {
+              "text": "Hello,\n\nCould you share an update on the sales report? I asked about this earlier as well and it is time-sensitive for me, I need it by Thursday afternoon. Thanks for your help!"
+            }
+          ]
+        },
+        {
+          "title": "Softening a request",
+          "body": "To your manager when you need figures and you need them soon.",
+          "before": [
+            {
+              "text": "I want the budget figures by Friday. You need to send them over today."
+            }
+          ],
+          "after": [
+            {
+              "text": "Hello,\n\nI would like the budget figures by Friday. Could you please send them over today. Thanks for your help with this."
+            }
+          ]
+        },
+        {
+          "title": "Apologizing once without over-apologizing",
+          "body": "To a client after a mix-up: one plain apology, then the fix.",
+          "before": [
+            {
+              "text": "hey, sorry about the mix-up on the invoice — I'm resending the correct copy today."
+            }
+          ],
+          "after": [
+            {
+              "text": "Hi, sorry about the mix-up on the invoice — I'm resending the correct copy today. Thank you for your patience."
+            }
+          ]
+        },
+        {
+          "title": "Asking for an update politely",
+          "body": "To a client when a signature or document has not come back yet.",
+          "before": [
+            {
+              "text": "where is the signed contract? I asked twice already."
+            }
+          ],
+          "after": [
+            {
+              "text": "Hi,\n\nCould you share an update on the signed contract? I asked about this earlier as well. Thank you for your patience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-polite-changes",
+      "title": "What Polite changes, and what it keeps",
+      "body": "Polite adjusts how the message sounds, not what it asks for. It keeps your facts fixed and changes only the phrasing around them.",
+      "items": [
+        {
+          "title": "Keeps your facts",
+          "body": "Dates such as Thursday afternoon, amounts such as $500, names, percentages, times and quoted wording stay exactly as you wrote them."
+        },
+        {
+          "title": "Softens blunt phrasing",
+          "body": "Bare demands become requests — “You need to send it” becomes “Could you please send it”, and “I want” becomes “I would like” — while the ask stays clear."
+        },
+        {
+          "title": "Tidies filler and punctuation",
+          "body": "Shorthand such as “pls” and “thx” is spelled out, repeated exclamation and question marks are calmed, and a greeting and closing line are added when your message has none."
+        },
+        {
+          "title": "Does not invent apologies or aggression",
+          "body": "If you wrote one apology, the rewrite keeps it; if you wrote none, it does not add one. It also never sharpens a neutral line into an accusation."
+        },
+        {
+          "title": "Returns the message unchanged when it cannot help",
+          "body": "A message that opens with a boundary — “I cannot…”, “We won’t…”, “I’m unable…” — comes back verbatim, because softening it would change what you mean. Already clear wording may also come back as written rather than be edited for the sake of it."
+        }
+      ]
+    },
+    {
+      "id": "audience-and-tone",
+      "title": "Choose the audience, then the tone",
+      "body": "The audience selector sets the workplace relationship: Manager, Client, Colleague or HR, and it shapes the closing line the rewrite adds. The preset sets how directly the message is phrased; Polite is selected on this page, and you can switch to Direct, Firm or Warm when a message needs a different edge. For messages where you want a clear boundary delivered without padding, see [Make This Sound Firm but Polite](/firm-but-polite/) for the same tool with Firm preselected.",
+      "items": [
+        {
+          "title": "Manager",
+          "body": "Polite for status updates, requests for resources and anything that will be read quickly. The closing line thanks them for their help with this."
+        },
+        {
+          "title": "Client",
+          "body": "Polite for follow-ups, gentle reminders and apologies after a mix-up. The closing line thanks the client for their patience."
+        },
+        {
+          "title": "Colleague",
+          "body": "Polite for peer requests and chasing without nagging. The closing line is a short “Thanks for your help!”"
+        },
+        {
+          "title": "HR",
+          "body": "Polite for questions about process, benefits or scheduling. The closing line thanks them for their guidance."
+        }
+      ]
+    },
+    {
+      "id": "polite-practice",
+      "title": "How to sound polite without losing the point",
+      "body": "Politeness is mostly about where the request sits and how many hedges surround it. These habits work with or without the tool.",
+      "items": [
+        {
+          "title": "Lead with the request",
+          "body": "Put the ask in the first sentence, then add courtesy around it. A request buried under three lines of apology reads as less confident, not more polite."
+        },
+        {
+          "title": "Name the date once",
+          "body": "Say Friday once, plainly. “By Friday if that works” invites a later answer, while “by Friday” with a please is both polite and clear."
+        },
+        {
+          "title": "Apologize once",
+          "body": "One short apology acknowledges the mix-up; a paragraph of them shifts attention from the fix to your discomfort. Say sorry, state what happens next, and stop."
+        },
+        {
+          "title": "Keep the boundary",
+          "body": "A no stays a no. Politeness adds courtesy, not doubt — do not turn “I can’t take this on” into “maybe if things calm down”."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the Polite preset change what I am asking for?",
+      "answer": "No. Deadlines, amounts, names, quoted wording and negations are kept exactly as written; the rewrite changes the phrasing around them."
+    },
+    {
+      "question": "What happens if the tool cannot make my message sound more polite?",
+      "answer": "It returns your text unchanged and says so. A boundary statement such as “I cannot approve this by Friday” comes back verbatim because softening it would change what you mean."
+    },
+    {
+      "question": "Does it add an apology I did not write?",
+      "answer": "No. If you wrote an apology it stays, and if you wrote none the rewrite does not invent one."
+    },
+    {
+      "question": "Will it keep my deadline, amount or name?",
+      "answer": "Yes. Dates such as Thursday afternoon, amounts such as $500 and the names and quotes in your message survive the rewrite."
+    },
+    {
+      "question": "Do I need an account to rewrite a message?",
+      "answer": "No. You can rewrite without signing in, and there is no monthly quota on the free rewrite."
+    },
+    {
+      "question": "Does my message leave my browser?",
+      "answer": "No. Rewriting runs locally in your browser. Your message is not sent to a server or included in telemetry."
+    },
+    {
+      "question": "What is the difference between Polite and Firm?",
+      "answer": "Both are presets of the same engine. Polite adds courtesy and turns blunt demands into requests; Firm keeps the courtesy and drops hedging words such as “maybe” and “I guess”. The [Firm but Polite page](/firm-but-polite/) opens the same tool with Firm preselected."
+    },
+    {
+      "question": "How do I ask for an update without sounding like a nag?",
+      "answer": "Say what you are waiting for, name the date once, and leave out “sorry to bother you”. The asking-for-an-update example on this page shows a verified rewrite: “Could you share an update on the signed contract? I asked about this earlier as well.”"
+    }
+  ]
+}
