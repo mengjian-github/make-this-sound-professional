@@ -1,0 +1,179 @@
+{
+  "title": "Help Me Sound Professional: Choose Your Reader and Tone",
+  "description": "Thinking 'help me sound professional'? Name your reader and the one action you need — pick Polite, Direct, Firm or Warm; names, amounts and dates stay intact.",
+  "h1": "Help Me Sound Professional: Pick Your Reader and Tone First",
+  "heroText": "Paste the message you already wrote into the [professional rewriter](/) and choose an audience and tone before you edit a word. The reader decides the frame; the action decides what must stay.",
+  "ctas": [
+    {
+      "label": "Open the rewriter",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Polite rewriter examples",
+      "href": "/make-this-sound-polite/"
+    },
+    {
+      "label": "More before-and-after examples",
+      "href": "/make-this-sound-more-professional-examples/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reader-and-action",
+      "title": "Start with your reader and the one action you need",
+      "body": "When you type help me sound professional into a search box, you probably have a draft waiting and a send button you are hesitant to press. Before touching wording, answer two questions: who opens the message, and what do you need them to do? The editor's audience presets give you four choices — Manager, Client, Colleague, HR. Pick the one that matches the person who will read it, not the one that feels safest. Then complete one sentence: “After reading this, I need them to ______.” Fill the blank with a single action: approve, confirm, hold, send, answer or review. If two actions compete, split the message or keep the primary ask and move the rest to a later note.\n\nThe example used throughout this page is a short message with three facts to protect:\n\n“Priya, I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it.”\n\nPriya is a colleague who handles purchase orders. The action is “hold the purchase order until I review it.” The facts are the name Priya, the amount $500 and the date Friday. The stance is a refusal. Change any one of those and you have written a different message. Notice that sounding professional here does not mean sounding agreeable. It means the reader knows what you decided and what happens next, without guessing.\n\nOnce those pieces are named, tone becomes a practical choice rather than a guess. A manager needs the priority decision; a client needs the next step; a colleague needs the handoff; HR needs the process question. The preset adjusts the surrounding words. It cannot supply a missing ask, so if the blank is hard to fill, write the plain request first, then delete your note before you paste the message into the editor.",
+      "items": [
+        {
+          "title": "Reader",
+          "body": "Choose Manager, Client, Colleague or HR by who will actually read the message, not by who you feel most nervous about. The same refusal can be phrased for a colleague and for a manager, but the surrounding sentence should match the person holding the decision."
+        },
+        {
+          "title": "Action",
+          "body": "Write the action as a verb the reader can perform: hold, approve, confirm, send, answer, review. If the message asks for more than one action, say which one comes first. An unclear ask is the most common reason a rewrite still feels unprofessional."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "The same message before and after the editor",
+      "body": "The pair below was captured from the live editor with Colleague and Polite selected. It is not a paraphrase written for this page; it is the recorded result for that audience and tone. Read Original and Rewrite as a comparison. On a wide screen they sit side by side; at a narrow width, treat them as two stacked blocks and keep the order: original first, result second.\n\nThe check order is mechanical: find Priya, find $500, find Friday, find the refusal and find the instruction to hold the order. If all five are present and unchanged, inspect the tone. A result can read smoother and still be wrong if it turns “I cannot” into “I may not be able to” or moves Friday to “later this week.”\n\nUse the same sequence for your own message. Paste your text, select the audience and tone, open Compare changes and read both versions line by line. If a preset produces no visible edits, try another tone before you decide the message needs manual work. Undo returns your text so you can compare without losing the original. When you copy, verify the clipboard text is the rewritten version; Copy result is the step that makes the rewrite usable. If you searched help me sound professional because a refusal is sitting in your drafts, this is the test case to copy.",
+      "items": [
+        {
+          "title": "Original pasted into the editor",
+          "body": "Priya, I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it."
+        },
+        {
+          "title": "Recorded output — Colleague, Polite",
+          "body": "Priya, I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it.\n\nThe editor returned the message unchanged for this preset. That is a valid result, not a failure: check the refusal, the amount and the date before changing anything by hand."
+        },
+        {
+          "title": "Compare changes",
+          "body": "Open Compare changes to see whether the editor produced edits for your own draft. For the purchase-order example there were no edits to show, so the two blocks match. With a different draft or preset, read the differences against your facts before you accept them."
+        },
+        {
+          "title": "Undo and Copy result",
+          "body": "Undo restores the original text so you can test another preset without retyping. Copy result places the exact rewritten text on the clipboard; paste it somewhere safe and check the name, amount and date once more before you send."
+        }
+      ]
+    },
+    {
+      "id": "choosing-tone",
+      "title": "When to pick Polite, Direct, Firm or Warm",
+      "body": "The preset names describe how the message surrounds the ask, not how strong the ask is. For the purchase-order example, every choice must still refuse approval, keep $500, keep Friday and tell Priya to hold the order. What changes is how much cushion sits around those facts and how quickly the reader reaches the action.\n\nPeople searching help me sound professional often want a refusal to land more smoothly; the tone choice is how you decide what smoothly means for this reader. For the same request, the action decides which tones are credible. “Hold the order until I review it” works with any preset because the action is explicit. “Let me know what you think” does not work with Firm, because there is nothing firm to hold. If your draft contains a hedge such as “maybe,” “I'll see” or “if possible,” remove it before choosing a tone. A preset cannot turn an uncertain request into a clear one. Audience and tone are separate choices: Colleague plus Direct is shorter and more action-first than Colleague plus Warm, but both keep the refusal and the purchase-order instruction.",
+      "items": [
+        {
+          "title": "Polite",
+          "body": "Use when the reader is a colleague or client you will work with again and the relationship needs a soft landing. Polite favours a warmer opening and closing while keeping the refusal. Check that the warmth does not invite a negotiation you cannot accept."
+        },
+        {
+          "title": "Direct",
+          "body": "Use when the reader already knows the context or the action is simple and time-bound. Put the ask in the first sentence. Direct is not rude; it removes padding. If the reader may read brevity as irritation, add one orienting sentence rather than a full apology."
+        },
+        {
+          "title": "Firm",
+          "body": "Use when an earlier message was treated as negotiable, a deadline has already been missed, or the reader keeps returning to the request. Firm keeps the boundary visible and the date fixed. Use it after Polite has not settled the question, not as a first move for a routine ask."
+        },
+        {
+          "title": "Warm",
+          "body": "Use when goodwill is the point — a new client, a colleague who has helped, a manager you are asking for a favour. Warm leads with relationship and still names the action and the date. Warm is not the same as vague; end with the concrete next step."
+        }
+      ]
+    },
+    {
+      "id": "what-stays-unchanged",
+      "title": "What the editor leaves unchanged",
+      "body": "The editor is built to protect the parts of a message that carry commitment. Names, amounts, dates and the stance stay as you wrote them. A refusal stays a refusal, including the refusal at the centre of the purchase-order example. The editor does not invent an apology, a reason you did not give or a promise you did not make. When the rules are not confident that an edit is safe, the editor returns your original text rather than guess. If you searched help me sound professional expecting a more agreeable version, this guard is why the result may be shorter and plainer than you imagined. Agreeable is not the goal; clear and professional is.",
+      "items": [
+        {
+          "title": "Facts and dates",
+          "body": "Check every numeral and proper noun. If your draft says Friday, the rewrite should say Friday. If it says $500, the rewrite should say $500. A date that moves changes the agreement."
+        },
+        {
+          "title": "Refusals and boundaries",
+          "body": "“I cannot approve” must not become “I may not be able to approve.” The second version turns a decision into a possibility. Review the verb in your refusal before you review the greeting."
+        },
+        {
+          "title": "Apologies",
+          "body": "Do not add “sorry” to make a message sound professional. An apology you did not write changes the record. If you want to apologise, add it deliberately and then rerun the preset."
+        },
+        {
+          "title": "Uncertainty fallback",
+          "body": "An unchanged result is the editor's honest answer when no safe rewrite exists. Try a different tone or simplify your draft; do not paste a change the editor never produced."
+        }
+      ]
+    },
+    {
+      "id": "verify-your-result",
+      "title": "Reproduce the example and verify your own result",
+      "body": "Before you trust any example on this site, reproduce it. Open the rewriter, paste the original purchase-order message, choose Colleague and Polite and compare what you see with the recorded output above. Then run the checks that matter: Compare changes should show the edits the editor made, Undo should restore your original text, and Copy result should put the exact rewritten text on your clipboard. If the clipboard holds the original, paste it somewhere safe and check again before you send.\n\nWhen you move to your own message, select the audience that matches your reader and the tone that matches the action you named. You choose both; the editor does not infer your manager from the word “team.” If you are unsure between Polite and Warm, start with Polite. If you are unsure between Direct and Firm, ask whether the reader has already treated the request as optional. The [professional rewriter](/) is the place to run the test. For a narrower set of tone examples, open the [polite rewriter](/make-this-sound-polite/); for more before-and-after pairs across scenarios, use the [examples guide](/make-this-sound-more-professional-examples/). If a search for help me sound professional brought you here, this step is the one that turns reading into a result you can send.",
+      "items": [
+        {
+          "title": "Paste and select",
+          "body": "Paste the original and select audience and tone."
+        },
+        {
+          "title": "Compare and read",
+          "body": "Open Compare changes and read the output against the facts."
+        },
+        {
+          "title": "Undo and test again",
+          "body": "Use Undo to restore the original and test another preset."
+        },
+        {
+          "title": "Copy and check",
+          "body": "Use Copy result and check the clipboard text before sending."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-limits",
+      "title": "Troubleshooting and limits",
+      "body": "Most problems come from the draft, not the preset. If the result still sounds too soft, search your original for hedges: “I think,” “maybe,” “if you have time,” “I'll try.” Those phrases already describe a possible yes, and a professional rewrite cannot honestly turn them into a firm no unless you remove them. If the result sounds colder than you intended, check whether you gave a reason. A bare refusal with no context reads harsher than the same refusal with one sentence of explanation.\n\nIf you are still asking yourself help me sound professional and the output looks like the same message, that may be the honest fallback at work. Try another tone, shorten the draft to one ask, and run it again.",
+      "items": [
+        {
+          "title": "The result changed something literal",
+          "body": "Compare the output with your original and restore the literal fact. Do not patch the output with apologies. Shorten any sentence that contains two competing offers so the reader has one choice."
+        },
+        {
+          "title": "The text is long or not English",
+          "body": "The editor is designed for short English workplace messages, up to a few paragraphs. Long documents, non-English text and blank-page drafting are outside its job. Bring a draft you already wrote."
+        },
+        {
+          "title": "You need a different tone",
+          "body": "Undo back to the original, choose another preset and run again. If no preset improves the message, send a plainer version rather than a fancier one."
+        },
+        {
+          "title": "Where to report a problem",
+          "body": "If an example on this page or the editor's output does not match what you see, report it through the [contact page](/contact/). Specific details such as the audience, tone and what changed are more useful than a general complaint."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why did the rewriter return my message unchanged?",
+      "answer": "The editor has an honest fallback: when it cannot make a safe edit for the selected audience and tone, it returns your original text. This is not an error. Check the refusal and the facts, try another tone, or simplify your draft."
+    },
+    {
+      "question": "Does Polite soften the refusal?",
+      "answer": "No. Polite changes the cushion around the request, not the decision. A refusal stays a refusal, and names, amounts and dates stay as written."
+    },
+    {
+      "question": "Should I choose Direct or Firm?",
+      "answer": "Direct puts the action first for a reader who already knows the context. Firm holds a boundary that has already been questioned. If the request is routine, Direct is usually enough; if an earlier message was treated as optional, use Firm."
+    },
+    {
+      "question": "Can I rewrite a message to a client?",
+      "answer": "Yes. Choose Client as the audience and select the tone that matches the relationship and the action. Check the output for the same facts and for one clear next step."
+    },
+    {
+      "question": "Do I need an account to use the rewriter?",
+      "answer": "No. The rewriter runs in your browser without an account, and your text stays on your device. That is also why the page can offer the core rewrite without a sign-up step."
+    },
+    {
+      "question": "What does help me sound professional mean here?",
+      "answer": "It means the reader can see your decision and the next step without guessing. It does not mean adding softeners that change a refusal or a date."
+    }
+  ]
+}

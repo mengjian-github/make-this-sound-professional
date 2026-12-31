@@ -320,6 +320,13 @@ export default function MakeThisSoundPolitePage({ content }: NativeRouteProps) {
             .
           </p>
           <p className="doc-try">
+            Not sure which reader and tone to pick before you edit? Read{" "}
+            <a className="doc-cta" href="/help-me-sound-professional/">
+              Help Me Sound Professional: Pick Your Reader and Tone First
+            </a>
+            .
+          </p>
+          <p className="doc-try">
             Ready to make your message sound polite?{" "}
             <a className="doc-cta" href="/#rewrite">
               Rewrite a message

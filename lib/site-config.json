@@ -282,6 +282,17 @@
       "navLabel": "Examples",
       "lastModified": "2026-12-30",
       "canonical": "/make-this-sound-more-professional-examples/"
+    },
+    {
+      "path": "/help-me-sound-professional/",
+      "contentKey": "help-me-sound-professional",
+      "role": "guide",
+      "title": "Help Me Sound Professional: Choose Your Reader and Tone",
+      "description": "Thinking 'help me sound professional'? Name your reader and the one action you need — pick Polite, Direct, Firm or Warm; names, amounts and dates stay intact.",
+      "index": true,
+      "navLabel": "Tone Guide",
+      "lastModified": "2026-12-31",
+      "canonical": "/help-me-sound-professional/"
     }
   ],
   "nav": [
@@ -304,6 +315,10 @@
     {
       "label": "Examples",
       "href": "/make-this-sound-more-professional-examples/"
+    },
+    {
+      "label": "Tone Guide",
+      "href": "/help-me-sound-professional/"
     },
     {
       "label": "Pricing",

@@ -86,6 +86,13 @@ export default function MakeThisSoundMoreProfessionalExamplesPage({
           )}
           <Faq items={content.faq ?? []} />
           <p className="doc-try">
+            Not sure which reader and tone to pick before you edit? Read{" "}
+            <a className="doc-cta" href="/help-me-sound-professional/">
+              Help Me Sound Professional: Pick Your Reader and Tone First
+            </a>
+            .
+          </p>
+          <p className="doc-try">
             {content.ctas?.[0]?.label ?? "Rewrite my message"}?{" "}
             <a className="doc-cta" href={content.ctas?.[0]?.href ?? "/"}>
               Open the rewriter

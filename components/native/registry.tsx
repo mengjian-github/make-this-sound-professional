@@ -5,6 +5,7 @@ import type { Route, SiteConfig } from "@/lib/site-config";
 import HomePage from "./HomePage";
 import PricingPage from "./PricingPage";
 import FirmButPolitePage from "./FirmButPolitePage";
+import HelpMeSoundProfessionalPage from "./HelpMeSoundProfessionalPage";
 import HowToDeclineExtraWorkPage from "./HowToDeclineExtraWorkPage";
 import MakeThisSoundMoreProfessionalExamplesPage from "./MakeThisSoundMoreProfessionalExamplesPage";
 import MakeThisSoundPolitePage from "./MakeThisSoundPolitePage";
@@ -39,6 +40,7 @@ const registry: Registry = {
   "/pricing/": { importPath: "./PricingPage", exportName: "default" },
   "/firm-but-polite/": { importPath: "./FirmButPolitePage", exportName: "default" },
   "/how-to-decline-extra-work/": { importPath: "./HowToDeclineExtraWorkPage", exportName: "default" },
+  "/help-me-sound-professional/": { importPath: "./HelpMeSoundProfessionalPage", exportName: "default" },
   "/make-this-sound-more-professional-examples/": { importPath: "./MakeThisSoundMoreProfessionalExamplesPage", exportName: "default" },
   "/make-this-sound-polite/": { importPath: "./MakeThisSoundPolitePage", exportName: "default" },
   "/about/": { importPath: "./AboutPage", exportName: "default" },
@@ -60,6 +62,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/refund": RefundPage,
   "/firm-but-polite": FirmButPolitePage,
   "/how-to-decline-extra-work": HowToDeclineExtraWorkPage,
+  "/help-me-sound-professional": HelpMeSoundProfessionalPage,
   "/make-this-sound-more-professional-examples": MakeThisSoundMoreProfessionalExamplesPage,
   "/make-this-sound-polite": MakeThisSoundPolitePage,
 };
