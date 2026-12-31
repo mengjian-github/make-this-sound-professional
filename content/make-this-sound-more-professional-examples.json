@@ -2,7 +2,7 @@
   "title": "Make This Sound More Professional: Before & After Examples",
   "description": "Real before-and-after examples of workplace messages made more professional: manager updates, client requests, Slack replies and saying no to extra work.",
   "h1": "Make This Sound More Professional: Before and After Examples",
-  "heroText": "Making a workplace message sound more professional means keeping its facts, deadlines and refusals intact while changing how it lands. Compare the before-and-after pairs below, then [paste your own draft into the rewriter](/) when you are ready.",
+  "heroText": "A useful answer to “Can you make this sound more professional?” starts with keeping its facts, deadlines and refusals intact while changing how it lands. Compare the before-and-after pairs below, then [paste your own draft into the rewriter](/) when you are ready.",
   "ctas": [
     {
       "label": "Rewrite my message",
@@ -22,12 +22,12 @@
     },
     {
       "id": "editable-worked-example",
-      "title": "Editable worked example: try this in the tool first",
+      "title": "Weekend availability in the home editor",
       "body": "Start with a short message whose boundary matters more than its polish. The pair below was checked on the homepage rewriter using **Colleague** and **Firm**. Read it as a two-column comparison on desktop; on a narrow screen, read Original first and Rewrite second.\n\nTo try it, [open the working tool](/), paste the starting draft into the original-text field, select **Colleague** and **Firm**, and compare the result with your own edit. Then change the day or the availability sentence in your draft and run it again rather than editing only the output.",
       "items": [
         {
-          "title": "Original — editable starting draft",
-          "body": "“I’m not working on this over the weekend. I can look at it on Monday morning, and please don’t expect an update before then.”\n\nBefore running it, mark the three commitments: no weekend work, availability on Monday morning, and no update expected earlier. Those commitments are the message; the bluntness comes from presenting all three as separate instructions without any softening around them."
+          "title": "Starting draft to copy",
+          "body": "“I’m not working on this over the weekend. I can look at it on Monday morning, and please don’t expect an update before then.”\n\nBefore asking someone to make this sound more professional, mark the three commitments. no weekend work, availability on Monday morning, and no update expected earlier. Those commitments are the message; the bluntness comes from presenting all three as separate instructions without any softening around them."
         },
         {
           "title": "Checked tool output — Colleague, Firm",
@@ -42,7 +42,7 @@
     {
       "id": "before-and-after-pairs",
       "title": "Four before-and-after pairs for common workplace messages",
-      "body": "The next four pairs are **hand-edited examples**, not claimed tool outputs. They show edits a rule-based rewriter may not make, especially moving the request to the first sentence and cutting several hedges at once. Use them as editing models, then run your own draft through the tool to check tone and preservation.",
+      "body": "The next four pairs answer “How can I make this sound more professional?” with **hand-edited examples**, not claimed tool outputs. They show edits a rule-based rewriter may not make, especially moving the request to the first sentence and cutting several hedges at once. Use them as editing models, then run your own draft through the tool to check tone and preservation.",
       "items": [
         {
           "title": "Manager update — hand-edited pair",
@@ -73,14 +73,14 @@
         },
         {
           "title": "After — checked tool output, Colleague, Polite",
-          "body": "“Hi, I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it. Thanks for your understanding.”\n\nThe tool adds a “Hi, ” opening and a “Thanks for your understanding.” close, leaving every original word between them unchanged.\n\n**Concrete edits and verification:** The boundary leads immediately, so there is no extra ask to move forward. “Cannot” is still an unambiguous refusal rather than “may not be able to,” **$500** is unchanged, and **Friday** has not become “end of week” or “soon.” There was no hedging in the original to remove. The only edits are social framing — greeting and close — which make the refusal easier to receive without making it negotiable. Check that the closing matches your real stance: if you do not expect pushback to be resolved by understanding alone, delete it by hand."
+          "body": "“I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it.”\n\nChoosing Colleague and Polite returned the two original sentences. There was no added greeting or closing. When the instruction is “make this sound more professional”, ask which part needs attention. The first sentence withholds approval. The second prevents someone from sending the order before review. A greeting is optional, but both actions matter. If the wording feels abrupt, address the person by name before the refusal. Keep “cannot approve” and “do not send” as separate checks."
         }
       ]
     },
     {
       "id": "recurring-moves",
       "title": "The recurring moves behind every stronger version",
-      "body": "When you edit your own draft, run this short pattern list after checking the facts. Stop when the message is clear; professional writing does not need to sound formal for its own sake.\n\n• **Put the action first:** ask the question or state the decision in the first sentence after the greeting.\n• **Protect exact facts:** keep dates, times, amounts, names and quoted terms identical to the original.\n• **Cut nervous hedges:** remove “sorry to bother you,” “just,” “kind of” and “maybe” when you are not expressing real uncertainty.\n• **Keep honest limits:** retain “can’t,” “cannot” and “won’t” whenever they describe a real constraint or refusal.\n• **Give one concrete reason:** a workload, dependency or technical fact explains the ask better than a long apology.\n• **End with a workable next step:** offer a check-in, a review or a clear condition only if you can actually deliver it."
+      "body": "When you edit your own draft, run this short pattern list after checking the facts. Stop when the message is clear; professional writing does not need to sound formal for its own sake.\n\n• **Put the action first:** ask the question or state the decision in the first sentence after the greeting.\n• **Protect exact facts:** keep dates, times, amounts, names and quoted terms identical to the original.\n• **Cut nervous hedges:** remove “sorry to bother you,” “just,” “kind of” and “maybe” when you are not expressing real uncertainty.\n• **Keep honest limits:** retain “can’t,” “cannot” and “won’t” whenever they describe a real constraint or refusal.\n• **Give one concrete reason:** a workload, dependency or technical fact explains the ask better than a long apology.\n• **End with a workable next step:** offer a check-in, a review or a clear condition only if you can actually deliver it.\n\nThe difference between receipt and approval\n\nConsider a request to make this sound more professional before sending it to a client. “Please confirm the $480 quote by Friday. I cannot take on the extra work.” Before changing the tone, ask what a reply of “Confirmed” would mean. Does the client know they must approve the amount, or could they simply be acknowledging that the file arrived?\n\nIn the home editor, Colleague and Firm returned our original wording with a greeting and an extra request for confirmation. Both the amount and the refusal survived. The word “confirm” now appeared twice. Undo rewrite restored both original sentences. We replaced the first verb with “approve” by hand and omitted the second request because a single decision was enough.\n\nFor a receipt check, try “Please let me know by Friday whether you received the $480 quote.” For a spending decision, try “Please approve or decline the $480 quote by Friday.” Each draft still needs the separate sentence declining extra work. The reader can now act on the first sentence without assuming that approval buys more work.\n\nWhen you ask a colleague to make this sound more professional, give them the intended reply as well as the draft. A reviewer who knows that the next step is a purchase order can catch an ambiguous verb that a tone change leaves untouched.\n\nIf the next instruction is “make this sound more professional for a group chat”, name the decision maker. A group can acknowledge a message without anyone taking responsibility for the purchase. Direct the approval request to the person who owns the budget."
     },
     {
       "id": "try-your-own-message",

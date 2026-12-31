@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:1c13161c0e1c05a12f039a18ff75d3ecd92ed8cf94129d7dc2cdcac519e249d4",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-23"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/pricing/",
@@ -247,7 +247,7 @@
       "description": "Make it sound firm but polite before you send: paste your message, pick the Firm tone, and get a version that keeps your deadline, numbers and refusal intact.",
       "index": true,
       "navLabel": "Firm but polite",
-      "lastModified": "2026-12-24",
+      "lastModified": "2026-12-30",
       "canonical": "/firm-but-polite/"
     },
     {
@@ -258,7 +258,7 @@
       "description": "Learn how to decline extra work politely with a three-part structure and worked examples, then rewrite your own draft in the tool without losing your no.",
       "index": true,
       "navLabel": "Decline extra work",
-      "lastModified": "2026-12-26",
+      "lastModified": "2026-12-30",
       "canonical": "/how-to-decline-extra-work/"
     },
     {
@@ -269,7 +269,7 @@
       "description": "Make this sound polite before you send: paste your message, keep the Polite preset, and get a version that softens the wording without losing your deadline, numbers or point.",
       "index": true,
       "navLabel": "Polite",
-      "lastModified": "2026-12-29",
+      "lastModified": "2026-12-30",
       "canonical": "/make-this-sound-polite/"
     },
     {
@@ -280,7 +280,7 @@
       "description": "Real before-and-after examples of workplace messages made more professional: manager updates, client requests, Slack replies and saying no to extra work.",
       "index": true,
       "navLabel": "Examples",
-      "lastModified": "2026-12-27",
+      "lastModified": "2026-12-30",
       "canonical": "/make-this-sound-more-professional-examples/"
     }
   ],

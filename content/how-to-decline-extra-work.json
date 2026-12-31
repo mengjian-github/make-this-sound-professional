@@ -14,20 +14,20 @@
     {
       "id": "three-part-structure",
       "title": "The three-part structure: acknowledge, limit, reality",
-      "body": "To decline extra work politely, acknowledge the request without apologising for having limits, state what you cannot take on, and offer only an alternative you can actually deliver. Warmth first, an unmistakable boundary second, flexibility that is real rather than a hidden yes.\n\nA refusal lands better with a warm open (\"Thanks for thinking of me\"), then the refusal with its reason: \"I can't take this on this week — I'm already committed to the report.\" A concrete reason (\"can't this week\") is easier to accept than a vague one; the reason is your existing commitment, never a judgement of the request. A closing sentence is optional — you do not owe the sender a replacement or a plan for next time.\n\nThe presets write all three moves for you. \"Ask Priya if she can cover the deck\" only if that offer is real; a polite promise you cannot keep is worse than a clear no."
+      "body": "When deciding how to decline extra work politely, acknowledge the request without apologising for having limits, state what you cannot take on, and offer only an alternative you can actually deliver. Warmth first, an unmistakable boundary second, flexibility that is real rather than a hidden yes.\n\nA refusal lands better with a warm open (\"Thanks for thinking of me\"), then the refusal with its reason: \"I can't take this on this week — I'm already committed to the report.\" A concrete reason (\"can't this week\") is easier to accept than a vague one; the reason is your existing commitment, never a judgement of the request. A closing sentence is optional — you do not owe the sender a replacement or a plan for next time.\n\nThe presets write all three moves for you. \"Ask Priya if she can cover the deck\" only if that offer is real; a polite promise you cannot keep is worse than a clear no."
     },
     {
       "id": "editable-decline-example",
-      "title": "Editable example: check the refusal and the Friday deadline",
-      "body": "This is the refusal example already verified on the live tool, shown with its checked output. On desktop, read Original and Rewrite as a side-by-side comparison. At 320×568, treat them as two stacked reading blocks: Original comes first and Rewrite follows, so neither text area is squeezed into an unreadable narrow strip. Edit either idea in your head and try your own version in the linked editor.\n\nThe important check is not whether the wording sounds warmer. It is that **cannot** remains a refusal, **$500** is unchanged, and **Friday** has not moved to next week or acquired a vague replacement such as “soon.” [Load this decline in the tool](/) and choose **Colleague** with **Polite** to compare it yourself.",
+      "title": "A refusal you can copy and test against a deadline",
+      "body": "This is the refusal example already verified on the live tool, shown with its checked output. On desktop, read Original and Rewrite as a side-by-side comparison. At 320×568, treat them as two stacked reading blocks: Original comes first and Rewrite follows, so neither text area is squeezed into an unreadable narrow strip. Edit either idea in your head and try your own version in the linked editor.\n\nThe important check is not whether the wording sounds warmer. It is that **cannot** remains a refusal, **$500** is unchanged, and **Friday** has not moved to next week or acquired a vague replacement such as “soon.” [Open the tool, paste the refusal](/) and choose **Colleague** with **Polite** to compare it yourself.",
       "items": [
         {
-          "title": "Original — editable starting draft",
+          "title": "Original to copy",
           "body": "I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it."
         },
         {
           "title": "Checked tool output — Colleague, Polite",
-          "body": "The tool returns the original above verbatim, with a “Hi, ” open and a “Thanks for your understanding.” close added — the refusal, the amount and the deadline come back untouched.\n\nVerification: the refusal still contains “cannot,” the amount is still “$500,” and the deadline is still “Friday.” The added greeting and closing change the delivery, not the decision. This version is firm enough to prevent someone from treating the message as a request for more information."
+          "body": "The Colleague and Polite result matched the two original sentences exactly. The message begins with “I cannot”, so check the refusal before you change the greeting. The amount is $500, the deadline is Friday and the purchase order must wait for review. If a warmer opening would help, add a greeting yourself and read both sentences again."
         }
       ]
     },
@@ -38,7 +38,7 @@
       "items": [
         {
           "title": "Extra project — Manager, Polite",
-          "body": "**Your original:** “I can’t take on the analytics project this week because I’m already covering the launch and support backlog. I won’t be able to do a good job of either if I add another project.”\n\n**Tool output:** the original above with a “Hi, ” open and a “Thanks for your understanding.” close added; every word of the refusal, the workload fact and the consequence is unchanged.\n\n**What to verify:** “can’t take on” is still a refusal, “this week” stays put, and the launch and the support backlog both remain in the explanation. The greeting and closing soften the opening without turning the no into “I’ll try”. If the reason sounds defensive in your voice, shorten it to “My current commitments already fill this week” — keep it concrete."
+          "body": "**Your original:** “I can’t take on the analytics project this week because I’m already covering the launch and support backlog. I won’t be able to do a good job of either if I add another project.”\n\nWith Manager and Polite, the text came back unchanged. When deciding how to decline extra work during a launch, read the capacity explanation aloud. Can your manager tell which work would slip? Keep “this week” if the limit is temporary. Offer another time only when you know your schedule."
         },
         {
           "title": "Weekend request — Colleague, Firm",
@@ -46,7 +46,7 @@
         },
         {
           "title": "Repeat request — Manager, Firm",
-          "body": "**Your original:** “This is the third time you’ve asked me to cover weekend shifts. I already said I can’t, and my answer has not changed. Please update the rota without me.”\n\n**Tool output:** “This is the third time you’ve asked me to cover weekend shifts. I already said I can’t, and my answer has not changed. Please update the rota without me.”\n\n**What to verify:** The original is returned unchanged, so the “third time” count and the rota instruction stay exactly where you put them. A firmer preset declines to dilute an explained boundary — it adds no threats. In your own repeat decline, refer to what you already said and what happens next, not to why the requester keeps asking."
+          "body": "**Your original:** “This is the third time you’ve asked me to cover weekend shifts. I already said I can’t, and my answer has not changed. Please update the rota without me.”\n\nObserved result with Manager and Firm — “Hello, This is the third time you’ve asked me to cover weekend shifts. I already said I can’t, and my answer has not changed. Please update the rota without me. I’d appreciate a quick confirmation.”\n\nThe tool added a greeting and a confirmation request. The count and the rota instruction stayed intact. If a reply would help, specify what the other person should confirm. For example, ask them to confirm that the rota has been updated. Otherwise, stop after “without me.”"
         }
       ]
     },
@@ -58,11 +58,11 @@
     {
       "id": "guards-and-limits",
       "title": "What the rewrite protects — and where to check it yourself",
-      "body": "Three things are always preserved: the refusal itself, the facts (names, dates, amounts) and any commitment you already made. The rewriter will not turn a no into a maybe, move a deadline, or soften \"$500\" away.\n\nIf a result reads ruder than your draft, the cause is usually in the facts: a bare refusal with no reason sounds colder than the same refusal with one. Add the reason to your draft, not the result.\n\nScope: the tool works best on short English workplace messages — up to a few paragraphs. It is not built for long documents, non-English text or a blank page: you need a draft for it to rewrite. Always re-check names, dates and any offer before sending.",
+      "body": "Check three things before sending your reply, even when a rewrite looks familiar. Review the refusal itself, the facts (names, dates, amounts) and any commitment you already made. Look for any change from a no to a maybe, a moved deadline or a missing amount.\n\nIf a result reads ruder than your draft, the cause is usually in the facts: a bare refusal with no reason sounds colder than the same refusal with one. Add the reason to your draft, not the result.\n\nScope: the tool works best on short English workplace messages — up to a few paragraphs. It is not built for long documents, non-English text or a blank page: you need a draft for it to rewrite. Always re-check names, dates and any offer before sending.",
       "items": [
         {
           "title": "Troubleshooting: the result still sounds too soft",
-          "body": "Look for your own hedge before running it again. Phrases such as “I’ll see if I can,” “I’m not sure,” and “maybe later” already describe a possible yes. Replace the hedge with a plain refusal and rerun with Firm. If you want a firmer default for another kind of difficult message, see [Firm but Polite](/firm-but-polite/) for that approach."
+          "body": "Look for your own hedge before running it again. Phrases such as “I’ll see if I can,” “I’m not sure,” and “maybe later” already describe a possible yes. Replace the hedge with a plain refusal and rerun with Firm. For another example of a firm reply, see [Firm but Polite](/firm-but-polite/) for that approach."
         },
         {
           "title": "Troubleshooting: the result changed something you meant literally",
@@ -73,7 +73,7 @@
     {
       "id": "decision-criteria",
       "title": "Quick decision guide: send it, or rewrite it first",
-      "body": "Before you send, run your draft against four checks drawn from the examples above. If it passes all four, send it as written; if any fails, paste it into the rewriter and fix that one weakness rather than rewriting the whole message.\n",
+      "body": "To decide how to decline extra work in writing, run your draft against four checks drawn from the examples above. If it passes all four, send it as written; if any fails, paste it into the rewriter and fix that one weakness rather than rewriting the whole message.\n\n\nWhere to put a counteroffer\n\nLearning how to decline extra work gets harder when you could help with one part of a request. Imagine that a colleague asks you to prepare a budget and present it on Friday. You already have a client call at the same hour. You can send the numbers on Thursday, but presenting is out of the question. Write those decisions on separate lines before opening the editor.\n\nA draft might read, “I can send the budget figures by Thursday afternoon. I cannot present on Friday because I am booked for a client call. Please choose someone else to walk through the figures.” Check the subject of each sentence. You own the figures. The requester owns the choice of presenter. Nobody has agreed to rearrange the client call.\n\nIf Thursday is uncertain, remove that offer before rewriting. A pleasant opening can make a tentative idea look like a commitment. For a manager deciding how to decline extra work on behalf of a team, name the work that would have to move and who can authorise that change. For a colleague asking for a favour, a short explanation and a clear answer usually suffice.\n\nTry the same test with “I cannot take on the extra work. The $480 quote is due Friday.” Follow the link to the rewriter and paste both sentences. Choose Colleague and Firm. In our check the result preserved both sentences. Undo rewrite returned the original to the editor.\n\nThe phrase “the quote is due” can still leave the recipient unsure about their job. If they must approve it, write “Please approve the $480 quote by Friday.” If another person owns approval, name them. Both revisions make the deadline more useful while leaving your refusal intact.\n\nWhen a teammate asks how to decline extra work without sounding unhelpful, offer to check their last sentence. Does it create a new task? Does it invite a decision they actually want? A closing that asks for confirmation can be valuable for a rota change and unnecessary for an informal invitation. Keep it only when the response would change what happens next.",
       "items": [
         {
           "title": "The no is unmistakable",

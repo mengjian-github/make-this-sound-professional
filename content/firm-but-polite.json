@@ -2,20 +2,20 @@
   "title": "Make This Sound Firm but Polite: Message Rewriter",
   "description": "Make it sound firm but polite before you send: paste your message, pick the Firm tone, and get a version that keeps your deadline, numbers and refusal intact.",
   "h1": "Make this sound firm but polite",
-  "heroText": "Firm is preselected. Edit the example or paste your own message, then choose Rewrite.",
+  "heroText": "Copy the example, follow Rewrite to the home page and select Firm in the Tone menu.",
   "ctas": [],
   "sections": [
     {
       "id": "tool-example",
       "title": "What a firm but polite rewrite looks like",
-      "body": "The tool opens with the original below and the rewrite pre-filled in the result area. Change the original and choose Rewrite to try your own wording. The result is editable, and you can compare changes, undo, copy or export it as a TXT file.",
+      "body": "The pair below is a reading example. In the home editor, enter the original yourself. After choosing Rewrite it, use Compare changes to review the result or Undo rewrite to try again.",
       "items": [
         {
           "title": "Original",
           "body": "Sorry to chase, but could you please send the report by Friday? No rush if you're busy."
         },
         {
-          "title": "Rewritten with Firm",
+          "title": "Suggested manual edit",
           "body": "Please send the report by Friday."
         }
       ]
@@ -65,7 +65,7 @@
     {
       "id": "audience-and-tone",
       "title": "Choose the audience, then the tone",
-      "body": "The audience selector sets the workplace relationship: Manager, Client, Colleague or HR. The tone selector sets how directly the message is phrased; Firm is selected for this page. Switch audience when the same request needs a different level of formality, and use a softer tone pairing when preserving openness matters more than pressing the point.",
+      "body": "Choose Manager, Client, Colleague or HR in the home editor. Check the Tone menu separately. It can still show Polite when you arrive from this page.",
       "items": [
         {
           "title": "Manager",
@@ -88,7 +88,7 @@
     {
       "id": "wording-changes",
       "title": "What changes in the wording — and what does not",
-      "body": "Compare these pairs to see the kinds of edits Firm makes.",
+      "body": "These pairs illustrate possible manual edits. Compare them with the actual wording returned by the Firm setting.",
       "items": [
         {
           "title": "From hesitant to direct",
@@ -106,8 +106,8 @@
     },
     {
       "id": "facts-and-boundaries",
-      "title": "Facts and boundaries stay as written",
-      "body": "Dates, amounts, names, links, quotes and refusals are kept as written. The tool rewrites tone rather than filling gaps with its own guesses. If it is unsure how to make a change safely, it returns your original text instead.\n\nPaste the message you are about to send, keep Firm selected, and [Rewrite](/#rewrite)."
+      "title": "Check your facts and boundaries",
+      "body": "Check every date, amount, name, link and refusal against your source before you send the result. If a change alters the meaning, undo the rewrite and edit your source. To try a new draft, follow [Rewrite](/#rewrite)."
     },
     {
       "id": "go-deeper",
@@ -117,7 +117,7 @@
     {
       "id": "worked-example",
       "title": "A full worked example: chasing an overdue deliverable",
-      "body": "Nora manages a design studio; Owen owes revised floor plans before a Friday permit cutoff. Her first draft apologises twice and buries the date. Compare the three stages below.",
+      "body": "Nora manages a design studio; Owen owes revised floor plans before a Friday permit cutoff. Her first draft apologises twice and buries the date. Compare the three stages below.\n\n**Open the rewriter in a second tab**\n\nCopy the two sentences you want to work on before following the Rewrite link. On the home page, paste them into Your message. Check the audience and change Tone from Polite to Firm. The example on this page stays here so you can return to compare it with your result.\n\n**Try a request with a limit**\n\n“Sorry to bother you, but could you please approve the $480 estimate by Friday? I cannot accept the extra work.”\n\nImagine that a client asked you to add a second deliverable while the price of the first one was still awaiting approval. You have two decisions to communicate. The client needs to approve the existing estimate. You have already decided that you cannot take on the addition. Those decisions belong in separate sentences. If you combine them with “if”, the client may read approval as a way to secure both pieces of work.\n\nChoose Client and Firm, then select Rewrite it. Read the first line after the greeting. In our example the opening apology stayed in the result, and a sentence asking for quick confirmation appeared at the end. A greeting can be useful in email. A second request for confirmation can leave the recipient wondering whether a reply saying “received” is enough. If you need approval, call it approval each time.\n\nHere is a shorter edit you can make yourself. “Please approve the $480 estimate by Friday. I cannot accept the extra work.” Compare it with the original before copying it into a reply. Both versions specify an amount and a day. Both decline the additional work. The edit removes the interruption apology and gives the recipient one clear action.\n\n**What to do when the wording goes wrong**\n\nLook first for the word that changes the deal. “I cannot accept the extra work this week” sounds close to the original. It also invites a request for next week. If your refusal has no time limit, remove “this week”. If the refusal really is temporary, name the date you can discuss the work again only after checking your schedule.\n\nRead the amount aloud with the noun that follows it. “Approve the $480 estimate” and “approve an extra $480” could lead to very different replies. Keep “estimate” beside the number. If the message refers to two estimates, add the project name from the original thread. Leave it out if you cannot verify which estimate the client meant.\n\nCheck what Friday applies to. In this example Friday is the deadline for approval. Nothing in the message promises delivery on Friday. If you see “I will have it ready by Friday”, undo the rewrite and put the date back next to “approve”. Read the revised line once without the surrounding email. It should still describe the right action.\n\n**When a recipient pushes back**\n\nSuppose the reply says, “We can approve today if you include the extra work.” A clear answer could be “Thank you for reviewing the estimate. The $480 covers the original work. I cannot include the additional request.” This example assumes you have checked the agreed scope. If you have no written record of what the estimate covers, ask which items the recipient is referring to before restating it.\n\nKeep the original open until you have checked the final copy. In a long email thread, select only the lines you want to send. In a short chat, remove a repeated greeting if you already greeted the person above. Read the last line on its own. A recipient who sees only that line in a notification should still understand where the boundary stands.\n\nIf the recipient still hears the answer as a negotiation, try a different order. Put the refusal first, then ask for the approval. “I cannot take on the additional work. Can you approve the original $480 estimate by Friday?” Read each line separately. You should be able to answer the second question without reopening the first decision.\n\nTry the report example above with Colleague and Firm. The result we saw kept both “by Friday” and “No rush if you’re busy.” It added a greeting and asked for confirmation. Those two timing cues still compete. If Friday is a real cutoff, delete the offer to wait and ask for the report by Friday. The shorter version shown above is a manual edit.",
       "items": [
         {
           "title": "Step 1: the draft",

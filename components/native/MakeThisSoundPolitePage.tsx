@@ -303,12 +303,12 @@ export default function MakeThisSoundPolitePage({ content }: NativeRouteProps) {
             </section>
           ))}
           <p className="doc-try">
-            Need the other side of the same tool?{" "}
+            For a message that needs a clearer boundary, read{" "}
             <a className="doc-cta" href="/firm-but-polite/">
               Make this sound firm but polite
-            </a>{" "}
-            keeps your deadline, numbers and refusal intact while dropping the padding — the same
-            engine with Firm preselected.
+            </a>
+            . Follow Rewrite a message to the home editor, paste your text and choose Firm in
+            the Tone menu. Before sending, compare the deadline, amount and refusal with your original.
           </p>
           <Faq items={content.faq ?? []} />
           <p className="doc-try">
