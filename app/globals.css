@@ -197,6 +197,26 @@
   color: var(--accent-ink, var(--accent));
 }
 
+main .ss-editor :is(.ss-actions, .ss-repel) { margin-block: .75rem; }
+main .ss-editor button.btn {
+  min-block-size: var(--ss-control);
+  padding: .5em 1em;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+main .ss-editor button.btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+main .ss-editor button.btn:hover { text-decoration: underline; }
+@media (max-width: 30rem) {
+  main .ss-editor .ss-actions > button.btn { inline-size: 100%; }
+}
+
 /* The frame draws the header, title band and FAQ with hairlines and the
    featured plan with a 1px outline shadow; the site's taste rule here is to
    separate those surfaces with tone and space instead. */
@@ -277,3 +297,43 @@ main[data-page="pricing"] {
   .ss-header .ss-mobile-menu { display:block; }
 }
 @media (min-width:1121px) { .ss-header .ss-brand { min-width:190px; } }
+
+main #polite-practice.doc-section > p,
+main #before-after-examples .ex-card > p.ex-line.ex-result {
+  white-space: pre-line;
+}
+
+main #before-after-examples .ex-card > .ex-line > .ex-tag:first-child {
+  display: block;
+  margin-block-end: .25em;
+  font-weight: 650;
+}
+main #before-after-examples .ex-card > .ex-line + .ex-line {
+  margin-block-start: 1em;
+}
+main #before-after-examples .ex-card > button.ex-edit {
+  min-block-size: 44px;
+  margin-block-start: 1em;
+  padding: .5em 1em;
+  border: 1px solid currentColor;
+  border-radius: .45em;
+  font-weight: 600;
+  cursor: pointer;
+}
+main #before-after-examples .ex-card > button.ex-edit:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+@media (min-width:1121px) {
+  .ss-header .ss-brand { flex-basis: 190px; }
+  .ss-header .ss-header-inner {
+    max-width: var(--ss-feature, 1200px);
+    gap: clamp(11px, 10vw - 101px, 22px);
+  }
+  .ss-header .ss-nav ul { flex-wrap: wrap; gap: 0 clamp(11px, 10vw - 101px, 22px); }
+  .ss-header .ss-header-actions [data-shipsite-account]:has(> [data-shipsite-retry-config]) {
+    flex-direction: column;
+    gap: 6px;
+  }
+}

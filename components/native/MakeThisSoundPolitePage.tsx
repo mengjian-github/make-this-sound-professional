@@ -167,6 +167,7 @@ export default function MakeThisSoundPolitePage({ content }: NativeRouteProps) {
               </label>
               <textarea
                 id="mts-polite-input"
+                ref={inputRef}
                 className="ss-textarea"
                 rows={6}
                 value={text}
