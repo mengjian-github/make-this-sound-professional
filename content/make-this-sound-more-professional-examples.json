@@ -16,6 +16,11 @@
   ],
   "sections": [
     {
+      "id": "direct-answer-examples",
+      "title": "What a good example looks like",
+      "body": "Searching for make this sound more professional examples usually turns up long lists of synonyms rather than pairs. A good answer to “make this sound more professional examples” is a pair of messages that keeps the facts, the deadline, the refusal and the names exactly as written, changing only how the ask lands.\n\nRead each pair in three passes: the ask or decision appears in the first sentence; hedges like “sorry to bother you” and “kind of” are cut, while a hedge stating genuine uncertainty stays; and one concrete reason plus a next step the reader can keep closes the message.\n\nTest that standard on your own draft with the free [homepage tool](/). Paste your text, choose an Audience (Manager, Client, Colleague or HR) and a Tone (Polite, Direct, Firm or Warm), then compare. There is no sign-up, the tool invents no facts, and it returns your text unchanged when no safe change exists. The professional message examples below follow the same rules."
+    },
+    {
       "id": "what-professional-changes",
       "title": "What changes — and what must not change",
       "body": "Making a message sound more professional keeps the original text’s facts, deadlines and refusals unchanged and changes only how it lands. The before-and-after pairs below show exactly that. A more professional version does not agree to work you meant to refuse, turn “Friday” into “soon,” or replace a clear request with vague pleasantries.\n\nIn practice, the work happens in three passes. First, find the sentence the reader must act on and move it near the top. Second, underline every date, time, amount, name and negative statement so you can check them after editing. Third, cut language that only cushions the sender’s nerves — “sorry to bother you,” “just wondering,” “kind of” — while keeping any hedge that states genuine uncertainty. A courteous greeting and a clear reason for the ask usually do more than extra apologies.\n\nThe examples are labelled by how they were made. Hand-edited pairs show fuller restructuring, such as reordering sentences and removing hedges. Tool-checked pairs show the live homepage rewriter’s actual behaviour on the listed presets, including cases where its honest fallback returns the original unchanged. Open the homepage rewriter to [make this sound professional](/) and test variations as you read."
@@ -63,6 +68,25 @@
       ]
     },
     {
+      "id": "new-before-and-after-examples",
+      "title": "Three more before-and-after examples",
+      "body": "These three before and after message examples are **hand-edited pairs**, written from new starting drafts rather than claimed tool output. Each does the same quiet work: the fact that matters moves to the front, the nervous padding goes, and every figure, date, name and limit is checked against the original.",
+      "items": [
+        {
+          "title": "Owning up to your own mistake — hand-edited pair",
+          "body": "**Before:** “Hey, so I think I might have messed up the Tuesday import — kind of sent the old price list to the whole list by accident, sorry.”\n\n**After:** “I sent the old price list to the full mailing list on Tuesday by mistake. The corrected list goes out tomorrow at 9 a.m. after Priya checks it. If you need it sooner, tell me who should approve it.”\n\n**Concrete edits:** The mistake is named in the first sentence instead of after “Hey, so I think I might have.” “Kind of” and the trailing apology go. The limit stays: the corrected list goes out tomorrow at 9 a.m., after Priya checks it."
+        },
+        {
+          "title": "Chasing an overdue invoice — hand-edited pair",
+          "body": "**Before:** “Hi, just wondering if you maybe saw the invoice I sent? It was £1,240 and I think it was due on the 12th, but no rush.”\n\n**After:** “Invoice 4821 for £1,240 was due on the 12th and is now two weeks late. Can you confirm the payment date today? If something is blocking it, tell me and I will send the details you need.”\n\n**Concrete edits:** “Just wondering,” “maybe” and “no rush” are cut, because together they turn a due invoice into an optional favour. Invoice number 4821, £1,240 and the 12th stay untouched."
+        },
+        {
+          "title": "Asking a colleague to correct something — hand-edited pair",
+          "body": "**Before:** “Hey, sorry to be annoying, I think the client breakdown you shared maybe has the wrong numbers in a couple of places? Not sure, don’t worry if it’s a hassle.”\n\n**After:** “The client breakdown you shared on Monday shows $18,500 for March, but the finance export has $15,800. Can you correct March and resend the file by Wednesday? I need the fixed version for the Thursday review.”\n\n**Concrete edits:** Exact figures — $18,500 against $15,800 — replace vague wording about “a couple of places.” Wednesday for the corrected file and Thursday for the review stay. The apologetic padding goes."
+        }
+      ]
+    },
+    {
       "id": "saying-no-to-extra-work",
       "title": "Worked example: say no to extra work with the refusal intact",
       "body": "Saying no is the highest-risk place for an over-eager rewrite, because a warmer phrase can accidentally turn a boundary into a delay. Below is a tool-checked example using **Colleague** and **Polite** on the homepage rewriter, followed by what to inspect before you send it.\n\nFor the full walkthrough of structure, reasons and repeat requests, read [How to Decline Extra Work Politely](/how-to-decline-extra-work/). That guide goes deeper into when to give a reason and when an offer of alternative help is genuinely safe to make.",
@@ -78,9 +102,19 @@
       ]
     },
     {
+      "id": "pre-send-check-list",
+      "title": "Check before you send",
+      "body": "Before you copy any of these make this sound more professional examples into your own message, run five checks over the final text.\n\n• **Amounts:** £1,240 in the invoice pair, and $18,500 and $15,800 in the breakdown pair, must match your original digit for digit.\n\n• **Dates:** the 12th, Monday, Wednesday and Thursday in the pairs above are deadlines; confirm each still matches what you wrote.\n\n• **Refusals and negations:** “cannot”, “do not” and “not working” are boundaries; a rewrite that drops one changes the agreement.\n\n• **Names:** Priya is named on purpose; check that every person named in your draft survived the edit.\n\n• **The ask in the first sentence:** read the opening line alone; if it does not contain the request or the decision, move it there.\n\nIf one changed, edit the original by hand instead of rerunning the tool."
+    },
+    {
       "id": "recurring-moves",
       "title": "The recurring moves behind every stronger version",
       "body": "When you edit your own draft, run this short pattern list after checking the facts. Stop when the message is clear; professional writing does not need to sound formal for its own sake.\n\n• **Put the action first:** ask the question or state the decision in the first sentence after the greeting.\n• **Protect exact facts:** keep dates, times, amounts, names and quoted terms identical to the original.\n• **Cut nervous hedges:** remove “sorry to bother you,” “just,” “kind of” and “maybe” when you are not expressing real uncertainty.\n• **Keep honest limits:** retain “can’t,” “cannot” and “won’t” whenever they describe a real constraint or refusal.\n• **Give one concrete reason:** a workload, dependency or technical fact explains the ask better than a long apology.\n• **End with a workable next step:** offer a check-in, a review or a clear condition only if you can actually deliver it.\n\nThe difference between receipt and approval\n\nConsider a request to make this sound more professional before sending it to a client. “Please confirm the $480 quote by Friday. I cannot take on the extra work.” Before changing the tone, ask what a reply of “Confirmed” would mean. Does the client know they must approve the amount, or could they simply be acknowledging that the file arrived?\n\nIn the home editor, Colleague and Firm returned our original wording with a greeting and an extra request for confirmation. Both the amount and the refusal survived. The word “confirm” now appeared twice. Undo rewrite restored both original sentences. We replaced the first verb with “approve” by hand and omitted the second request because a single decision was enough.\n\nFor a receipt check, try “Please let me know by Friday whether you received the $480 quote.” For a spending decision, try “Please approve or decline the $480 quote by Friday.” Each draft still needs the separate sentence declining extra work. The reader can now act on the first sentence without assuming that approval buys more work.\n\nWhen you ask a colleague to make this sound more professional, give them the intended reply as well as the draft. A reviewer who knows that the next step is a purchase order can catch an ambiguous verb that a tone change leaves untouched.\n\nIf the next instruction is “make this sound more professional for a group chat”, name the decision maker. A group can acknowledge a message without anyone taking responsibility for the purchase. Direct the approval request to the person who owns the budget."
+    },
+    {
+      "id": "when-output-is-unchanged",
+      "title": "When the tool hands your text back unchanged",
+      "body": "Sometimes you paste a draft and the tool hands it back word for word. Run the refusal pair from earlier — “I cannot approve $500 by Friday. Do not send the purchase order until I have reviewed it.” — with **Colleague** and **Polite** and it returns unchanged. That is information, not an error: the boundary is explicit and no hedge is left to remove.\n\nTo start an edit from there, pick the sentence the reader should act on, add a reason by hand, delete your own hedge, and rerun. Like all the make this sound more professional examples here, the unchanged ones show the aim is precision, not extra politeness. For a firmer default on repeat requests, use the [firm-but-polite preset](/firm-but-polite/); for a refusal that still reads well, read [How to Decline Extra Work Politely](/how-to-decline-extra-work/)."
     },
     {
       "id": "try-your-own-message",

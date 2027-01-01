@@ -35,6 +35,7 @@ function Prose({ text }: { text: string }) {
 const GALLERY_IDS = new Set([
   "editable-worked-example",
   "before-and-after-pairs",
+  "new-before-and-after-examples",
   "saying-no-to-extra-work",
 ]);
 
